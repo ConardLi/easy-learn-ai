@@ -1,33 +1,990 @@
 [
     {
+        "modelName": "Gemini Transcribe 1",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-12-10",
+        "description": "将最长 8 小时的录音转为文字，可标注说话人和逐词时间戳，并支持最多 1,000 个自定义术语。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 256,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-transcribe-1"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#12-10-2026"
+            }
+        ],
+        "apiId": "gemini-transcribe-1",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Gemini Transcribe Live 1",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-12-10",
+        "description": "实时语音转写模型，通过 Live API 持续接收音频。支持 8 kHz 电话音频和自定义词表，适合通话字幕。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 32,
+        "maxGenerationTokenLength": 8,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-transcribe-live-1"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#12-10-2026"
+            }
+        ],
+        "apiId": "gemini-transcribe-live-1",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Nano Banana 3",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-12-08",
+        "description": "支持生成和编辑最高 8K 的图像，可直接生成透明背景、分离对象或拆分图层，方便在设计软件中继续调整。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 128,
+        "maxGenerationTokenLength": 64,
+        "maxOutputResolution": "8K",
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-nano-banana-3"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#12-08-2026"
+            }
+        ],
+        "apiId": "gemini-nano-banana-3",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Gemini 4 Live",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-12-02",
+        "description": "实时对话模型，可同时接收语音、视频、图像和文本，生成语音与文字。可按需在后台进行更深入的推理，并在对话中调用工具。",
+        "modelTags": [
+            "音频处理",
+            "文本生成",
+            "视觉理解",
+            "深度思考",
+            "工具调用"
+        ],
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-4-live"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#12-02-2026"
+            }
+        ],
+        "apiId": "gemini-4-live",
+        "verifiedAt": "2026-12-14",
+        "maxInputTokenLength": 128
+    },
+    {
+        "modelName": "Gemini 4 Live Translate",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-12-02",
+        "description": "面向实时语音互译的专用模型，支持 70 多种语言。通过 Live API 接收语音并输出译后语音和文字转录。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "maxGenerationTokenLength": 32,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-4-live-translate"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#12-02-2026"
+            }
+        ],
+        "apiId": "gemini-4-live-translate",
+        "verifiedAt": "2026-12-14",
+        "maxInputTokenLength": 16
+    },
+    {
+        "modelName": "Genie 4",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-19",
+        "description": "实时交互式世界模型，能根据连续操作生成可探索的场景。以每秒 24 帧输出 720p 视频，并同步生成立体声。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "outputImageMaxResolution": "720P",
+        "maxGenerationVideoDuration": 0,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/genie-4"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#11-19-2026"
+            }
+        ],
+        "apiId": "genie-4",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Gemini 4 Neon",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-18",
+        "description": "面向需要快速完成的多步任务，支持分档调节推理强度，用于软件工程、资料分析和科学推理。输入与输出共享 1,048,576 个 token，同步请求默认最多输出 65,536 个，长解码模式可使用剩余窗口。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 1024,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-4-neon"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#11-18-2026"
+            }
+        ],
+        "apiId": "gemini-4-neon",
+        "verifiedAt": "2026-12-14",
+        "maxOutputNote": "1024K（长解码）"
+    },
+    {
+        "modelName": "Gemini 4 Hydrogen",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-12",
+        "description": "侧重响应速度与执行效率，适用于日常编程、自动化工作流和多模态内容处理。输入与输出共享 1,048,576 个 token，同步请求默认最多输出 65,536 个，长解码模式可使用剩余窗口。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 1024,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-4-hydrogen"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#11-12-2026"
+            }
+        ],
+        "apiId": "gemini-4-hydrogen",
+        "verifiedAt": "2026-12-14",
+        "maxOutputNote": "1024K（长解码）"
+    },
+    {
+        "modelName": "Gemini Decision 1",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-11",
+        "description": "面向分类和评分的专用模型，可在共享的文字、图片、音视频或 PDF 上一次判断最多 1,000 个问题，直接给出校准后的结果，不生成自由文本。",
+        "modelTags": [
+            "视觉理解",
+            "音频处理"
+        ],
+        "contextWindow": 256,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-decision-1"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#11-11-2026"
+            }
+        ],
+        "apiId": "gemini-decision-1",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Gemini 4 Carbon",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-10",
+        "description": "针对复杂推理任务设计，可在大型代码库中定位问题、编排工具，并处理数学和科学问题。输入与输出共享 1,048,576 个 token，同步请求默认最多输出 65,536 个，长解码模式可使用剩余窗口。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 1024,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-4-carbon"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#11-10-2026"
+            }
+        ],
+        "apiId": "gemini-4-carbon",
+        "verifiedAt": "2026-12-14",
+        "maxOutputNote": "1024K（长解码）"
+    },
+    {
+        "modelName": "Gemini Omni 1.2 Flash",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-05",
+        "description": "支持原生音频视频生成、对话式剪辑和首尾帧插值。单次最长 15 秒，可分轮扩展至 30 秒，最多参考 6 张图保持主体一致。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 128,
+        "maxGenerationTokenLength": 64,
+        "outputImageMaxResolution": "4K",
+        "maxGenerationVideoDuration": 15,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-omni-flash"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#11-05-2026"
+            }
+        ],
+        "apiId": "gemini-omni-1.2-flash",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Gemini 4 Argon",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-10-13",
+        "description": "用于长程工具调用和多模态推理的 Gemini 4 模型，Google 已将此版本标为弃用，建议迁移至 Carbon 或 Neon。输入与输出共享 1,048,576 个 token，同步请求默认最多输出 65,536 个，长解码模式可使用剩余窗口。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 1024,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-4-argon"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#10-13-2026"
+            },
+            {
+                "title": "Gemini API 版本与停用说明",
+                "url": "https://aistudio.google.com/docs/deprecations"
+            }
+        ],
+        "apiId": "gemini-4-argon",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "API 已标记为弃用",
+        "maxOutputNote": "1024K（长解码）"
+    },
+    {
+        "modelName": "Nano Banana 2.1",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-10-06",
+        "description": "兼顾生成效率与精细编辑的图像模型，重点改善图片中文字的排版和多轮修改时的主体一致性。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 128,
+        "maxGenerationTokenLength": 32,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-nano-banana-2.1"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#10-06-2026"
+            },
+            {
+                "title": "Google 图像生成文档",
+                "url": "https://aistudio.google.com/docs/image-generation"
+            }
+        ],
+        "apiId": "gemini-nano-banana-2.1",
+        "verifiedAt": "2026-12-14",
+        "maxOutputResolution": "4K"
+    },
+    {
+        "modelName": "Gemini 3.8 Flash TTS",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-22",
+        "description": "将文本转换为富有表现力的语音，支持音色设计和复现。语气与节奏指令和需要朗读的台词分开传入。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "maxGenerationTokenLength": 16,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-3.8-flash-tts"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#09-22-2026"
+            }
+        ],
+        "apiId": "gemini-3.8-flash-tts",
+        "verifiedAt": "2026-12-14",
+        "maxInputTokenLength": 8
+    },
+    {
+        "modelName": "Gemini 3.8 Flash-Lite TTS",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-22",
+        "description": "轻量语音合成模型，支持复现指定音色，适合大批量配音或实时语音助手。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "maxGenerationTokenLength": 16,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#09-22-2026"
+            }
+        ],
+        "apiId": "gemini-3.8-flash-lite-tts",
+        "verifiedAt": "2026-12-14",
+        "maxInputTokenLength": 8
+    },
+    {
+        "modelName": "Gemini 3.8 Live",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-15",
+        "description": "通过 Live API 实现低延迟语音交互，适合需要及时回应的语音助手和多模态对话。",
+        "modelTags": [
+            "音频处理",
+            "文本生成",
+            "视觉理解"
+        ],
+        "contextWindow": 128,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-3.8-live"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#09-15-2026"
+            }
+        ],
+        "apiId": "gemini-3.8-live",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Gemini 3.8 Live Extended Thinking",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-15",
+        "description": "在语音对话中加入后台推理，适合一边交谈一边处理复杂请求、规划后续步骤的场景。",
+        "modelTags": [
+            "音频处理",
+            "文本生成",
+            "视觉理解",
+            "深度思考"
+        ],
+        "contextWindow": 128,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-3.8-live-extended-thinking"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#09-15-2026"
+            }
+        ],
+        "parent": "Gemini 3.8 Live",
+        "apiId": "gemini-3.8-live-extended-thinking",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Lyria 3.5",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-03",
+        "description": "根据文字或图片生成带人声的完整歌曲，可调整段落结构和时长，支持 44.1 kHz 音乐输出。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 128,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/lyria-3.5"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#09-03-2026"
+            }
+        ],
+        "apiId": "lyria-3.5",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Gemini 3.8 Flash",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-02",
+        "description": "通用多模态模型，可处理软件工程、长程工具调用和企业流程自动化。Gemini 2.5 Pro 与 2.5 Flash 的 API 请求已自动转到这一版本。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-3.8-flash"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#09-02-2026"
+            }
+        ],
+        "apiId": "gemini-3.8-flash",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Gemini Omni 1.1 Flash",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-08-27",
+        "description": "支持根据对话生成和编辑视频，可补全首尾帧之间的画面或续写视频。2026 年 12 月 10 日起，接口请求已自动转至 1.2 Flash。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-omni-flash"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#08-27-2026"
+            },
+            {
+                "title": "Gemini API 版本与停用说明",
+                "url": "https://aistudio.google.com/docs/deprecations"
+            }
+        ],
+        "apiId": "gemini-omni-1.1-flash",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "请求转至 Gemini Omni 1.2 Flash"
+    },
+    {
+        "modelName": "Gemini 3.5 Transcribe",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-08-26",
+        "description": "面向预录音频的语音转写模型，支持逐词时间戳、区分说话人、自动检测语言及自定义术语。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-3.5-transcribe"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#08-26-2026"
+            }
+        ],
+        "apiId": "gemini-3.5-transcribe",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Gemini 3.5 Transcribe Live",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-08-26",
+        "description": "通过 WebSocket 持续接收音频，实时返回临时转写和最终文字结果。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-3.5-transcribe"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#08-26-2026"
+            }
+        ],
+        "apiId": "gemini-3.5-transcribe-live",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Gemini 3.7 Flash",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-08-13",
+        "description": "面向编码、推理和工具调用的多模态模型。Google AI Studio 已停止提供该版本，API 请求自动转至 Gemini 3.8 Flash。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-3.7-flash"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#08-13-2026"
+            },
+            {
+                "title": "Gemini API 版本与停用说明",
+                "url": "https://aistudio.google.com/docs/deprecations"
+            }
+        ],
+        "apiId": "gemini-3.7-flash",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "请求转至 Gemini 3.8 Flash"
+    },
+    {
+        "modelName": "Gemini Robotics ER 2 Preview",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-07-30",
+        "description": "面向机器人任务的空间推理模型，可分析视频关键时刻、判断任务进度、编排工具和协调多台机器人。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 128,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-robotics-er-2-preview"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#07-30-2026"
+            }
+        ],
+        "apiId": "gemini-robotics-er-2-preview",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Gemini Robotics ER 2 Streaming Preview",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-07-30",
+        "description": "面向实时交互的机器人模型，通过 Live API 接收音视频并持续输出文字，支持函数调用。",
+        "modelTags": [
+            "文本生成",
+            "音频处理",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 128,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-robotics-er-2-preview"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#07-30-2026"
+            }
+        ],
+        "apiId": "gemini-robotics-er-2-streaming-preview",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Gemini 3.6 Flash",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-07-21",
+        "description": "多模态通用模型，适用于日常问答、材料分析和智能体执行任务。可处理长文档、图片、音频及视频。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-3.6-flash"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#07-21-2026"
+            }
+        ],
+        "apiId": "gemini-3.6-flash",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Gemini 3.5 Flash-Lite",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-07-21",
+        "description": "面向高吞吐任务的轻量模型，支持长上下文和多模态输入，可用于批量分类、摘要和信息提取。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-3.5-flash-lite"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#07-21-2026"
+            }
+        ],
+        "apiId": "gemini-3.5-flash-lite",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Nano Banana 2 Lite",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-06-30",
+        "description": "适合实时预览和高频编辑的轻量图像模型，支持根据文字或已有图片生成与修改图像。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 64,
+        "maxGenerationTokenLength": 4,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite-image"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#06-30-2026"
+            }
+        ],
+        "apiId": "gemini-3.1-flash-lite-image",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Gemini 3.1 Flash-Lite",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-05-07",
+        "description": "轻量多模态模型的稳定版，适合高频请求、文档整理和批量图文分类。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#05-07-2026"
+            }
+        ],
+        "apiId": "gemini-3.1-flash-lite",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Gemma 4 12B Unified",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-06-03",
+        "description": "约 11.95B 参数的统一多模态模型，无需独立的视觉和音频编码器，可在本地处理文字、图片、音频和视频。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用",
+            "音频处理"
+        ],
+        "contextWindow": 256,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Google 官方模型卡",
+                "url": "https://huggingface.co/google/gemma-4-12B-it"
+            },
+            {
+                "title": "Gemma 官方发布记录",
+                "url": "https://gemma.ai/models/releases/"
+            }
+        ],
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Gemma 4 31B",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-03-31",
+        "description": "约 30.7B 参数的稠密模型，面向工作站上的图文推理、编程和多步工具调用。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 256,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Google 官方模型卡",
+                "url": "https://huggingface.co/google/gemma-4-31B-it"
+            },
+            {
+                "title": "Gemma 官方发布记录",
+                "url": "https://gemma.ai/models/releases/"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#04-02-2026"
+            }
+        ],
+        "apiId": "gemma-4-31b-it",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Gemma 4 26B A4B",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-03-31",
+        "description": "混合专家模型，总参数约 25.2B，每个 token 激活约 3.8B，适合本地多模态问答和编程。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 256,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Google 官方模型卡",
+                "url": "https://huggingface.co/google/gemma-4-26B-A4B-it"
+            },
+            {
+                "title": "Gemma 官方发布记录",
+                "url": "https://gemma.ai/models/releases/"
+            },
+            {
+                "title": "Gemini API 发布记录",
+                "url": "https://aistudio.google.com/docs/changelog#04-02-2026"
+            }
+        ],
+        "apiId": "gemma-4-26b-a4b-it",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Gemma 4 E4B",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-03-31",
+        "description": "面向移动与边缘设备的多模态模型，有效参数约 4.5B，包含嵌入层共约 8B。可接收文字、图像、视频和音频。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用",
+            "音频处理"
+        ],
+        "contextWindow": 128,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Google 官方模型卡",
+                "url": "https://huggingface.co/google/gemma-4-E4B-it"
+            },
+            {
+                "title": "Gemma 官方发布记录",
+                "url": "https://gemma.ai/models/releases/"
+            }
+        ],
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Gemma 4 E2B",
+        "company": "Google",
+        "country": "美国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-03-31",
+        "description": "小型多模态模型，有效参数约 2.3B，包含嵌入层共约 5.1B，适合端侧图文及语音理解。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用",
+            "音频处理"
+        ],
+        "contextWindow": 128,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Google 官方模型卡",
+                "url": "https://huggingface.co/google/gemma-4-E2B-it"
+            },
+            {
+                "title": "Gemma 官方发布记录",
+                "url": "https://gemma.ai/models/releases/"
+            }
+        ],
+        "verifiedAt": "2026-12-14"
+    },
+    {
         "modelName": "Gemini 2.0 Flash",
         "company": "Google",
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-02-05",
-        "description": "Gemini 2.0 Flash 是第二代小型工作马模型，主打高吞吐与低成本，提供 1M 上下文窗口，原生支持工具使用与多模态（文本、图片、音频、视频、PDF）输入，文本输出，适合数据走量与实时应用。",
+        "description": "支持多模态输入、文本生成和工具调用。Google 已于 2026 年 6 月 1 日关闭这一版 Gemini API 接口。",
         "modelTags": [
             "视觉理解",
             "文本生成",
             "工具调用"
         ],
-        "contextWindow": 1000,
+        "contextWindow": 1024,
         "maxGenerationTokenLength": 8,
         "relatedLinks": [
             {
-                "title": "Gemini 模型总览",
-                "url": "https://ai.google.dev/gemini-api/docs/models"
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-2.0-flash"
             },
             {
-                "title": "长上下文说明",
-                "url": "https://ai.google.dev/gemini-api/docs/long-context"
-            },
-            {
-                "title": "词元与计数",
-                "url": "https://ai.google.dev/gemini-api/docs/tokens"
+                "title": "Gemini API 版本与停用说明",
+                "url": "https://aistudio.google.com/docs/deprecations"
             }
         ],
-        "parent": "Gemini 2.0"
+        "apiId": "gemini-2.0-flash",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "Gemini API 已下线"
     },
     {
         "modelName": "Gemini 3.1 Pro",
@@ -35,7 +992,7 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2026-02-19",
-        "description": "Gemini 3.1 Pro 是 Google 的核心推理升级模型，在 Gemini 3 Pro 基础上实现推理性能翻倍；在 ARC-AGI-2 基准测试中达到 77.1%，定位为复杂问题求解的高阶推理工具；支持 200K 上下文与多模态输入，适用于科研、工程与复杂问题求解等高阶场景。",
+        "description": "Gemini 3.1 Pro 预览版，适合复杂推理、代码分析与多模态问答。输入上限为 1,048,576 个 token，输出上限为 65,536 个。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -43,19 +1000,21 @@
             "代码增强",
             "工具调用"
         ],
-        "contextWindow": 200,
+        "contextWindow": 1024,
         "maxGenerationTokenLength": 64,
         "relatedLinks": [
             {
-                "title": "Gemini 3.1 Pro 官方发布公告",
-                "url": "https://blog.google/technology/google-deepmind/gemini-3-1-pro/"
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-3.1-pro-preview"
             },
             {
-                "title": "Gemini 模型总览",
-                "url": "https://ai.google.dev/gemini-api/docs/models"
+                "title": "Gemini API 版本与停用说明",
+                "url": "https://aistudio.google.com/docs/deprecations"
             }
         ],
-        "parent": "Gemini 3"
+        "apiId": "gemini-3.1-pro-preview",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "预览版"
     },
     {
         "modelName": "Gemini 3.5 Flash",
@@ -63,7 +1022,7 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2026-05-19",
-        "description": "Gemini 3.5 Flash 是 Google DeepMind 推出的 Gemini 3.5 系列首个稳定模型，面向 agentic coding、多步骤工具调用与长时任务执行优化；支持文本、图片、视频、音频和 PDF 输入，文本输出，提供 1,048,576 输入 token 与 65,536 输出 token。官方称其在 Terminal-Bench 2.1、MCP Atlas、GDPval-AA 与 CharXiv Reasoning 等编码、智能体和多模态理解基准上超过 Gemini 3.1 Pro，并保持 Flash 系列的高速度，适合高并发智能体、代码循环、检索问答与多模态文档理解。",
+        "description": "面向编程、多步工具调用和长程任务的多模态模型。Google AI Studio 已停止提供该版本，API 请求自动转至 Gemini 3.6 Flash。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -71,23 +1030,21 @@
             "代码增强",
             "工具调用"
         ],
-        "contextWindow": 1048,
-        "maxGenerationTokenLength": 65,
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 64,
         "relatedLinks": [
             {
-                "title": "Gemini 3.5 Flash 模型文档",
-                "url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash"
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-3.5-flash"
             },
             {
-                "title": "Gemini 3.5 官方发布公告",
-                "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/"
-            },
-            {
-                "title": "Gemini API 模型总览",
-                "url": "https://ai.google.dev/gemini-api/docs/models"
+                "title": "Gemini API 版本与停用说明",
+                "url": "https://aistudio.google.com/docs/deprecations"
             }
         ],
-        "parent": "Gemini 3.5"
+        "apiId": "gemini-3.5-flash",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "请求转至 Gemini 3.6 Flash"
     },
     {
         "modelName": "Gemini 3 Pro",
@@ -95,7 +1052,7 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-11-18",
-        "description": "Gemini 3 Pro 是 Google 推出的新一代通用多模态模型，基于强化推理与工具使用能力，原生理解文本、图像、音频与视频，支持约 200K 长上下文与更强空间/视觉推理，并提供 Deep Think 模式应对复杂问题；适用于智能编码、检索问答、内容创作与企业级智能体。",
+        "description": "Gemini 3 Pro 预览版支持多模态理解、空间推理和工具调用。Google 已于 2026 年 3 月 9 日关闭该预览接口。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -103,27 +1060,29 @@
             "代码增强",
             "工具调用"
         ],
-        "contextWindow": 1000,
+        "contextWindow": 1024,
         "maxGenerationTokenLength": 64,
         "relatedLinks": [
             {
-                "title": "Gemini 3 官方发布公告",
-                "url": "https://blog.google/products/gemini/gemini-3/"
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-3-pro-preview"
             },
             {
-                "title": "Gemini 3 面向开发者：模型与能力",
-                "url": "https://blog.google/technology/developers/gemini-3-developers/"
+                "title": "Gemini API 版本与停用说明",
+                "url": "https://aistudio.google.com/docs/deprecations"
             }
         ],
-        "parent": "Gemini 3"
+        "apiId": "gemini-3-pro-preview",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "Gemini API 已下线"
     },
     {
         "modelName": "Gemini 3 Flash Preview",
         "company": "Google",
         "country": "美国",
         "openSourceStatus": "闭源",
-        "releaseDate": "2025-12",
-        "description": "Gemini 3 Flash Preview 是 Google Gemini 3 系列面向速度、规模与前沿智能平衡的预览模型，支持文本、图像、视频、音频和 PDF 输入并输出文本；提供 1,048,576 输入 token 与 65,536 输出 token，支持缓存、代码执行、文件搜索、函数调用、搜索 grounding、结构化输出、Thinking 与 URL context，适合高并发多模态理解和生产级工具调用场景。",
+        "releaseDate": "2025-12-17",
+        "description": "兼顾响应速度和推理能力的多模态预览模型，可接收文字、图像、视频、音频和 PDF，输出文字。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -131,19 +1090,21 @@
             "代码增强",
             "工具调用"
         ],
-        "contextWindow": 1000,
-        "maxGenerationTokenLength": 65,
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 64,
         "relatedLinks": [
             {
-                "title": "Gemini API 模型总览：Gemini 3 Flash Preview",
-                "url": "https://ai.google.dev/gemini-api/docs/models"
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-3-flash-preview"
             },
             {
-                "title": "Gemini API 版本说明",
-                "url": "https://ai.google.dev/gemini-api/docs/changelog"
+                "title": "Gemini API 版本与停用说明",
+                "url": "https://aistudio.google.com/docs/deprecations"
             }
         ],
-        "parent": "Gemini 3"
+        "apiId": "gemini-3-flash-preview",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "预览版"
     },
     {
         "modelName": "Gemini 2.0 Flash-Lite",
@@ -151,25 +1112,27 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-02-25",
-        "description": "Gemini 2.0 Flash-Lite 是 2.0 Flash 的轻量级变体，优化极致延迟与成本，提供 1M 上下文窗口并支持多模态输入（文本/图片/音频/视频/PDF），文本输出，适合大规模并发与边缘部署。",
+        "description": "Gemini 2.0 系列的轻量模型，用于高并发的多模态理解和文本生成。Gemini API 接口已于 2026 年 6 月 1 日关闭。",
         "modelTags": [
             "视觉理解",
             "文本生成",
             "工具调用"
         ],
-        "contextWindow": 1000,
+        "contextWindow": 1024,
         "maxGenerationTokenLength": 8,
         "relatedLinks": [
             {
-                "title": "Gemini 模型总览",
-                "url": "https://ai.google.dev/gemini-api/docs/models"
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-2.0-flash-lite"
             },
             {
-                "title": "版本说明（包含 2.0 Flash‑Lite 上线）",
-                "url": "https://ai.google.dev/gemini-api/docs/changelog"
+                "title": "Gemini API 版本与停用说明",
+                "url": "https://aistudio.google.com/docs/deprecations"
             }
         ],
-        "parent": "Gemini 2"
+        "apiId": "gemini-2.0-flash-lite",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "Gemini API 已下线"
     },
     {
         "modelName": "Gemini 2.5 Pro",
@@ -177,56 +1140,56 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-06-17",
-        "description": "Gemini 2.5 Pro 是当前最先进的思考型模型，面向复杂代码/数学/STEM 推理与长上下文理解，支持 1M 上下文、最高约 65K 输出，提供结构化输出、函数调用、文件搜索与代码执行能力。",
+        "description": "面向代码、数学推理与长上下文理解的思考模型。自 2026 年 12 月 1 日起，Gemini API 请求已自动转至 Gemini 3.8 Flash。",
         "modelTags": [
             "视觉理解",
             "文本生成",
             "工具调用",
             "代码增强"
         ],
-        "contextWindow": 1000,
-        "maxGenerationTokenLength": 65,
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 64,
         "relatedLinks": [
             {
-                "title": "Gemini 2.5 Pro（模型页）",
-                "url": "https://ai.google.dev/gemini-api/docs/models#gemini-2-5-pro"
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-2.5-pro"
             },
             {
-                "title": "长上下文说明",
-                "url": "https://ai.google.dev/gemini-api/docs/long-context"
-            },
-            {
-                "title": "词元与计数",
-                "url": "https://ai.google.dev/gemini-api/docs/tokens"
+                "title": "Gemini API 版本与停用说明",
+                "url": "https://aistudio.google.com/docs/deprecations"
             }
         ],
-        "parent": "Gemini 2.5"
+        "apiId": "gemini-2.5-pro",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "请求转至 Gemini 3.8 Flash"
     },
     {
         "modelName": "Gemini 2.5 Flash",
         "company": "Google",
         "country": "美国",
         "openSourceStatus": "闭源",
-        "releaseDate": "2025-06-26",
-        "description": "Gemini 2.5 Flash 主打低成本与高吞吐，在保持 1M 上下文的同时提供更快响应；输出上限约 8K，支持结构化输出与函数调用，适合生产级对话、检索型与轻量推理场景。",
+        "releaseDate": "2025-06-17",
+        "description": "支持结构化输出与函数调用的多模态思考模型。自 2026 年 12 月 1 日起，Gemini API 请求已自动转至 Gemini 3.8 Flash。",
         "modelTags": [
             "视觉理解",
             "文本生成",
             "工具调用"
         ],
-        "contextWindow": 1000,
-        "maxGenerationTokenLength": 8,
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 64,
         "relatedLinks": [
             {
-                "title": "Gemini 2.5 Flash（模型页）",
-                "url": "https://ai.google.dev/gemini-api/docs/models#gemini-2-5-flash"
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-2.5-flash"
             },
             {
-                "title": "长上下文说明",
-                "url": "https://ai.google.dev/gemini-api/docs/long-context"
+                "title": "Gemini API 版本与停用说明",
+                "url": "https://aistudio.google.com/docs/deprecations"
             }
         ],
-        "parent": "Gemini 2.5"
+        "apiId": "gemini-2.5-flash",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "请求转至 Gemini 3.8 Flash"
     },
     {
         "modelName": "Gemini 2.5 Flash-Lite",
@@ -234,25 +1197,26 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-07-22",
-        "description": "Gemini 2.5 Flash-Lite 是 2.5 Flash 的更轻量版本，面向极致成本与延迟优化，提供 1M 上下文与约 8K 输出，适合大规模批量与实时推送。",
+        "description": "Gemini 2.5 的轻量版本，支持长上下文、结构化输出和工具调用，可用于批量分类及多模态信息提取。",
         "modelTags": [
             "视觉理解",
             "文本生成",
             "工具调用"
         ],
-        "contextWindow": 1000,
-        "maxGenerationTokenLength": 8,
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 64,
         "relatedLinks": [
             {
-                "title": "版本说明（包含 2.5 Flash‑Lite 上线）",
-                "url": "https://ai.google.dev/gemini-api/docs/changelog"
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-lite"
             },
             {
-                "title": "Gemini 模型总览",
-                "url": "https://ai.google.dev/gemini-api/docs/models"
+                "title": "Gemini API 版本与停用说明",
+                "url": "https://aistudio.google.com/docs/deprecations"
             }
         ],
-        "parent": "Gemini 2.5"
+        "apiId": "gemini-2.5-flash-lite",
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "Nano Banana (Gemini 2.5 Flash Image)",
@@ -260,7 +1224,7 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-08-26",
-        "description": "Nano Banana（Gemini 2.5 Flash Image）是面向消费级的图像编辑模型，强调主体相似度与多图混合，支持多轮编辑与风格迁移，并在 Gemini 应用原生集成；适用于人像修饰、合成场景与社媒素材创作。",
+        "description": "支持多图融合和多轮编辑的图像模型，可按提示调整风格、背景或主体细节。",
         "modelTags": [
             "图片生成",
             "视觉理解"
@@ -268,15 +1232,18 @@
         "maxOutputResolution": "1024*1024",
         "relatedLinks": [
             {
-                "title": "Nano Banana 官方发布（Gemini 图像编辑重大升级）",
-                "url": "https://blog.google/products/gemini/updated-image-editing-model/"
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-2.5-flash-image"
             },
             {
-                "title": "Nano Banana 将登陆 Lens、Photos 等产品",
-                "url": "https://blog.google/technology/ai/nano-banana-google-products/"
+                "title": "Gemini API 版本与停用说明",
+                "url": "https://aistudio.google.com/docs/deprecations"
             }
         ],
-        "parent": "Nano Banana"
+        "contextWindow": 64,
+        "maxGenerationTokenLength": 32,
+        "apiId": "gemini-2.5-flash-image",
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "Nano Banana Pro (Gemini 3 Pro Image)",
@@ -284,7 +1251,7 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-11-20",
-        "description": "Nano Banana Pro（Gemini 3 Pro Image）是高保真图像生成与编辑模型，强化文本渲染、世界知识与创意控制（镜头、光线、构图），支持多图融合与人物一致性，最高 4K 输出；适用于海报设计、信息图与产品 Mockup 等专业场景。",
+        "description": "支持最高 4K 输出的图像生成与编辑模型，可结合参考图、文字布局和世界知识生成海报、信息图与设计稿。",
         "modelTags": [
             "图片生成",
             "深度思考",
@@ -293,15 +1260,18 @@
         "maxOutputResolution": "4K",
         "relatedLinks": [
             {
-                "title": "Nano Banana Pro 官方发布（Gemini 3 Pro Image）",
-                "url": "https://blog.google/technology/ai/nano-banana-pro/"
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-3-pro-image"
             },
             {
-                "title": "开发者指南：Nano Banana Pro（2K/4K、创意控制）",
-                "url": "https://blog.google/technology/developers/gemini-3-pro-image-developers/"
+                "title": "Gemini API 版本与停用说明",
+                "url": "https://aistudio.google.com/docs/deprecations"
             }
         ],
-        "parent": "Nano Banana"
+        "contextWindow": 64,
+        "maxGenerationTokenLength": 32,
+        "apiId": "gemini-3-pro-image",
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "Nano Banana 2 (Gemini 3.1 Flash Image)",
@@ -309,7 +1279,7 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2026-02-26",
-        "description": "Nano Banana 2（Gemini 3.1 Flash Image）是 Google DeepMind 推出的最新图像生成与编辑模型，结合 Nano Banana Pro 的世界知识、质量和推理能力与 Gemini Flash 的速度；支持从 512px 到 4K 的多分辨率输出，强化精准文字渲染、翻译本地化、主体一致性、复杂指令遵循和多轮快速编辑，适用于海报、信息图、产品视觉、营销素材和专业创意工作流。",
+        "description": "兼顾图像质量与生成速度的模型，可根据多张参考图生成和编辑图像，支持复杂提示与最高 4K 输出。",
         "modelTags": [
             "图片生成",
             "深度思考",
@@ -318,19 +1288,18 @@
         "maxOutputResolution": "4K",
         "relatedLinks": [
             {
-                "title": "Nano Banana 2 官方发布",
-                "url": "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/"
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-image"
             },
             {
-                "title": "Nano Banana 2 开发者说明",
-                "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-nano-banana-2/"
-            },
-            {
-                "title": "Google DeepMind Gemini Image 模型页",
-                "url": "https://deepmind.google/models/gemini-image/flash/"
+                "title": "Gemini API 版本与停用说明",
+                "url": "https://aistudio.google.com/docs/deprecations"
             }
         ],
-        "parent": "Nano Banana"
+        "contextWindow": 128,
+        "maxGenerationTokenLength": 32,
+        "apiId": "gemini-3.1-flash-image",
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "Imagen 4",
@@ -338,29 +1307,24 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-05-20",
-        "description": "Imagen 4 是 Google DeepMind 最新一代文生图模型，采用潜空间扩散与级联上采样，TPU/JAX 训练，提供最高 2K 分辨率与更准确的排版和文字渲染，支持多风格与多纵横比，并含最高 10× 速度模式；适用于广告创意、品牌视觉、产品设计与社媒内容生成。",
+        "description": "Google DeepMind 的文生图模型，可用于排版和文字渲染。Gemini API 标准版生成接口已于 2026 年 8 月 17 日关闭。",
         "modelTags": [
             "图片生成"
         ],
         "maxOutputResolution": "2K",
         "relatedLinks": [
             {
+                "title": "Gemini API 版本与停用说明",
+                "url": "https://aistudio.google.com/docs/deprecations"
+            },
+            {
                 "title": "Imagen 4 官方模型页",
                 "url": "https://deepmind.google/models/imagen/"
-            },
-            {
-                "title": "Imagen 4 模型卡（PDF）",
-                "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Imagen-4-Model-Card.pdf"
-            },
-            {
-                "title": "Vertex AI 文档：Imagen 4",
-                "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/models/imagen/4-0-generate-001"
-            },
-            {
-                "title": "TechCrunch：Imagen 4 发布报道",
-                "url": "https://techcrunch.com/2025/05/20/imagen-4-is-googles-newest-ai-image-generator/"
             }
-        ]
+        ],
+        "apiStatus": "Gemini API 已下线",
+        "apiId": "imagen-4.0-generate-001",
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "Veo 3.1",
@@ -368,27 +1332,26 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-10-15",
-        "description": "Veo 3.1 由 Google DeepMind 推出，延续 Veo 3 体系并强化音画生成，采用 Transformer 系列技术与大规模多模态数据，显著提升真实感与提示遵循；支持文本/图像到视频、原生语音与音效，提供 Ingredients/Frames/Extend 控制，1080P、最长约 60 秒，适用于影视创意与广告制作。",
+        "description": "支持文本或参考图生成视频，可同步生成对白、环境声和音效。可生成最高 4K 的画面。",
         "modelTags": [
             "视频生成"
         ],
-        "outputImageMaxResolution": "1080P",
-        "maxGenerationVideoDuration": "8",
+        "outputImageMaxResolution": "4K",
+        "maxGenerationVideoDuration": 8,
         "relatedLinks": [
             {
-                "title": "Veo 3.1 更新与 Flow 创作能力（官方博客）",
-                "url": "https://blog.google/technology/ai/veo-updates-flow/"
+                "title": "Gemini API 版本与停用说明",
+                "url": "https://aistudio.google.com/docs/deprecations"
             },
             {
-                "title": "在 Gemini API 中使用 Veo 3.1 生成视频（开发者文档）",
-                "url": "https://ai.google.dev/gemini-api/docs/video"
-            },
-            {
-                "title": "Veo 模型介绍（Google DeepMind）",
-                "url": "https://deepmind.google/models/veo/"
+                "title": "Google AI Studio 模型规格",
+                "url": "https://aistudio.google.com/docs/models/veo-3.1-generate-preview"
             }
         ],
-        "parent": "Veo"
+        "parent": "Veo 3",
+        "apiId": "veo-3.1-generate-preview",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "Gemini API 已下线"
     },
     {
         "modelName": "Veo 3",
@@ -396,26 +1359,24 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-05-20",
-        "description": "Veo 3 是新一代视频生成模型，首次原生支持音频，强化真实物理与口型对齐；基于多年生成视频研究与 Transformer 架构，提升提示解析与时序一致性，输出 1080P 并可生成超过一分钟片段；适用于电影级镜头创作、广告短片、社媒内容与分镜预演。",
+        "description": "支持文字和图片生成视频，可在生成画面的同时生成对白、音效与环境声。",
         "modelTags": [
             "视频生成"
         ],
         "outputImageMaxResolution": "1080P",
-        "maxGenerationVideoDuration": "8",
+        "maxGenerationVideoDuration": 8,
         "relatedLinks": [
+            {
+                "title": "Gemini API 版本与停用说明",
+                "url": "https://aistudio.google.com/docs/deprecations"
+            },
             {
                 "title": "Introducing Veo 3 和 Imagen 4（官方博客）",
                 "url": "https://blog.google/technology/ai/generative-media-models-io-2025/"
-            },
-            {
-                "title": "Veo 模型介绍（Google DeepMind）",
-                "url": "https://deepmind.google/models/veo/"
-            },
-            {
-                "title": "Flow：AI 电影创作工具（官方博客）",
-                "url": "https://blog.google/technology/ai/google-flow-veo-ai-filmmaking-tool/"
             }
         ],
-        "parent": "Veo"
+        "apiStatus": "Gemini API 已下线",
+        "apiId": "veo-3.0-generate-001",
+        "verifiedAt": "2026-12-14"
     }
 ]

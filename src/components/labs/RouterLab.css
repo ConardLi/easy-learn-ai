@@ -1,0 +1,62 @@
+.moe-lab { container-type:inline-size; }
+.moe-heading,.moe-limit,.moe-lab button,.moe-flow li { display:flex; align-items:center; gap:8px; }
+.moe-heading {
+  background:#dff1f5; margin-inline:calc(-1 * var(--bench-pad)); padding:13px var(--bench-pad);
+  font-size:clamp(17px,1.55vw,21px);
+}
+.moe-heading > svg { width:22px; }
+.moe-lab button { min-height:42px; font-size:15px; font-weight:700; justify-content:center; }
+.moe-heading button { margin-left:auto; font-size:13px; }
+.moe-choices { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; padding:18px 0 11px; }
+.moe-choices button,.moe-limit button { border-radius:12px; background:#f1f5ef; border:1px solid #ccddd5; }
+.moe-choices button:hover,.moe-limit button:hover { border-color:#173e34; }
+.moe-choices button[aria-pressed=true],.moe-limit button[aria-pressed=true] {
+  background:#ffda71; border-color:#173e34; box-shadow:0 2px 0 #173e34;
+}
+.moe-flow {
+  position:relative; display:grid; grid-template-columns:19% 1fr 19%; align-items:center;
+  background:radial-gradient(#173e3415 .8px,transparent .9px) center/11px 11px;
+}
+.moe-flow svg { position:absolute; width:64%; height:100%; left:18%; }
+.moe-flow path { stroke:#c6d6d2; fill:none; vector-effect:non-scaling-stroke; stroke-linecap:round; }
+.moe-flow path[data-active=true] { stroke:#208772; }
+.moe-flow ul { display:grid; grid-template-rows:repeat(4,49px); align-items:center; width:min(63%,160px); justify-self:center; z-index:1; }
+.moe-flow li {
+  font-size:14px; font-weight:700; justify-content:space-between; gap:3px; border-radius:11px;
+  background:#f5f6f3; color:#62716b; padding:7px 10%; border:1px solid #dce5de; font-variant-numeric:tabular-nums;
+}
+.moe-flow li[data-active=true] { background:#dcf4e4; border-color:#24816d; color:#105749; }
+.moe-in,.moe-out {
+  background:#173e34; color:white; z-index:1; text-align:center; padding:11px 0; border-radius:15px;
+  font-weight:750; font-size:16px; font-variant-numeric:tabular-nums;
+}
+.moe-out { background:#ffeaaf; color:#173e34; border:1px solid #c4a344; }
+.moe-flow small { display:block; font-size:12px; font-weight:550; }
+.moe-equation { margin:10px 0 14px; padding:7px; font-size:14px; text-align:center; font-variant-numeric:tabular-nums; background:#eff6f7; border-radius:10px; }
+.moe-limit { border-top:1px solid #dde5e1; padding-top:13px; font-size:15px; }
+.moe-limit strong { margin-right:auto; }
+.moe-limit button { width:44px; }
+.moe-lab p { margin-top:12px; color:#4d6d62; font-size:13px; }
+@media(prefers-reduced-motion:no-preference) {
+  .moe-flow path[data-active=true] { stroke-dasharray:6 5; animation:moe-travel .85s ease-out; }
+  .moe-flow li { transition:background .24s,color .24s; }
+  @keyframes moe-travel { from { stroke-dashoffset:44; } }
+}
+@container (max-width:425px) {
+  .moe-flow ul { width:72%; }
+  .moe-flow li { font-size:13px; padding:7px 6%; }
+  .moe-in,.moe-out { font-size:14px; }
+}
+@container (max-width:320px) {
+  .moe-flow ul { width:78%; grid-template-rows:repeat(4,45px); }
+  .moe-flow li,.moe-equation,.moe-in,.moe-out { font-size:12px; }
+  .moe-flow li { padding:6px 5%; }
+  .moe-limit,.moe-choices { gap:5px; }
+  .moe-limit strong,.moe-lab button { font-size:13px; }
+  .moe-limit button { width:35px; min-height:38px; }
+}
+@media(min-width:861px) and (max-height:815px) {
+  .moe-flow ul { grid-template-rows:repeat(4,45px); }
+  .moe-equation { margin-block:6px 9px; }
+  .moe-choices { padding-block:12px 7px; }
+}

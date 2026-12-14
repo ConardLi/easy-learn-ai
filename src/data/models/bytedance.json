@@ -1,5 +1,511 @@
 [
     {
+        "modelName": "Seedance 1.5 Pro",
+        "company": "字节跳动",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2025-12-16",
+        "description": "采用音视频联合生成方法，可同时生成画面、对白、环境音和配乐，适合需要音画同步的短片创作。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "apiStatus": "火山方舟 API 已下线",
+        "relatedLinks": [
+            {
+                "title": "字节跳动 Seed 团队发布说明",
+                "url": "https://seed.bytedance.com/en/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro"
+            },
+            {
+                "title": "火山方舟模型下线及迁移公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-deprecation-notice"
+            }
+        ],
+        "apiId": "doubao-seedance-1-5-pro-251215",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Seed Audio 1.5",
+        "company": "字节跳动",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-30",
+        "description": "可根据文字、图片、参考音频或视频创作音轨，生成角色对白、环境声和配乐。支持按声源分轨及为视频重新配音。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "字节跳动 Seed 团队发布说明",
+                "url": "https://seed.bytedance.com/zh/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production"
+            },
+            {
+                "title": "火山方舟模型发布公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement"
+            }
+        ],
+        "apiId": "doubao-seed-audio-1-5-261128",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Seedance 2.5 Flash",
+        "company": "字节跳动",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11",
+        "description": "Seedance 2.5 的快速版本，支持文字、参考素材和首尾帧生成视频，可编辑或续写片段。单次时长为 4 至 30 秒，可选 480p 或 720p。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "outputImageMaxResolution": "720P",
+        "maxGenerationVideoDuration": 30,
+        "relatedLinks": [
+            {
+                "title": "火山方舟模型发布公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement"
+            },
+            {
+                "title": "火山方舟模型规格",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-list"
+            }
+        ],
+        "parent": "Seedance 2.5",
+        "apiId": "doubao-seedance-2-5-flash-261115",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "doubao-seedream-5.5",
+        "company": "字节跳动",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-09",
+        "description": "图像生成和编辑模型，可直接生成带透明通道的图片，保持多轮编辑中未修改的区域一致。支持拆分出一张底图和最多 99 个图层。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "maxOutputResolution": "2K",
+        "relatedLinks": [
+            {
+                "title": "字节跳动 Seed 团队发布说明",
+                "url": "https://seed.bytedance.com/zh/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5?view_from=homepage_tab"
+            },
+            {
+                "title": "火山方舟模型规格",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-list"
+            },
+            {
+                "title": "火山方舟模型发布公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement"
+            }
+        ],
+        "apiId": "doubao-seedream-5-5-261028",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "doubao-seed-2.1-pro",
+        "company": "字节跳动",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09",
+        "description": "Seed 2.1 Pro 的 9 月版，上下文由 256K 扩展至 1024K。侧重工程代码、长程任务规划和工具反馈处理，可结合图片和视频生成文字或执行界面操作。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 256,
+        "relatedLinks": [
+            {
+                "title": "火山方舟模型规格",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-list"
+            },
+            {
+                "title": "火山方舟模型发布公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement"
+            },
+            {
+                "title": "字节跳动 Seed 团队发布说明",
+                "url": "https://seed.bytedance.com/zh/blog/seed2-1-officially-released-advancing-ai-productivity"
+            }
+        ],
+        "apiId": "doubao-seed-2-1-pro-260915",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "doubao-seed-2.1-lite",
+        "company": "字节跳动",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09",
+        "description": "原生理解文字、图像、视频与音频的轻量模型，支持长上下文、多轮工具调用、编程和图形界面任务。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用",
+            "音频处理"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 256,
+        "relatedLinks": [
+            {
+                "title": "火山方舟模型规格",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-list"
+            },
+            {
+                "title": "火山方舟模型发布公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement"
+            }
+        ],
+        "apiId": "doubao-seed-2-1-lite-260915",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "doubao-seedream-5.0-flash",
+        "company": "字节跳动",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09",
+        "description": "Seedream 5.0 的快速生成版本，支持多语种文字渲染、指定区域编辑和图层拆分，适合交互式设计预览。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "maxOutputResolution": "2K",
+        "relatedLinks": [
+            {
+                "title": "火山方舟模型发布公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement"
+            },
+            {
+                "title": "火山方舟 Seedream 5.0 说明",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/seedream-5-0-pro"
+            }
+        ],
+        "apiId": "doubao-seedream-5-0-flash-260915",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Seedance 2.5",
+        "company": "字节跳动",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-07-31",
+        "description": "支持图片、文字、视频和音频参考，可生成带声音的连续镜头。单次最长 30 秒，支持多轮延长和根据时间戳编辑指定片段，最高输出 4K。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "outputImageMaxResolution": "4K",
+        "maxGenerationVideoDuration": 30,
+        "relatedLinks": [
+            {
+                "title": "字节跳动 Seed 团队发布说明",
+                "url": "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5"
+            },
+            {
+                "title": "火山方舟模型规格",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-list"
+            }
+        ],
+        "apiId": "doubao-seedance-2-5-260628",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "doubao-seedream-5.0-pro",
+        "company": "字节跳动",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-07-08",
+        "description": "可对参考图进行局部重绘，使用坐标、箭头或框选指定要修改的对象。支持多语种文字生成，并能拆出一张底图和最多 16 个图层。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "maxOutputResolution": "2K",
+        "relatedLinks": [
+            {
+                "title": "字节跳动 Seed 团队发布说明",
+                "url": "https://seed.bytedance.com/zh/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro?view_from=homepage_tab"
+            },
+            {
+                "title": "火山方舟 Seedream 5.0 说明",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/seedream-5-0-pro"
+            },
+            {
+                "title": "火山方舟模型规格",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-list"
+            }
+        ],
+        "apiId": "doubao-seedream-5-0-pro-260628",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "doubao-seed-2.1-pro-260628",
+        "company": "字节跳动",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-06-23",
+        "description": "Seed 2.1 Pro 首发版本，支持 256K 上下文。可结合多模态输入拆解复杂任务、调用和检查工具，并修改工程代码。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 256,
+        "maxGenerationTokenLength": 256,
+        "relatedLinks": [
+            {
+                "title": "字节跳动 Seed 团队发布说明",
+                "url": "https://seed.bytedance.com/zh/blog/seed2-1-officially-released-advancing-ai-productivity"
+            },
+            {
+                "title": "火山方舟模型规格",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-list"
+            },
+            {
+                "title": "火山方舟模型发布公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement"
+            }
+        ],
+        "apiId": "doubao-seed-2-1-pro-260628",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "doubao-seed-2.1-turbo",
+        "company": "字节跳动",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-06-23",
+        "description": "Seed 2.1 的低延迟版本，面向大规模并发和批量处理，支持代码任务、多模态理解、界面操作和结构化输出。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 256,
+        "maxGenerationTokenLength": 256,
+        "relatedLinks": [
+            {
+                "title": "字节跳动 Seed 团队发布说明",
+                "url": "https://seed.bytedance.com/zh/blog/seed2-1-officially-released-advancing-ai-productivity"
+            },
+            {
+                "title": "火山方舟模型规格",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-list"
+            },
+            {
+                "title": "火山方舟模型发布公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement"
+            }
+        ],
+        "apiId": "doubao-seed-2-1-turbo-260628",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "doubao-seed-evolving",
+        "company": "字节跳动",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-06",
+        "description": "持续更新的编程与智能体模型，同一接口会随版本迭代。支持文本、图片和视频输入，可规划长程任务、编写代码并根据工具反馈检查执行结果。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 256,
+        "relatedLinks": [
+            {
+                "title": "火山方舟模型发布公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement"
+            },
+            {
+                "title": "火山方舟模型规格",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-list"
+            }
+        ],
+        "apiId": "doubao-seed-evolving",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "doubao-seed-character",
+        "company": "字节跳动",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-06",
+        "description": "面向角色扮演的多模态对话版本，可理解图片、视频与表情，并结合角色设定推进情节。支持深度思考与工具调用。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 128,
+        "maxGenerationTokenLength": 32,
+        "relatedLinks": [
+            {
+                "title": "火山方舟模型发布公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement"
+            },
+            {
+                "title": "火山方舟模型规格",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-list"
+            }
+        ],
+        "apiId": "doubao-seed-character-260628",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Seedance 2.0 Fast",
+        "company": "字节跳动",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-04",
+        "description": "Seedance 2.0 的快速版本，2026 年 4 月在火山方舟全量开放。可基于多种参考素材生成或编辑 4 至 15 秒视频。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "outputImageMaxResolution": "720P",
+        "maxGenerationVideoDuration": 15,
+        "relatedLinks": [
+            {
+                "title": "火山方舟模型发布公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement"
+            },
+            {
+                "title": "火山方舟 Seedance 2.0 说明",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/seedance-2-0"
+            },
+            {
+                "title": "火山方舟模型规格",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-list"
+            }
+        ],
+        "parent": "Seedance 2.0",
+        "apiId": "doubao-seedance-2-0-fast-260128",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "doubao-seed-2.0-mini",
+        "company": "字节跳动",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-02-14",
+        "description": "Seed 2.0 的小型通用模型，面向高并发与快速问答，支持多模态理解、工具调用和结构化输出。所列规格对应 4 月发布的长期支持版。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 256,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "字节跳动 Seed 团队发布说明",
+                "url": "https://seed.bytedance.com/zh/blog/seed-2-0-official-launch"
+            },
+            {
+                "title": "火山方舟模型规格",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-list"
+            },
+            {
+                "title": "火山方舟模型发布公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement"
+            }
+        ],
+        "apiId": "doubao-seed-2-0-mini-260428",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "doubao-seedream-5.0-lite",
+        "company": "字节跳动",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-02-13",
+        "description": "支持图像生成、多参考图编辑与搜索工具，可结合外部信息理解复杂指令。支持 2K 和 3K 输出。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "maxOutputResolution": "3K",
+        "relatedLinks": [
+            {
+                "title": "字节跳动 Seed 团队发布说明",
+                "url": "https://seed.bytedance.com/en/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite"
+            },
+            {
+                "title": "火山引擎图像生成接口",
+                "url": "https://docs.volcengine.com/docs/lake-ai-service/image-generation-seed-ream-series-models?lang=zh"
+            },
+            {
+                "title": "火山方舟模型下线及迁移公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-deprecation-notice"
+            }
+        ],
+        "apiId": "doubao-seedream-5-0-lite-260128",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "火山方舟 API 已下线"
+    },
+    {
+        "modelName": "doubao-seed-1.8",
+        "company": "字节跳动",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2025-12-17",
+        "description": "可读取文本、图片和视频，适用于界面操作、跨应用流程和多步工具调用。上下文窗口为 256K，单次输入最多 224K。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 256,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Seed 模型发布记录",
+                "url": "https://seed.bytedance.com/zh/seed_model_portfolio"
+            },
+            {
+                "title": "火山方舟 Seed 1.8 模型文档",
+                "url": "https://docs.volcengine.com/docs/ark/bytedance-seed-1-8?lang=zh"
+            },
+            {
+                "title": "火山方舟模型下线及迁移公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-deprecation-notice"
+            }
+        ],
+        "apiId": "doubao-seed-1-8-251228",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "火山方舟 API 已下线"
+    },
+    {
         "modelName": "Seed-OSS-36B-Base",
         "company": "字节跳动",
         "country": "中国",
@@ -16,11 +522,11 @@
         "relatedLinks": [
             {
                 "title": "Seed-OSS 官方开源仓库",
-                "url": " https://github.com/ByteDance-Seed/seed-oss "
+                "url": "https://github.com/ByteDance-Seed/seed-oss"
             },
             {
                 "title": "Seed-OSS Releases 页面",
-                "url": " https://github.com/ByteDance-Seed/seed-oss/releases "
+                "url": "https://github.com/ByteDance-Seed/seed-oss/releases"
             }
         ]
     },
@@ -30,7 +536,7 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-10-28",
-        "description": "Doubao‑Seed‑Code 是 Doubao Seed 系列代码增强模型，基于 Transformer/MoE 与多语言代码语料精调，原生 256K 上下文、最大输出可设 32K；兼具文本、图片与视频理解，支持思维链与工具调用。擅长代码生成、补全、重构与跨项目理解，适用于研发提效、单测生成、Bug 修复与开发文档编写。",
+        "description": "面向软件开发的代码模型，支持代码生成、补全、重构和跨项目分析。方舟已将原版接入点迁移至 Seed-Evolving。",
         "modelTags": [
             "代码增强",
             "文本生成",
@@ -42,22 +548,24 @@
         "maxGenerationTokenLength": 32,
         "relatedLinks": [
             {
-                "title": "方舟模型列表（含 doubao-seed-code 规格）",
-                "url": "https://www.volcengine.com/docs/82379/1330310"
+                "title": "火山方舟模型下线及迁移公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-deprecation-notice"
             },
             {
-                "title": "豆包大模型产品页（Seed 系列介绍）",
-                "url": "https://www.volcengine.com/product/doubao"
+                "title": "方舟模型列表（含 doubao-seed-code 规格）",
+                "url": "https://www.volcengine.com/docs/82379/1330310"
             }
-        ]
+        ],
+        "apiId": "doubao-seed-code-preview-251028",
+        "apiStatus": "火山方舟 API 已下线"
     },
     {
         "modelName": "doubao-seed-2.0-code",
         "company": "字节跳动",
         "country": "中国",
         "openSourceStatus": "闭源",
-        "releaseDate": "2026-02",
-        "description": "doubao-seed-2.0-code 是豆包 Seed 2.0 系列面向代码与 Agentic Coding 的专项模型，承接 Seed Code 的长上下文代码理解、重构、测试生成和工具调用能力，适合工程研发提效、仓库级分析、Bug 修复和自动化开发工作流。",
+        "releaseDate": "2026-02-14",
+        "description": "Seed 2.0 系列的代码预览模型，可结合视觉信息处理前端开发任务、理解跨文件依赖，并在开发环境中调用工具。",
         "modelTags": [
             "代码增强",
             "文本生成",
@@ -65,18 +573,28 @@
             "工具调用"
         ],
         "contextWindow": 256,
-        "maxGenerationTokenLength": 32,
+        "maxGenerationTokenLength": 128,
         "relatedLinks": [
             {
-                "title": "火山方舟模型列表（Doubao Seed 系列）",
-                "url": "https://www.volcengine.com/docs/82379/1330310"
+                "title": "字节跳动 Seed 团队发布说明",
+                "url": "https://seed.bytedance.com/zh/blog/seed-2-0-official-launch"
             },
             {
-                "title": "豆包大模型产品页（Seed 系列）",
-                "url": "https://www.volcengine.com/product/doubao"
+                "title": "火山方舟 Seed 2.0 Code 规格",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/model/detail?Id=doubao-seed-2-0-code"
+            },
+            {
+                "title": "火山方舟模型发布公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement"
+            },
+            {
+                "title": "火山方舟模型下线及迁移公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-deprecation-notice"
             }
         ],
-        "parent": "doubao-seed-2.0"
+        "apiId": "doubao-seed-2-0-code-preview-260215",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "火山方舟 API 已下线"
     },
     {
         "modelName": "doubao-seed-1.6",
@@ -84,7 +602,7 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-10-15",
-        "description": "Doubao‑Seed‑1.6 是字节跳动多模态通用模型，采用稀疏 MoE 与强化学习调优，原生 256K 上下文、224K 输入，最大回答可设 32K；支持思考/非思考/自动三种模式，兼容文本、图片与视频理解，具备工具调用与结构化输出，适用于复杂推理、长文档问答、GUI 操作与前端页面编程。",
+        "description": "支持多模态输入与深度思考的通用模型，可结合图文处理问答、编程和工具调用任务。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -95,22 +613,24 @@
         "maxGenerationTokenLength": 32,
         "relatedLinks": [
             {
-                "title": "方舟产品简介（含 doubao-seed-1-6）",
-                "url": "https://www.volcengine.com/docs/82379/1554681"
+                "title": "火山方舟模型下线及迁移公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-deprecation-notice"
             },
             {
-                "title": "方舟模型列表（doubao-seed-1.6 推荐）",
-                "url": "https://www.volcengine.com/docs/82379/1330310"
+                "title": "方舟产品简介（含 doubao-seed-1-6）",
+                "url": "https://www.volcengine.com/docs/82379/1554681"
             }
-        ]
+        ],
+        "apiId": "doubao-seed-1-6-251015",
+        "apiStatus": "火山方舟 API 已下线"
     },
     {
         "modelName": "doubao-seed-2.0-pro",
         "company": "字节跳动",
         "country": "中国",
         "openSourceStatus": "闭源",
-        "releaseDate": "2026-02-15",
-        "description": "doubao-seed-2.0-pro 是火山方舟/豆包 Seed 2.0 系列的高性能通用模型，官方模型列表和应用文档列出 seed-2-0-pro 版本，面向更强多模态理解、深度思考、代码与工具调用场景；适合复杂业务问答、长文档处理、智能体编排和企业级内容生成。",
+        "releaseDate": "2026-02-14",
+        "description": "Seed 2.0 系列的通用高性能模型，支持多模态理解、深度推理、编程和工具调用。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -119,44 +639,59 @@
             "工具调用"
         ],
         "contextWindow": 256,
-        "maxGenerationTokenLength": 32,
+        "maxGenerationTokenLength": 128,
         "relatedLinks": [
             {
-                "title": "火山方舟模型列表（Doubao Seed 系列）",
-                "url": "https://www.volcengine.com/docs/82379/1330310"
+                "title": "字节跳动 Seed 团队发布说明",
+                "url": "https://seed.bytedance.com/zh/blog/seed-2-0-official-launch"
             },
             {
-                "title": "火山方舟工具概述（seed-2-0-pro 示例）",
-                "url": "https://www.volcengine.com/docs/82379/1267885"
+                "title": "火山方舟模型规格",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-list"
+            },
+            {
+                "title": "火山方舟模型发布公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement"
+            },
+            {
+                "title": "火山方舟模型下线及迁移公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-deprecation-notice"
             }
         ],
-        "parent": "doubao-seed-2.0"
+        "apiId": "doubao-seed-2-0-pro-260215",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "火山方舟 API 已进入下线计划"
     },
     {
         "modelName": "doubao-seed-2.0-lite",
         "company": "字节跳动",
         "country": "中国",
         "openSourceStatus": "闭源",
-        "releaseDate": "2026-02-15",
-        "description": "doubao-seed-2.0-lite 是豆包 Seed 2.0 系列的轻量版本，火山方舟文档列出 seed-2-0-lite 模型，面向低延迟、高并发和成本敏感的通用生成、视觉理解与工具调用任务；适合客服、摘要、分类、检索问答和轻量智能体应用。",
+        "releaseDate": "2026-02-14",
+        "description": "Seed 2.0 的轻量版本，适合客服、摘要、分类和多模态理解。所列接口与规格对应 4 月发布的长期支持版。",
         "modelTags": [
             "文本生成",
             "视觉理解",
             "工具调用"
         ],
         "contextWindow": 256,
-        "maxGenerationTokenLength": 32,
+        "maxGenerationTokenLength": 128,
         "relatedLinks": [
             {
-                "title": "火山方舟模型列表（Doubao Seed 系列）",
-                "url": "https://www.volcengine.com/docs/82379/1330310"
+                "title": "字节跳动 Seed 团队发布说明",
+                "url": "https://seed.bytedance.com/zh/blog/seed-2-0-official-launch"
             },
             {
-                "title": "火山方舟工具概述（seed-2-0-lite 示例）",
-                "url": "https://www.volcengine.com/docs/82379/1267885"
+                "title": "火山方舟模型规格",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-list"
+            },
+            {
+                "title": "火山方舟模型发布公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement"
             }
         ],
-        "parent": "doubao-seed-2.0"
+        "apiId": "doubao-seed-2-0-lite-260428",
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "doubao-seed-1.6-flash",
@@ -164,7 +699,7 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-08-28",
-        "description": "Doubao‑Seed‑1.6‑Flash 面向实时推理场景优化，在保持多模态深度思考能力的同时，显著提升生成速度与时延稳定性。原生 256K 上下文、224K 输入，思维链上限 32K，最大输出可配 16K（默认 4K）。支持文本、图片与视频理解，提供 Function Calling、结构化输出与上下文缓存。适合教育切题、快速问答、长图文理解与高并发业务调用。",
+        "description": "面向低延迟交互的 Seed 1.6 分支，可用于图文问答和内容提取。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -175,15 +710,17 @@
         "maxGenerationTokenLength": 16,
         "relatedLinks": [
             {
-                "title": "doubao-seed-1.6-flash 官方规格与定价",
-                "url": "https://www.volcengine.com/docs/82379/1593704"
+                "title": "火山方舟模型下线及迁移公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-deprecation-notice"
             },
             {
-                "title": "方舟模型列表（含 Seed 系列）",
-                "url": "https://www.volcengine.com/docs/82379/1330310"
+                "title": "doubao-seed-1.6-flash 官方规格与定价",
+                "url": "https://www.volcengine.com/docs/82379/1593704"
             }
         ],
-        "parent": "doubao-seed-1.6"
+        "parent": "doubao-seed-1.6",
+        "apiId": "doubao-seed-1-6-flash-250828",
+        "apiStatus": "火山方舟 API 已下线"
     },
     {
         "modelName": "doubao-seed-1.6-thinking",
@@ -191,7 +728,7 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-07-15",
-        "description": "Doubao‑Seed‑1.6‑Thinking 在编程、数学、逻辑推理等基础能力上大幅增强，并新增视觉理解。原生 256K 上下文、224K 输入，思维链可达 32K；根据版本可配置最大回答 16K/32K（默认 4K）。支持 Function Calling、结构化输出与批量推理，适合复杂问题拆解、长文档问答、代码与数学习题求解、分析报告与流程规划等高可靠场景。",
+        "description": "Seed 1.6 系列的推理版本，可处理数学、代码和多步骤问题。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -202,15 +739,17 @@
         "maxGenerationTokenLength": 32,
         "relatedLinks": [
             {
-                "title": "doubao-seed-1.6-thinking 官方规格与定价",
-                "url": "https://www.volcengine.com/docs/82379/1593703"
+                "title": "火山方舟模型下线及迁移公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-deprecation-notice"
             },
             {
-                "title": "方舟模型列表（含 Seed 系列）",
-                "url": "https://www.volcengine.com/docs/82379/1330310"
+                "title": "doubao-seed-1.6-thinking 官方规格与定价",
+                "url": "https://www.volcengine.com/docs/82379/1593703"
             }
         ],
-        "parent": "doubao-seed-1.6"
+        "parent": "doubao-seed-1.6",
+        "apiId": "doubao-seed-1-6-thinking-250715",
+        "apiStatus": "火山方舟 API 已下线"
     },
     {
         "modelName": "doubao-1.5-vision-lite",
@@ -218,7 +757,7 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-03-15",
-        "description": "doubao-1.5-vision-lite 为成本优化的多模态模型，延续 Transformer 架构与图像理解能力，支持文本+图片输入，提供 128K 上下文；在日常图像分类、OCR、简单图文问答等任务表现稳定，适合轻量应用与批量处理场景。官方未公开最大输出 Token 限制。",
+        "description": "面向轻量图文理解任务的模型，可用于图片问答和文字识别。",
         "modelTags": [
             "视觉理解",
             "文本生成"
@@ -227,15 +766,16 @@
         "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
-                "title": "方舟模型列表（含 Doubao 1.5 视觉系列）",
-                "url": "https://www.volcengine.com/docs/82379/1330310"
+                "title": "火山方舟模型下线及迁移公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-deprecation-notice"
             },
             {
-                "title": "豆包大模型产品页（Vision 系列介绍）",
-                "url": "https://www.volcengine.com/product/doubao"
+                "title": "方舟模型列表（含 Doubao 1.5 视觉系列）",
+                "url": "https://www.volcengine.com/docs/82379/1330310"
             }
         ],
-        "parent": "doubao-1.5"
+        "apiId": "doubao-1-5-vision-lite-250315",
+        "apiStatus": "火山方舟 API 已下线"
     },
     {
         "modelName": "doubao-1.5-vision-pro",
@@ -243,7 +783,7 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-03-28",
-        "description": "doubao-1.5-vision-pro 是字节跳动豆包的多模态旗舰模型，基于 Transformer 与自研视觉增强，支持文本、图片与视频输入，提供 128K 上下文与可配置 16K 输出；在文档识别、复杂场景理解与细节问答上表现突出，适用于图文问答、视频解析、企业内容检索与智能质检等场景。",
+        "description": "支持图文和视频理解，可用于文档识别、图表问答和视频内容分析。",
         "modelTags": [
             "视觉理解",
             "文本生成",
@@ -253,15 +793,16 @@
         "maxGenerationTokenLength": 16,
         "relatedLinks": [
             {
-                "title": "方舟模型列表（doubao-1.5-vision-pro 规格）",
-                "url": "https://www.volcengine.com/docs/82379/1330310"
+                "title": "火山方舟模型下线及迁移公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-deprecation-notice"
             },
             {
-                "title": "豆包大模型产品页（Vision Pro 介绍）",
-                "url": "https://www.volcengine.com/product/doubao"
+                "title": "方舟模型列表（doubao-1.5-vision-pro 规格）",
+                "url": "https://www.volcengine.com/docs/82379/1330310"
             }
         ],
-        "parent": "doubao-1.5"
+        "apiId": "doubao-1-5-vision-pro-250328",
+        "apiStatus": "火山方舟 API 已下线"
     },
     {
         "modelName": "doubao-1.5-thinking-vision-pro",
@@ -269,7 +810,7 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-04-28",
-        "description": "doubao-1.5-thinking-vision-pro 面向复杂图文推理，结合深度思考控制与多步链路，支持文本+图片输入，提供 128K 上下文与 16K 输出；在数学题、代码解释、科学图表分析与多轮视觉推理上表现优异，适用于研究辅佐、合规审阅与企业智能分析等场景。",
+        "description": "结合图像理解与深度推理的模型，用于读图解题、文字识别和图表分析。",
         "modelTags": [
             "视觉理解",
             "深度思考",
@@ -280,15 +821,16 @@
         "maxGenerationTokenLength": 16,
         "relatedLinks": [
             {
-                "title": "方舟模型列表（doubao-1.5-thinking-vision-pro 规格）",
-                "url": "https://www.volcengine.com/docs/82379/1330310"
+                "title": "火山方舟模型下线及迁移公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-deprecation-notice"
             },
             {
-                "title": "方舟体验平台：doubao-1.5-thinking-vision-pro-250428",
-                "url": "https://www.volcengine.com/experience/ark?model=doubao-1-5-thinking-vision-pro-250428"
+                "title": "方舟模型列表（doubao-1.5-thinking-vision-pro 规格）",
+                "url": "https://www.volcengine.com/docs/82379/1330310"
             }
         ],
-        "parent": "doubao-1.5"
+        "apiId": "doubao-1-5-thinking-vision-pro-250428",
+        "apiStatus": "火山方舟 API 已下线"
     },
     {
         "modelName": "doubao-1.5-thinking-pro",
@@ -296,7 +838,7 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-04-28",
-        "description": "Doubao‑1.5‑Thinking‑Pro 是面向复杂推理的旗舰模型，采用 Transformer 与深度思考控制，支持 128K 上下文与文本/图片等多模态输入，具备 32K 链式思维与工具调用能力；在数学、编程、科学问答与创意写作表现突出，适合企业检索问答、代码分析与流程决策。",
+        "description": "面向数学、代码与多步逻辑任务的推理模型。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -307,15 +849,16 @@
         "maxGenerationTokenLength": 16,
         "relatedLinks": [
             {
-                "title": "doubao-1.5-thinking-pro 官方规格与文档",
-                "url": "https://www.volcengine.com/docs/82379/1536428"
+                "title": "火山方舟模型下线及迁移公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-deprecation-notice"
             },
             {
-                "title": "豆包大模型产品页",
-                "url": "https://www.volcengine.com/product/doubao"
+                "title": "doubao-1.5-thinking-pro 官方规格与文档",
+                "url": "https://www.volcengine.com/docs/82379/1536428"
             }
         ],
-        "parent": "doubao-1.5"
+        "apiId": "doubao-1-5-thinking-pro-m-250428",
+        "apiStatus": "火山方舟 API 已下线"
     },
     {
         "modelName": "doubao-1.5-pro-256k",
@@ -339,8 +882,7 @@
                 "title": "火山方舟产品页",
                 "url": "https://www.volcengine.com/product/ark"
             }
-        ],
-        "parent": "doubao-1.5"
+        ]
     },
     {
         "modelName": "doubao-1.5-pro-32k",
@@ -348,7 +890,7 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-01-15",
-        "description": "Doubao‑1.5‑Pro‑32k 属于豆包专业版系列，默认 32K 上下文，最新 250115 版本可扩展至 128K；支持最大 12K 输出、工具调用与上下文缓存，在参考问答、摘要、信息抽取与复杂流程编排上表现优秀，适用于内容生产、业务助手与自动化文本处理。",
+        "description": "豆包 1.5 Pro 系列的 32K 版本，用于参考问答、摘要和信息抽取。2026 年 9 月 21 日起，火山方舟将存量接入点迁移至 Seed 2.0 Lite。",
         "modelTags": [
             "文本生成",
             "工具调用"
@@ -357,15 +899,16 @@
         "maxGenerationTokenLength": 12,
         "relatedLinks": [
             {
-                "title": "doubao-1.5-pro-32k 官方规格与文档",
-                "url": "https://www.volcengine.com/docs/82379/1554678"
+                "title": "火山方舟模型下线及迁移公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-deprecation-notice"
             },
             {
-                "title": "火山方舟产品页",
-                "url": "https://www.volcengine.com/product/ark"
+                "title": "doubao-1.5-pro-32k 官方规格与文档",
+                "url": "https://www.volcengine.com/docs/82379/1554678"
             }
         ],
-        "parent": "doubao-1.5"
+        "apiId": "doubao-1-5-pro-32k-250115",
+        "apiStatus": "火山方舟 API 已下线"
     },
     {
         "modelName": "doubao-seedream-4.0",
@@ -381,15 +924,19 @@
         "maxOutputResolution": "4096x4096",
         "relatedLinks": [
             {
-                "title": "图片生成 API（Seedream 4.0，分辨率/能力/参数）",
-                "url": "https://www.volcengine.com/docs/82379/1541523"
+                "title": "火山方舟模型规格",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-list"
             },
             {
-                "title": "开发者社区：Seedream 4.0 4K 超高清与组图创作介绍",
-                "url": "https://developer.volcengine.com/articles/7551000460656967734"
+                "title": "火山方舟模型下线及迁移公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-deprecation-notice"
+            },
+            {
+                "title": "图片生成 API（Seedream 4.0，分辨率/能力/参数）",
+                "url": "https://www.volcengine.com/docs/82379/1541523"
             }
         ],
-        "parent": "doubao-seedream"
+        "apiId": "doubao-seedream-4-0-260415"
     },
     {
         "modelName": "doubao-seedream-3.0-t2i",
@@ -397,7 +944,7 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-04-15",
-        "description": "Doubao‑Seedream‑3.0‑t2i 是中英双语文生图模型，支持原生高分辨率 2K 输出，响应更快；在小字生成、文本排版与指令遵循上的表现显著提升，综合能力接近 GPT‑4o；支持多比例与 JPEG 输出，适合商业海报、产品设计、插画与社媒素材自动化生成。上下文与最大输出 Token 限制官方未公开。",
+        "description": "可根据文字提示生成图片，适合海报、插画和多风格创意设计。",
         "modelTags": [
             "图片生成",
             "视觉理解"
@@ -405,15 +952,16 @@
         "maxOutputResolution": "2048x2048",
         "relatedLinks": [
             {
-                "title": "Seedream 3.0 文生图（模型介绍与规格：2K、价格、IPM）",
-                "url": "https://www.volcengine.com/docs/82379/1555133"
+                "title": "火山方舟模型下线及迁移公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-deprecation-notice"
             },
             {
-                "title": "图片生成 API（Seedream 4.0/3.0/SeedEdit 的 size 参数与范围）",
-                "url": "https://www.volcengine.com/docs/82379/1541523"
+                "title": "Seedream 3.0 文生图（模型介绍与规格：2K、价格、IPM）",
+                "url": "https://www.volcengine.com/docs/82379/1555133"
             }
         ],
-        "parent": "doubao-seedream"
+        "apiId": "doubao-seedream-3-0-t2i-250415",
+        "apiStatus": "火山方舟 API 已下线"
     },
     {
         "modelName": "doubao-seededit-3.0-i2i",
@@ -421,7 +969,7 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-06-28",
-        "description": "Doubao‑SeedEdit‑3.0‑i2i 为图像编辑模型，基于 Seedream 3.0 训练并加入数据融合与奖励模型，擅长在编辑区域精细处理同时保持主体与背景细节；支持文本驱动的风格替换、背景更改、视角与光线转换等，输出 JPEG，适用于人像修饰、商品图改造与视觉设计迭代。",
+        "description": "根据文字指令编辑输入图片，可对目标区域进行替换或局部修改。",
         "modelTags": [
             "图片生成",
             "视觉理解"
@@ -429,15 +977,16 @@
         "maxOutputResolution": "1536x1536",
         "relatedLinks": [
             {
-                "title": "SeedEdit 3.0 图生图模型介绍（价格 0.30 元/张，500 IPM）",
-                "url": "https://www.volcengine.com/docs/82379/1729477"
+                "title": "火山方舟模型下线及迁移公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-deprecation-notice"
             },
             {
-                "title": "图片生成 API（SeedEdit 3.0 i2i adaptive 尺寸与预设分辨率）",
-                "url": "https://www.volcengine.com/docs/82379/1541523"
+                "title": "SeedEdit 3.0 图生图模型介绍（价格 0.30 元/张，500 IPM）",
+                "url": "https://www.volcengine.com/docs/82379/1729477"
             }
         ],
-        "parent": "doubao-seedream"
+        "apiId": "doubao-seededit-3-0-i2i-250628",
+        "apiStatus": "火山方舟 API 已下线"
     },
     {
         "modelName": "doubao-seedream-2.0-t2i",
@@ -460,8 +1009,7 @@
                 "title": "Seedream 2.0 技术报告（arXiv 2503.07703）",
                 "url": "https://arxiv.org/abs/2503.07703"
             }
-        ],
-        "parent": "doubao-seedream"
+        ]
     },
     {
         "modelName": "Seedance 1.0",
@@ -474,21 +1022,18 @@
             "视频生成"
         ],
         "outputImageMaxResolution": "1080P",
-        "maxGenerationVideoDuration": "10",
+        "maxGenerationVideoDuration": 10,
         "relatedLinks": [
             {
                 "title": "Seedance 1.0 模型主页（含完整技术报告）",
                 "url": "https://seed.bytedance.com/en/seedance"
             },
             {
-                "title": "Seedance 1.0 技术报告（Publications）",
-                "url": "https://seed.bytedance.com/en/public_papers/seedance-1-0-exploring-the-boundaries-of-video-generation-models"
-            },
-            {
-                "title": "Seed 团队博客：Seedance 1.0 技术报告公开",
-                "url": "https://seed.bytedance.com/en/blog/tech-report-of-seedance-1-0-is-now-publicly-available"
+                "title": "火山方舟模型下线及迁移公告",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-deprecation-notice"
             }
-        ]
+        ],
+        "apiStatus": "火山方舟 1.0 Pro 与 Lite 接口已下线"
     },
     {
         "modelName": "Seedance 2.0",
@@ -496,13 +1041,13 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2026-02-12",
-        "description": "Seedance 2.0 是字节跳动 Seed 团队推出的新一代视频创作模型，采用统一多模态音视频联合生成架构，支持文本、图像、音频和视频四类输入；相比 1.5 版本显著提升复杂交互与运动场景可用率、物理准确性、真实感和可控性，支持最多 9 张图片、3 段视频、3 段音频与自然语言指令混合输入，并可生成 15 秒高质量多镜头音视频输出，适用于影视分镜、广告创意、视频续写编辑、复杂动作叙事和专业音画内容生产。",
+        "description": "支持文字、图像、音频和视频四类参考素材，可生成带声音的视频、编辑指定片段或续写已有镜头。单次时长为 4 至 15 秒，最高支持 4K。",
         "modelTags": [
             "视频生成",
             "音频处理"
         ],
-        "outputImageMaxResolution": "官方未公开",
-        "maxGenerationVideoDuration": "15",
+        "outputImageMaxResolution": "4K",
+        "maxGenerationVideoDuration": 15,
         "relatedLinks": [
             {
                 "title": "Seedance 2.0 模型主页",
@@ -511,8 +1056,17 @@
             {
                 "title": "Seedance 2.0 官方发布博客",
                 "url": "https://seed.bytedance.com/en/blog/seedance-2-0-official-launch"
+            },
+            {
+                "title": "火山方舟 Seedance 2.0 说明",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/seedance-2-0"
+            },
+            {
+                "title": "火山方舟模型规格",
+                "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-list"
             }
         ],
-        "parent": "Seedance"
+        "apiId": "doubao-seedance-2-0-260128",
+        "verifiedAt": "2026-12-14"
     }
 ]

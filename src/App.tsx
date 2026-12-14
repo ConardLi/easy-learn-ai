@@ -3,31 +3,38 @@
  * 配置路由和全局布局
  */
 
-import React from "react";
-import { HashRouter as Router, Routes, Route } from "react-router-dom";
+import React, { lazy } from "react";
+import { HashRouter as Router, Routes, Route, Link } from "react-router-dom";
 import Header from "./components/Header";
 import Home from "./pages/Home";
-import AIKnowledge from "./pages/AIKnowledge";
-import AIKnowledgeDetail from "./pages/AIKnowledgeDetail";
-import AIArticles from "./pages/AIArticles";
-import AIArticleDetail from "./pages/AIArticleDetail";
-import AIApplication from "./pages/AIApplication";
-import AIDaily from "./pages/AIDaily";
-import AITutorial from "./pages/AITutorial";
-import AIModel from "./pages/AIModel";
-import KnowledgePlanet from "./pages/KnowledgePlanet";
-import AIBenchmark from "./pages/AIBenchmark";
-import AIPrompts from "./pages/AIPrompts";
-import PromptMethodology from "./pages/PromptMethodology";
-import AIPromptDetail from "./pages/AIPromptDetail";
-import { DailyDetail } from "./components/daily/DailyDetail";
+import RouteViewport from "./components/RouteViewport";
+
+// 首页直接渲染。各栏目页面、复杂图解和 Markdown 解析器按需下载。
+const AIKnowledge = lazy(() => import("./pages/AIKnowledge"));
+const AIKnowledgeDetail = lazy(() => import("./pages/AIKnowledgeDetail"));
+const AIArticles = lazy(() => import("./pages/AIArticles"));
+const AIArticleDetail = lazy(() => import("./pages/AIArticleDetail"));
+const AIApplication = lazy(() => import("./pages/AIApplication"));
+const AIDaily = lazy(() => import("./pages/AIDaily"));
+const AITutorial = lazy(() => import("./pages/AITutorial"));
+const AIModel = lazy(() => import("./pages/AIModel"));
+const KnowledgePlanet = lazy(() => import("./pages/KnowledgePlanet"));
+const AIBenchmark = lazy(() => import("./pages/AIBenchmark"));
+const AIPrompts = lazy(() => import("./pages/AIPrompts"));
+const PromptMethodology = lazy(() => import("./pages/PromptMethodology"));
+const AIPromptDetail = lazy(() => import("./pages/AIPromptDetail"));
+const DailyDetail = lazy(() =>
+  import("./components/daily/DailyDetail").then(({ DailyDetail }) => ({
+    default: DailyDetail,
+  })),
+);
 
 const App: React.FC = () => {
   return (
-    <Router>
+    <Router future={{ v7_relativeSplatPath: true, v7_startTransition: true }}>
       <div className="min-h-screen bg-white text-ink">
         <Header />
-        <main>
+        <RouteViewport>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/ai-knowledge" element={<AIKnowledge />} />
@@ -45,8 +52,14 @@ const App: React.FC = () => {
             <Route path="/ai-tutorial" element={<AITutorial />} />
             <Route path="/ai-benchmark" element={<AIBenchmark />} />
             <Route path="/knowledge-planet" element={<KnowledgePlanet />} />
+            <Route path="*" element={
+              <section className="py-24 px-6 text-center">
+                <h1 className="font-display text-display-lg mb-6">找不到这个页面</h1>
+                <Link className="btn-stamp bg-butter" to="/">返回首页</Link>
+              </section>
+            } />
           </Routes>
-        </main>
+        </RouteViewport>
       </div>
     </Router>
   );

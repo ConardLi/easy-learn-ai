@@ -3,51 +3,19 @@
  * 封装模型列表数据获取、搜索、筛选、排序和分组逻辑
  */
 
-import { useState, useEffect, useMemo } from 'react';
+import { useListState } from "./useListState";
+import { useMemo } from 'react';
 import { AIModel, SortOption, GroupByOption, ModelFilters } from '../types/model';
-import { modelApiUtils } from '../utils/modelApi';
-import toast from 'react-hot-toast';
 
-/**
- * Hook: 获取模型列表
- */
-export const useModelList = () => {
-  const [modelList, setModelList] = useState<AIModel[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
-
-  useEffect(() => {
-    const loadModelList = async () => {
-      try {
-        setLoading(true);
-        setError(null);
-        console.log('开始获取模型列表...');
-        
-        const data = await modelApiUtils.fetchModelList();
-        console.log('获取到模型数据:', data.length, '个模型');
-        
-        setModelList(data);
-      } catch (error) {
-        const errorMessage = error instanceof Error ? error.message : '未知错误';
-        setError(errorMessage);
-        toast.error(errorMessage);
-        console.error('Failed to load model list:', error);
-      } finally {
-        setLoading(false);
-      }
-    };
-
-    loadModelList();
-  }, []);
-
-  return { modelList, loading, error };
-};
+// 同时兼容模型展示名、API 标识，以及用户输入的全角字符和不同连字符。
+const normalizeQuery = (value: string) =>
+  value.normalize("NFKC").toLowerCase().replace(/[\s_\-‐‑‒–—−]+/g, "");
 
 /**
  * Hook: 模型搜索和筛选
  */
 export const useModelFilters = (modelList: AIModel[]) => {
-  const [filters, setFilters] = useState<ModelFilters>({
+  const [filters, setFilters] = useListState<ModelFilters>("filters", {
     searchQuery: '',
     selectedCompanies: [],
     selectedTags: [],
@@ -75,19 +43,21 @@ export const useModelFilters = (modelList: AIModel[]) => {
     return ['开源', '闭源'];
   }, []);
 
+  const index = useMemo(() => modelList.map(model => normalizeQuery([
+    model.modelName, model.apiId, model.company, model.description, ...model.modelTags,
+  ].join("|"))), [modelList]);
+
   // 应用筛选
   const filteredModels = useMemo(() => {
-    let result = [...modelList];
+    let result = modelList;
 
     // 搜索过滤
-    if (filters.searchQuery.trim()) {
-      const query = filters.searchQuery.toLowerCase();
-      result = result.filter(model =>
-        model.modelName.toLowerCase().includes(query) ||
-        model.company.toLowerCase().includes(query) ||
-        model.description.toLowerCase().includes(query) ||
-        model.modelTags.some(tag => tag.toLowerCase().includes(query))
-      );
+    const query = normalizeQuery(filters.searchQuery);
+    if (query) {
+      result = result.filter((_, i) => index[i].includes(query));
+    }
+    if (filters.verifiedAt) {
+      result = result.filter(model => model.verifiedAt === filters.verifiedAt);
     }
 
     // 公司过滤
@@ -113,14 +83,14 @@ export const useModelFilters = (modelList: AIModel[]) => {
 
     // 上下文窗口过滤
     if (filters.minContextWindow !== undefined) {
-      result = result.filter(model => model.contextWindow >= filters.minContextWindow!);
+      result = result.filter(model => model.contextWindow && model.contextWindow >= filters.minContextWindow!);
     }
     if (filters.maxContextWindow !== undefined) {
-      result = result.filter(model => model.contextWindow <= filters.maxContextWindow!);
+      result = result.filter(model => model.contextWindow && model.contextWindow <= filters.maxContextWindow!);
     }
 
     return result;
-  }, [modelList, filters]);
+  }, [modelList, filters, index]);
 
   const updateFilters = (updates: Partial<ModelFilters>) => {
     setFilters(prev => ({ ...prev, ...updates }));
@@ -136,6 +106,7 @@ export const useModelFilters = (modelList: AIModel[]) => {
   };
 
   const hasActiveFilters = 
+    !!filters.verifiedAt ||
     filters.searchQuery.trim() !== '' ||
     filters.selectedCompanies.length > 0 ||
     filters.selectedTags.length > 0 ||
@@ -159,24 +130,24 @@ export const useModelFilters = (modelList: AIModel[]) => {
  * Hook: 模型排序
  */
 export const useModelSort = (models: AIModel[]) => {
-  const [sortOption, setSortOption] = useState<SortOption>('releaseDate-desc');
+  const [sortOption, setSortOption] = useListState<SortOption>("sort", "releaseDate-desc");
 
   const sortedModels = useMemo(() => {
     const result = [...models];
 
     switch (sortOption) {
       case 'releaseDate-desc':
-        return result.sort((a, b) => 
-          new Date(b.releaseDate).getTime() - new Date(a.releaseDate).getTime()
-        );
+        return result.sort((a, b) => b.releaseDate.localeCompare(a.releaseDate));
       case 'releaseDate-asc':
-        return result.sort((a, b) => 
-          new Date(a.releaseDate).getTime() - new Date(b.releaseDate).getTime()
-        );
+        return result.sort((a, b) => a.releaseDate.localeCompare(b.releaseDate));
       case 'contextWindow-desc':
-        return result.sort((a, b) => b.contextWindow - a.contextWindow);
       case 'contextWindow-asc':
-        return result.sort((a, b) => a.contextWindow - b.contextWindow);
+        return result.sort((a, b) => {
+          if (!a.contextWindow || !b.contextWindow) return Number(!a.contextWindow) - Number(!b.contextWindow);
+          return sortOption === 'contextWindow-desc'
+            ? b.contextWindow - a.contextWindow
+            : a.contextWindow - b.contextWindow;
+        });
       case 'modelName-asc':
         return result.sort((a, b) => a.modelName.localeCompare(b.modelName));
       case 'modelName-desc':
@@ -198,6 +169,7 @@ export const useModelSort = (models: AIModel[]) => {
  */
 export const useModelGroup = (models: AIModel[], groupBy: GroupByOption) => {
   const groupedModels = useMemo(() => {
+    if (!models.length) return {};
     if (groupBy === 'none') {
       return { '所有模型': models };
     }

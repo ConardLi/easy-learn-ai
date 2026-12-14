@@ -13,72 +13,22 @@ import React, { useState } from "react";
 import { Calendar, Lock, Unlock, Tag } from "lucide-react";
 import { AIModel } from "../../types/model";
 import { ModelDetailModal } from "./ModelDetailModal";
+import { companyAccent, countryFlag, formatModelDate, modelSpecs } from "../../utils/modelFormat";
+import { CompanyLogo } from "./CompanyLogo";
 
 interface ModelCardProps {
   model: AIModel;
 }
 
-/** 公司 → 品牌色 strip (循环 5 色，避免乱) */
-const companyAccent = (company: string): string => {
-  const palette = [
-    "bg-butter", // 黄
-    "bg-coral", // 珊瑚
-    "bg-teal", // 深 teal
-    "bg-pop", // 玫粉
-    "bg-butter-deep", // 深黄
-  ];
-  /* 哈希分配，保证同公司始终同色 */
-  let hash = 0;
-  for (let i = 0; i < company.length; i++) {
-    hash = (hash * 31 + company.charCodeAt(i)) % 1000;
-  }
-  return palette[hash % palette.length];
-};
-
-const countryFlag = (country: string): string => {
-  const flags: Record<string, string> = {
-    美国: "🇺🇸",
-    中国: "🇨🇳",
-    英国: "🇬🇧",
-    德国: "🇩🇪",
-    法国: "🇫🇷",
-    加拿大: "🇨🇦",
-    日本: "🇯🇵",
-  };
-  return flags[country] || "🌍";
-};
-
-const formatDate = (dateStr: string): string => {
-  try {
-    const date = new Date(dateStr);
-    return date.toLocaleDateString("zh-CN", {
-      year: "numeric",
-      month: "long",
-    });
-  } catch {
-    return dateStr;
-  }
-};
-
-/** 大数字格式化：1024 → 1M, 128 → 128K, 0 / null → N/A */
-const formatTokenSize = (n: number | undefined): string => {
-  if (!n || n <= 0) return "N/A";
-  if (n >= 1000) {
-    const m = n / 1000;
-    return Number.isInteger(m) ? `${m}M` : `${m.toFixed(1)}M`;
-  }
-  return `${n}K`;
-};
-
-export const ModelCard: React.FC<ModelCardProps> = ({ model }) => {
+export const ModelCard = React.memo(function ModelCard({ model }: ModelCardProps) {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const accent = companyAccent(model.company);
+  const specs = modelSpecs(model);
 
   return (
     <>
-      <div
-        onClick={() => setIsModalOpen(true)}
-        className="group cursor-pointer flex flex-col bg-white border-2 border-ink rounded-2xl shadow-stamp transition-all duration-300 ease-spring hover:-translate-x-1 hover:-translate-y-1 hover:[box-shadow:8px_8px_0_0_#241C15] overflow-hidden"
+      <article
+        className="group relative flex flex-col [content-visibility:auto] [contain-intrinsic-size:auto_295px] bg-white border-2 border-ink rounded-2xl shadow-stamp transition-[transform,box-shadow] duration-200 ease-editorial hover:-translate-y-0.5 hover:shadow-stamp-lg overflow-hidden"
       >
         {/* 顶 strip —— 品牌色，标识公司归属 */}
         <div
@@ -89,20 +39,21 @@ export const ModelCard: React.FC<ModelCardProps> = ({ model }) => {
         <div className="p-5">
           {/* 头部：公司图标 + 模型名 + 元数据 */}
           <div className="flex items-start gap-3.5 mb-4">
-            <div className="flex-shrink-0">
-              <img
-                src={`/imgs/${model.company}.png`}
-                alt={model.company}
-                className="w-12 h-12 rounded-xl object-cover border-2 border-ink/15"
-                onError={(e) => {
-                  e.currentTarget.style.display = "none";
-                }}
-              />
-            </div>
+            <CompanyLogo company={model.company} className="shrink-0 w-12 h-12 rounded-xl border-2 border-ink/15" />
 
             <div className="flex-1 min-w-0">
-              <h3 className="font-display font-extrabold text-[17px] text-ink leading-tight mb-1.5 truncate group-hover:text-ink/85 transition-colors">
-                {model.modelName}
+              <h3 className="font-display font-extrabold text-[17px] text-ink leading-snug mb-1.5">
+                <button
+                  type="button"
+                  aria-haspopup="dialog"
+                  className="text-left max-w-full [overflow-wrap:anywhere] after:absolute after:inset-0"
+                  onClick={(event) => {
+                    event.currentTarget.focus({ preventScroll: true });
+                    setIsModalOpen(true);
+                  }}
+                >
+                  {model.modelName}
+                </button>
               </h3>
               <div className="flex flex-wrap items-center gap-x-3 gap-y-1 font-sans text-[12px] text-ink-secondary">
                 <span className="inline-flex items-center gap-1">
@@ -115,7 +66,7 @@ export const ModelCard: React.FC<ModelCardProps> = ({ model }) => {
                 </span>
                 <span className="inline-flex items-center gap-1">
                   <Calendar className="w-3 h-3" strokeWidth={2.5} />
-                  {formatDate(model.releaseDate)}
+                  {formatModelDate(model.releaseDate)}
                 </span>
                 <span
                   className={`inline-flex items-center gap-1 font-semibold ${model.openSourceStatus === "开源" ? "text-teal" : "text-ink-tertiary"}`}
@@ -131,30 +82,16 @@ export const ModelCard: React.FC<ModelCardProps> = ({ model }) => {
             </div>
           </div>
 
-          {/* 数据格 —— context / output / resolution 三栏，cream 浅底 + ink 边 */}
-          {(!!model.contextWindow ||
-            !!model.maxGenerationTokenLength ||
-            !!model.maxOutputResolution) && (
+          {model.apiStatus && (
+            <div className="mb-3 text-xs font-semibold text-amber-900 bg-amber-50 rounded-lg px-3 py-2">
+              {model.apiStatus}
+            </div>
+          )}
+          {specs.length > 0 && (
             <div className="grid grid-cols-2 gap-2 mb-3">
-              {!!model.contextWindow && (
-                <DataCell
-                  label="上下文"
-                  value={formatTokenSize(model.contextWindow)}
-                />
-              )}
-              {!!model.maxGenerationTokenLength && (
-                <DataCell
-                  label="最大输出"
-                  value={formatTokenSize(model.maxGenerationTokenLength)}
-                />
-              )}
-              {!!model.maxOutputResolution && (
-                <DataCell
-                  label="最大分辨率"
-                  value={model.maxOutputResolution}
-                  full={!model.contextWindow || !model.maxGenerationTokenLength}
-                />
-              )}
+              {specs.map(({ label, value }, index) => (
+                <DataCell key={label} label={label} value={value} full={index === specs.length - 1 && specs.length % 2 === 1} />
+              ))}
             </div>
           )}
 
@@ -179,20 +116,18 @@ export const ModelCard: React.FC<ModelCardProps> = ({ model }) => {
           )}
 
           {/* 描述 */}
-          <p className="font-sans text-[13px] text-ink-secondary leading-[1.6] line-clamp-2">
+          <p className="font-sans text-[13px] text-ink-secondary [overflow-wrap:anywhere] leading-[1.6] line-clamp-2">
             {model.description}
           </p>
         </div>
-      </div>
+      </article>
 
-      <ModelDetailModal
-        model={model}
-        isOpen={isModalOpen}
-        onClose={() => setIsModalOpen(false)}
-      />
+      {isModalOpen && (
+        <ModelDetailModal model={model} onClose={() => setIsModalOpen(false)} />
+      )}
     </>
   );
-};
+});
 
 /** 数据格小组件 —— cream 浅底 + ink 边 + 标签上 / 数字下 */
 const DataCell: React.FC<{ label: string; value: string; full?: boolean }> = ({

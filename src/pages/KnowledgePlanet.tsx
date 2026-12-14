@@ -1,3 +1,5 @@
+import { scrollToContent } from "../utils/scrollToContent";
+import ChapterHeading from "../components/ChapterHeading";
 /**
  * 知识星球 · Mailchimp-Freddie 风
  *
@@ -42,7 +44,6 @@ import {
   Sparkle4,
   Star,
   DotGrid,
-  CircleScribble,
   HandUnderline,
 } from "../components/Decorations";
 import { IllustrationImage } from "../components/IllustrationImage";
@@ -53,15 +54,7 @@ import { IllustrationImage } from "../components/IllustrationImage";
  * 不能用 <a href="#id"> 的浏览器原生锚点跳转，必须程序化滚动。
  */
 const scrollToSection = (id: string): void => {
-  const target = document.getElementById(id);
-  if (!target) return;
-  const reduceMotion =
-    typeof window !== "undefined" &&
-    window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-  target.scrollIntoView({
-    behavior: reduceMotion ? "auto" : "smooth",
-    block: "start",
-  });
+  scrollToContent(document.getElementById(id));
 };
 
 /* ════════════════════════════════════════════════════════════════════
@@ -174,7 +167,7 @@ interface Track {
   accent: AccentKey;
   /** 是否"独家"标 */
   exclusive?: boolean;
-  /** 插画占位 ID —— 待补图的命名约定：/imgs/site/Illustration-TRACK-XX.png */
+  /** 插画 ID 对应 /imgs/guide/TRACK-XX.svg */
   illustrationId: string;
   /** placeholder 上显示的一句话主题（替图后仍可作为 alt） */
   illustrationCaption: string;
@@ -193,7 +186,7 @@ const tracks: Track[] = [
     description: "从行业到原理，从机制到应用，一条线读完。",
     accent: "butter",
     illustrationId: "TRACK-01",
-    illustrationCaption: "翻开的书 + Transformer 草图 + 索引卡",
+    illustrationCaption: "课本上方的灯泡和原子轨道",
     stages: [
       {
         badge: "01",
@@ -259,7 +252,7 @@ const tracks: Track[] = [
     description: "从训练到部署到评估，把工程链路里的每一步走通。",
     accent: "coral",
     illustrationId: "TRACK-02",
-    illustrationCaption: "打开的工具箱 + 量化精度尺 + 试管",
+    illustrationCaption: "服务器与齿轮",
     stages: [
       {
         badge: "6 篇",
@@ -317,7 +310,7 @@ const tracks: Track[] = [
     description: "从基础概念到框架实战，一次性吃透智能体的应用与开发。",
     accent: "teal",
     illustrationId: "TRACK-03",
-    illustrationCaption: "7 个智能体模块组成的知识星图",
+    illustrationCaption: "小机器人拿着地图",
     stages: [
       {
         badge: "[基础概念]",
@@ -392,7 +385,7 @@ const tracks: Track[] = [
     accent: "pop",
     exclusive: true,
     illustrationId: "TRACK-04",
-    illustrationCaption: "console.log 长成 6 级台阶 + 小火箭升空",
+    illustrationCaption: "小机器人坐在工具箱上调试",
     stages: [
       {
         badge: "Ch. 0-4 · 5 篇",
@@ -483,7 +476,7 @@ const tracks: Track[] = [
     accent: "butter-deep",
     exclusive: true,
     illustrationId: "TRACK-05",
-    illustrationCaption: "迷你花园 + 7 个分工小机器人盆栽",
+    illustrationCaption: "在电脑前工作的小龙虾",
     stages: [
       {
         badge: "嫩芽",
@@ -571,86 +564,25 @@ const accentBadgeBg: Record<AccentKey, string> = {
 
 const KnowledgePlanet: React.FC = () => {
   return (
-    <div className="relative bg-white overflow-hidden">
+    <div className="field-guide field-guide--planet relative overflow-hidden">
       {/* ═══════════════════ HERO · 全宽居中邀请条带 ═══════════════════ */}
-      <section className="relative bg-butter border-b-2 border-ink overflow-hidden">
-        <DotGrid
-          className="absolute bottom-10 left-[10%] w-20 h-12 text-ink opacity-40 hidden md:block"
-          color="#241C15"
-          rows={3}
-          cols={5}
-        />
-        <Sparkle4
-          className="absolute top-16 left-[8%] w-7 h-7 text-ink hidden md:block"
-          color="#241C15"
-        />
-        <Star
-          className="absolute top-20 right-[7%] w-8 h-8 -rotate-12 text-coral hidden md:block"
-          color="#E07A5F"
-          filled
-        />
-
-        <div className="relative max-w-[860px] mx-auto px-6 lg:px-10 pt-20 lg:pt-24 pb-16 lg:pb-20 text-center">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-white border-2 border-ink rounded-full shadow-stamp font-sans font-semibold text-[12px] uppercase tracking-wider text-ink mb-8">
-            <Star className="w-3.5 h-3.5" color="#E07A5F" filled />
-            <span>§ 知识星球</span>
-          </div>
-
-          <h1 className="font-display font-extrabold text-display-xl text-ink">
-            <span className="whitespace-nowrap">把好奇心，</span>{" "}
-            <span className="whitespace-nowrap">
-              变成
-              <span className="relative inline-block mx-[0.1em]">
-                <span className="relative z-10">长期</span>
-                <CircleScribble
-                  className="absolute -inset-x-3 -inset-y-2 w-[calc(100%+24px)] h-[calc(100%+16px)] z-0"
-                  color="#E07A5F"
-                />
-              </span>
-              的学习路径。
-            </span>
-          </h1>
-
-          <p className="font-sans font-medium text-[17px] md:text-[19px] leading-[1.65] text-ink/85 max-w-[600px] mx-auto mt-7">
-            付费深度社群，由花园老师独立维护。
-            教程、资料、行业报告、专业答疑——
-            <span className="font-bold">一站读完</span>。
-          </p>
-
-          <div className="flex flex-wrap items-center justify-center gap-3 mt-10">
-            <button
-              type="button"
-              onClick={() => scrollToSection("join")}
-              className="group inline-flex items-center gap-2 px-8 py-4 bg-ink text-butter border-2 border-ink rounded-full font-sans font-extrabold text-[16px] shadow-[6px_6px_0_0_#E07A5F] transition-all duration-250 ease-spring hover:-translate-x-[3px] hover:-translate-y-[3px] hover:[box-shadow:9px_9px_0_0_#E07A5F]"
-            >
-              <span>扫码加入</span>
-              <ArrowDown
-                className="w-5 h-5 transition-transform duration-250 group-hover:translate-y-1"
-                strokeWidth={2.5}
-              />
+      <section className="chapter-mast">
+        <div className="site-width">
+          <ChapterHeading art="planet">
+            花园老师维护的付费学习社群，提供系统课程、学习资料、行业报告和专业答疑。
+          </ChapterHeading>
+          <div className="flex flex-wrap items-center gap-5">
+            <button onClick={() => scrollToSection("curriculum")} className="view-archive">
+              查看课程地图 <ArrowDown size={17} />
             </button>
-            <button
-              type="button"
-              onClick={() => scrollToSection("curriculum")}
-              className="group inline-flex items-center gap-2 px-6 py-4 text-ink font-sans font-semibold text-[15px] hover:underline underline-offset-4 transition-colors"
-            >
-              <span>先看课程地图</span>
-              <ArrowDown
-                className="w-4 h-4 transition-transform duration-250 group-hover:translate-y-0.5"
-                strokeWidth={2.5}
-              />
+            <button onClick={() => scrollToSection("join")} className="inline-flex items-center gap-2 text-sm py-3 font-bold">
+              扫码加入 <ArrowDown size={17} />
             </button>
           </div>
-
-          {/* Stats —— 数字来自海报 1 与 6 海报合计 */}
-          <div className="mt-14 pt-10 border-t-2 border-ink/15">
-            <div className="flex flex-wrap items-center justify-center gap-x-12 gap-y-6">
-              <StatItem value="176" label="深度文档" />
-              <span className="w-px h-10 bg-ink/20 hidden md:inline-block" />
-              <StatItem value="5" label="学习主线" />
-              <span className="w-px h-10 bg-ink/20 hidden md:inline-block" />
-              <StatItem value="10 年" label="持续更新" />
-            </div>
+          <div className="stat-row mt-5 pt-4 border-t flex gap-6 md:gap-12">
+            <StatItem value="176" label="深度文档" />
+            <StatItem value="5" label="学习主线" />
+            <StatItem value="10 年" label="持续更新" />
           </div>
         </div>
       </section>
@@ -660,14 +592,14 @@ const KnowledgePlanet: React.FC = () => {
         id="perks"
         className="relative bg-cream border-b-2 border-ink overflow-hidden scroll-mt-20"
       >
-        <div className="relative max-w-[1280px] mx-auto px-6 lg:px-10 py-20 lg:py-24">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center mb-16">
+        <div className="site-width relative py-8 lg:py-12">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-center mb-8">
             <div className="lg:col-span-5 flex items-center justify-center lg:justify-start">
               <IllustrationImage
-                src="/imgs/site/Illustration-PLANET-A.png"
-                alt="角色坐在书桌前专注学习，周围浮着小星，象征社群陪伴"
+                src="/imgs/guide/study.svg"
+                alt="小机器人在台灯下做笔记"
                 animation="up"
-                className="max-w-[400px]"
+                className="max-w-[300px] aspect-square"
               />
             </div>
 
@@ -720,7 +652,7 @@ const KnowledgePlanet: React.FC = () => {
           cols={6}
         />
 
-        <div className="relative max-w-[1280px] mx-auto px-6 lg:px-10 py-20 lg:py-24">
+        <div className="site-width relative py-8 lg:py-12">
           {/* Section head —— 双栏：左标题 + 右总量 */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-12">
             <div className="lg:col-span-7">
@@ -779,7 +711,7 @@ const KnowledgePlanet: React.FC = () => {
           aria-hidden
         />
 
-        <div className="relative max-w-[1280px] mx-auto px-6 lg:px-10 py-20 lg:py-24">
+        <div className="site-width relative py-8 lg:py-12">
           {/* Section head */}
           <div className="max-w-3xl mb-14">
             <div className="inline-flex items-center gap-1.5 mb-5 font-mono text-[11px] uppercase tracking-[0.22em] text-ink/65">
@@ -815,14 +747,14 @@ const KnowledgePlanet: React.FC = () => {
 
       {/* ═══════════════════════ TEACHER ═══════════════════════ */}
       <section className="relative bg-white border-b-2 border-ink overflow-hidden">
-        <div className="relative max-w-[1280px] mx-auto px-6 lg:px-10 py-20 lg:py-24">
+        <div className="site-width relative py-8 lg:py-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-4 flex items-center justify-center">
               <IllustrationImage
-                src="/imgs/site/Illustration-PLANET-B.png"
+                src="/imgs/site/Illustration-PLANET-B.webp"
                 alt="花园老师卡通头像 · ConardLi"
                 animation="pop"
-                className="max-w-[320px]"
+                className="max-w-[250px] aspect-square"
               />
             </div>
 
@@ -878,7 +810,7 @@ const KnowledgePlanet: React.FC = () => {
           filled
         />
 
-        <div className="relative max-w-[1280px] mx-auto px-6 lg:px-10 py-20 lg:py-24">
+        <div className="site-width relative py-8 lg:py-12">
           <div className="max-w-2xl mb-12">
             <div className="inline-flex items-center gap-2 px-3 py-1 bg-white/10 border-2 border-white/30 rounded-full font-sans font-semibold text-[11px] uppercase tracking-wider text-white mb-5">
               <span>§ 准备好了</span>
@@ -899,6 +831,9 @@ const KnowledgePlanet: React.FC = () => {
             <JoinCard title="限时优惠" caption="新成员专享，先到先得">
               <img
                 src="/imgs/yh.jpg"
+                width={636}
+                height={768}
+                decoding="async"
                 alt="知识星球限时优惠券"
                 className="w-full h-auto max-w-[360px] mx-auto"
                 loading="lazy"
@@ -907,6 +842,9 @@ const KnowledgePlanet: React.FC = () => {
             <JoinCard title="入会二维码" caption="扫码即可申请加入">
               <img
                 src="/imgs/qr.png"
+                width={1125}
+                height={1246}
+                decoding="async"
                 alt="知识星球加入二维码"
                 className="w-full h-auto max-w-[360px] mx-auto"
                 loading="lazy"
@@ -938,20 +876,12 @@ const StatItem: React.FC<{ value: string; label: string }> = ({
 );
 
 const PerkCard: React.FC<{ perk: PerkItem }> = ({ perk }) => {
-  const { num, Icon, title, description, detail, accent } = perk;
-  const accentBg = {
-    butter: "bg-butter",
-    coral: "bg-coral",
-    teal: "bg-teal",
-    cream: "bg-cream",
-  }[accent];
-  const accentText =
-    accent === "coral" || accent === "teal" ? "text-white" : "text-ink";
+  const { num, Icon, title, description, detail } = perk;
 
   return (
-    <article className="group flex flex-col bg-white border-2 border-ink rounded-3xl shadow-stamp-lg transition-all duration-300 ease-spring hover:-translate-x-1 hover:-translate-y-1 hover:[box-shadow:10px_10px_0_0_#241C15] overflow-hidden">
+    <article className="group flex flex-col overflow-hidden">
       <div
-        className={`${accentBg} ${accentText} border-b-2 border-ink px-6 py-5 flex items-center justify-between`}
+        className="perk-head px-6 py-4 flex items-center justify-between"
       >
         <span className="font-serif italic text-[20px]">{num}</span>
         <Icon className="w-7 h-7" strokeWidth={2} />
@@ -983,7 +913,7 @@ const JoinCard: React.FC<{
   caption: string;
   children: React.ReactNode;
 }> = ({ title, caption, children }) => (
-  <div className="bg-white border-2 border-ink rounded-3xl shadow-[8px_8px_0_0_#F4D35E] p-8 lg:p-10">
+  <div className="field-card p-6 lg:p-8">
     <div className="text-center mb-6">
       <h3 className="font-display font-extrabold text-[22px] text-ink mb-1.5">
         {title}
@@ -1011,7 +941,7 @@ const CurriculumTileCard: React.FC<{
   const colorBar = TILE_COLOR_BARS[index % TILE_COLOR_BARS.length];
 
   return (
-    <article className="group flex items-stretch bg-white border-2 border-ink rounded-2xl shadow-stamp overflow-hidden transition-all duration-250 ease-spring hover:-translate-x-[2px] hover:-translate-y-[2px] hover:[box-shadow:6px_6px_0_0_#241C15]">
+    <article className="group flex items-stretch overflow-hidden">
       {/* 左竖色条 —— 唯一的颜色锚点 */}
       <div
         className={`flex-shrink-0 w-1.5 ${colorBar} border-r-2 border-ink`}
@@ -1058,9 +988,9 @@ const TrackCard: React.FC<{ track: Track; index: number }> = ({
   } = track;
 
   return (
-    <article className="relative bg-white border-2 border-ink rounded-3xl shadow-stamp-lg overflow-hidden transition-all duration-300 ease-spring hover:-translate-x-1 hover:-translate-y-1 hover:[box-shadow:10px_10px_0_0_#241C15]">
+    <article className="relative overflow-hidden">
       {/* 顶 strip —— 品牌色 */}
-      <div className={`h-2.5 ${accentStripBg[accent]} border-b-2 border-ink`} />
+      <div className={`track-stripe ${accentStripBg[accent]}`} />
 
       {/* 主体：左 5 / 右 7 双栏 */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-0">
@@ -1082,11 +1012,10 @@ const TrackCard: React.FC<{ track: Track; index: number }> = ({
           <div className="flex-1 flex flex-col items-center justify-center gap-5">
             {/* 插画 */}
             <IllustrationImage
-              src={`/imgs/site/Illustration-${illustrationId}.png`}
+              src={`/imgs/guide/${illustrationId}.svg`}
               alt={illustrationCaption}
               animation="up"
-              className="!w-auto"
-              imgClassName="!w-auto max-h-[200px] max-w-[260px] object-contain"
+              className="max-w-[200px] aspect-square"
             />
 
             {/* 标题 + 副标 紧贴成一组 */}

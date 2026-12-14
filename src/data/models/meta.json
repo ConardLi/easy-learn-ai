@@ -1,11 +1,346 @@
 [
     {
+        "modelName": "Muse Ember 1.1",
+        "company": "Meta",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-12-08",
+        "description": "面向高频工具调用和批量资料处理的轻量模型。可以接收图像、音频、视频或 PDF，在多智能体流程中执行上层模型分配的子任务。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Meta 研究团队发布说明",
+                "url": "https://research.meta.ai/blog/muse-ember-1-1"
+            },
+            {
+                "title": "Meta 模型规格",
+                "url": "https://dev.meta.ai/docs/muse-ember"
+            }
+        ],
+        "apiId": "muse-ember-1.1",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Muse Ember 1.0",
+        "company": "Meta",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-09",
+        "description": "Muse 系列的轻量执行模型，可按请求内容分流任务、调用工具和整理大量多模态记录。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Meta 研究团队发布说明",
+                "url": "https://research.meta.ai/blog/muse-ember"
+            },
+            {
+                "title": "Meta 模型规格",
+                "url": "https://dev.meta.ai/docs/muse-ember"
+            }
+        ],
+        "apiId": "muse-ember-1.0",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Muse Spark Open",
+        "company": "Meta",
+        "country": "美国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-10-15",
+        "description": "开放权重的多模态混合专家模型，总参数 816B，每个 token 激活约 42B。支持自托管，可用于编程助手、工具调用和继续训练。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Meta 研究团队发布说明",
+                "url": "https://research.meta.ai/blog/muse-spark-open"
+            },
+            {
+                "title": "Meta 模型规格",
+                "url": "https://dev.meta.ai/docs/muse-spark-open"
+            }
+        ],
+        "parent": "Muse Spark",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Muse Wonder",
+        "company": "Meta",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-10-12",
+        "description": "通过 Meta Model API 提供预览，也可在 Muse Code 中使用。针对长时间运行的工程任务，可规划步骤、并行调用工具、跨文件修改代码并检查结果。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Meta 官方发布公告",
+                "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/"
+            },
+            {
+                "title": "Meta 模型规格",
+                "url": "https://dev.meta.ai/docs/muse-wonder"
+            }
+        ],
+        "apiId": "muse-wonder-1.0",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "API 预览版"
+    },
+    {
+        "modelName": "Muse Wonder Full",
+        "company": "Meta",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-10-12",
+        "description": "Muse Wonder 的高能力版本，面向复杂编程与长程任务。通过 Muse Code 提供，未在 Meta Model API 中单独开放。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Meta 官方发布公告",
+                "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/"
+            },
+            {
+                "title": "Meta 模型规格",
+                "url": "https://dev.meta.ai/docs/muse-wonder"
+            }
+        ],
+        "parent": "Muse Wonder",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "仅限 Muse Code"
+    },
+    {
+        "modelName": "Muse Spark 1.3",
+        "company": "Meta",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-02",
+        "description": "围绕多步工具调用、浏览器操作和长时间编程改进的多模态模型。标准接口支持更高的推理强度，可用于仓库级开发任务。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Meta 研究团队发布说明",
+                "url": "https://research.meta.ai/blog/introducing-muse-spark-1-3"
+            },
+            {
+                "title": "Meta 模型规格",
+                "url": "https://dev.meta.ai/docs/muse-spark"
+            }
+        ],
+        "parent": "Muse Spark",
+        "apiId": "muse-spark-1.3",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Muse Voice Transcribe",
+        "company": "Meta",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-01",
+        "description": "将语音转成文字，支持实时转写，可用于语音助手、即时字幕与录音整理。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Meta 研究团队发布说明",
+                "url": "https://research.meta.ai/blog/introducing-muse-voice-transcribe"
+            },
+            {
+                "title": "Meta 模型规格",
+                "url": "https://dev.meta.ai/docs/models"
+            }
+        ],
+        "apiId": "muse-voice-transcribe-1.0",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Muse Glimmer",
+        "company": "Meta",
+        "country": "美国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-08-10",
+        "description": "以 Muse Spark 的输出训练的 30B 稠密模型，内置视觉编码器，可在本地理解文本和图片并生成文字。默认上下文为 128K，权重采用 Apache 2.0 许可。",
+        "modelTags": [
+            "文本生成",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 128,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Meta 研究团队发布说明",
+                "url": "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model"
+            },
+            {
+                "title": "Meta 模型规格",
+                "url": "https://dev.meta.ai/docs/muse-glimmer"
+            }
+        ],
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Muse Spark 1.2",
+        "company": "Meta",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-08-05",
+        "description": "与 Muse Code 同期发布，支持结合视觉材料和工具完成编码任务。可读取文本、图像、视频、音频和 PDF，输出文本。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Meta 研究团队发布说明",
+                "url": "https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2"
+            },
+            {
+                "title": "Meta 模型规格",
+                "url": "https://dev.meta.ai/docs/muse-spark"
+            }
+        ],
+        "parent": "Muse Spark",
+        "apiId": "muse-spark-1.2",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Muse Spark 1.1",
+        "company": "Meta",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-07-09",
+        "description": "Muse Spark 在 Meta Model API 上的首个版本，支持多模态输入、长上下文推理和多步工具调用。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Meta 研究团队发布说明",
+                "url": "https://research.meta.ai/blog/introducing-muse-spark-meta-model-api"
+            },
+            {
+                "title": "Meta 模型规格",
+                "url": "https://dev.meta.ai/docs/muse-spark"
+            }
+        ],
+        "parent": "Muse Spark",
+        "apiId": "muse-spark-1.1",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Muse Image",
+        "company": "Meta",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-07-07",
+        "description": "支持根据文字生成图像，也可用参考图进行编辑。可在 Meta AI 和部分社交应用中使用，开发者可通过图像生成接口调用。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Meta 图像模型发布说明",
+                "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl"
+            },
+            {
+                "title": "Meta 模型规格",
+                "url": "https://dev.meta.ai/docs/models"
+            }
+        ],
+        "apiId": "muse-image-1.0",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Muse Spark",
+        "company": "Meta",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-04-08",
+        "description": "Meta Superintelligence Labs 发布的多模态推理模型。首发用于 Meta AI 应用和网站，可结合图片与上下文回答问题，并协调子任务。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Meta 发布 Muse Spark",
+                "url": "https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/"
+            }
+        ],
+        "verifiedAt": "2026-12-14"
+    },
+    {
         "modelName": "Llama 4 Maverick",
         "company": "Meta",
         "country": "美国",
         "openSourceStatus": "开源",
         "releaseDate": "2025-04-05",
-        "description": "Llama 4 Maverick 为原生多模态、指令微调的 MoE 大模型，激活参数约 17B（总参 400B），上下文窗口 1M tokens（分布式推理约 $0.19/MTok，单机约 $0.30–$0.49/MTok）。擅长图文理解、代码、工具调用与多语言，知识截止 2024-08。",
+        "description": "原生图文混合专家模型，128 个专家，总参数约 400B，每个 token 激活约 17B。支持 1M 上下文，可结合图片生成多语言文本和代码。",
         "modelTags": [
             "文本生成",
             "视觉理解",
@@ -14,17 +349,14 @@
             "深度思考"
         ],
         "contextWindow": 1000,
-        "maxGenerationTokenLength": 64,
+        "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
-                "title": "Meta Llama 官网",
-                "url": "https://llama.meta.com/"
-            },
-            {
-                "title": "GitHub: Llama 4 Maverick 新闻",
-                "url": "https://github.com/meta-llama/llama-models/blob/main/NEWS/2025-04-05-llama-4-maverick.md"
+                "title": "Meta 官方模型卡",
+                "url": "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct"
             }
-        ]
+        ],
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "Llama 4 Scout",
@@ -32,7 +364,7 @@
         "country": "美国",
         "openSourceStatus": "开源",
         "releaseDate": "2025-04-05",
-        "description": "Llama 4 Scout 为 10M 上下文的多模态 MoE 模型（17B 激活，16 专家），可在单张 H100 上以 int4 量化推理；预训练 256K 上下文，指令版扩展至 10M，知识截止 2024-08。",
+        "description": "包含 16 个专家的图文模型，总参数约 109B，每个 token 激活约 17B。指令版支持 10M 上下文，适合多文档分析和代码库问答。",
         "modelTags": [
             "文本生成",
             "视觉理解",
@@ -41,17 +373,14 @@
             "深度思考"
         ],
         "contextWindow": 10000,
-        "maxGenerationTokenLength": 64,
+        "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
-                "title": "Meta Llama 官网",
-                "url": "https://llama.meta.com/"
-            },
-            {
-                "title": "GitHub: Llama 4 Scout 新闻",
-                "url": "https://github.com/meta-llama/llama-models/blob/main/NEWS/2025-04-05-llama-4-scout.md"
+                "title": "Meta 官方模型卡",
+                "url": "https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct"
             }
-        ]
+        ],
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "Llama 3.3 70B Instruct",
@@ -83,48 +412,42 @@
         "company": "Meta",
         "country": "美国",
         "openSourceStatus": "开源",
-        "releaseDate": "2024-09-18",
-        "description": "Llama 3.2 11B（含 Vision 变体）支持 128K 上下文，强化多语言与视觉理解，适合轻量部署与多模态应用。",
+        "releaseDate": "2024-09-25",
+        "description": "Llama 3.2 系列的 11B 视觉语言模型，可结合图片和文字进行问答、识别图像内容并生成文字，支持 128K 上下文。",
         "modelTags": [
             "文本生成",
             "视觉理解"
         ],
         "contextWindow": 128,
-        "maxGenerationTokenLength": 16,
+        "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
-                "title": "Meta Llama 官网",
-                "url": "https://llama.meta.com/"
-            },
-            {
-                "title": "GitHub: Llama 3.2",
-                "url": "https://github.com/meta-llama/llama-models"
+                "title": "Meta 官方模型卡",
+                "url": "https://huggingface.co/meta-llama/Llama-3.2-11B-Vision-Instruct"
             }
-        ]
+        ],
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "Llama 3.2 90B",
         "company": "Meta",
         "country": "美国",
         "openSourceStatus": "开源",
-        "releaseDate": "2024-09-18",
-        "description": "Llama 3.2 90B 面向更强的多语言与推理能力，支持 128K 上下文，适合企业应用与长对话。",
+        "releaseDate": "2024-09-25",
+        "description": "Llama 3.2 系列的 90B 视觉语言模型，可结合图片和文字进行问答、识别图像内容并生成文字，支持 128K 上下文。",
         "modelTags": [
             "文本生成",
             "深度思考"
         ],
         "contextWindow": 128,
-        "maxGenerationTokenLength": 32,
+        "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
-                "title": "Meta Llama 官网",
-                "url": "https://llama.meta.com/"
-            },
-            {
-                "title": "GitHub: Llama 3.2",
-                "url": "https://github.com/meta-llama/llama-models"
+                "title": "Meta 官方模型卡",
+                "url": "https://huggingface.co/meta-llama/Llama-3.2-90B-Vision-Instruct"
             }
-        ]
+        ],
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "Llama 3.1 70B",

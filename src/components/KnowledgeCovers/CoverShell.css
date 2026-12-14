@@ -1,0 +1,36 @@
+.knowledge-cover::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 1.5px 1.5px, var(--dot-color) 1px, transparent 1.25px)
+    0 0 / 14px 14px;
+  opacity: var(--dot-opacity);
+}
+
+/* SVG 的定位属性以原点为基准，未定位的悬停图元则绕自己的中心转动。 */
+.knowledge-cover [transform] { transform-origin: 0 0; }
+.knowledge-cover .origin-center:not([transform]) { transform-box: fill-box; }
+
+@media (prefers-reduced-motion: no-preference) {
+  button:focus-visible .knowledge-cover { --cover-motion: 640ms ease-in-out; }
+  @media (hover: hover) {
+    button:hover .knowledge-cover { --cover-motion: 640ms ease-in-out; }
+  }
+
+  /* 仅交互期间定义变量，离开即移除动画。单独的 translate 不覆盖 SVG transform。 */
+  .knowledge-cover .animate-dash-flow { animation: cover-flow var(--cover-motion); }
+  .knowledge-cover .animate-pulse-dot { animation: cover-pulse var(--cover-motion); }
+  .knowledge-cover .animate-wiggle { animation: cover-wiggle var(--cover-motion); }
+  .knowledge-cover .animate-float-y-sm {
+    animation: cover-lift var(--cover-motion);
+    animation-delay: 0s !important;
+  }
+}
+
+@keyframes cover-flow { to { stroke-dashoffset: -18; } }
+@keyframes cover-pulse { 45% { opacity: .3; } }
+@keyframes cover-wiggle {
+  30% { translate: -2px 0; }
+  65% { translate: 2px 0; }
+}
+@keyframes cover-lift { 50% { translate: 0 -4px; } }

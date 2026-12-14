@@ -10,7 +10,7 @@
             "视频生成"
         ],
         "outputImageMaxResolution": "1080P",
-        "maxGenerationVideoDuration": "10",
+        "maxGenerationVideoDuration": 10,
         "relatedLinks": [
             {
                 "title": "Pika 官方 FAQ：模型输出与时长说明（含 2.2）",
@@ -28,12 +28,12 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-11-23",
-        "description": "Pika 2.5 是 Pika 最新视频生成模型，强化真实物理与提示遵循，画面细节更稳定；支持文本/图像到视频与多风格编辑（Pikaffects、Pikadditions、Pikaswaps、Pikatwists），提供 480p/720p/1080p、5/10 秒输出，适合广告创作、叙事短片与社媒内容制作（发布时间官方未公开）。",
+        "description": "Pika 2.5 支持从文字或图片生成视频，并提供 Pikaffects、Pikadditions、Pikaswaps 和 Pikatwists 等编辑功能。可生成 5 秒或 10 秒的片段，提供 480p、720p 和 1080p 输出（发布时间官方未公开）。",
         "modelTags": [
             "视频生成"
         ],
         "outputImageMaxResolution": "1080P",
-        "maxGenerationVideoDuration": "10",
+        "maxGenerationVideoDuration": 10,
         "relatedLinks": [
             {
                 "title": "Pika 官网首页：Pika 2.5 上线文案",
@@ -42,6 +42,38 @@
             {
                 "title": "Pika 定价页：2.5 文生/图生视频分辨率与时长",
                 "url": "https://pika.art/pricing"
+            }
+        ]
+    },
+    {
+        "modelName": "Pika H3 Flex",
+        "company": "Pika",
+        "country": "美国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-10-29",
+        "description": "Pika H3 Flex 基于 MiniMax H3 后训练，使用六步推理生成带同步声音的视频。Pika 托管服务可组合最多 12 份参考素材，分离五条音轨并将视频放大至 4K。公开的适配器权重受 MiniMax H3 社区许可约束。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "Pika H3 Flex 发布与开放范围",
+                "url": "https://pika.art/blog/pika-h3-flex"
+            },
+            {
+                "title": "Pika H3 Flex 技术说明",
+                "url": "https://pika.art/blog/pika-h3-flex-research"
+            },
+            {
+                "title": "Pika 官方模型卡与许可",
+                "url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex"
+            },
+            {
+                "title": "Pika H3 Flex 各任务的 API",
+                "url": "https://dev.pika.art/models/pika/pika-h3-flex"
             }
         ]
     }

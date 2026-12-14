@@ -1,5 +1,234 @@
 [
     {
+        "modelName": "DeepSeek-V4.1-Flash-1017",
+        "company": "DeepSeek",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-10-17",
+        "description": "V4.1 Flash 的 10 月更新版。模型通过自反馈强化学习改进编程能力，能根据界面截图和文字需求搭建项目，再借助工具运行、检验和修改代码。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 384,
+        "relatedLinks": [
+            {
+                "title": "DeepSeek-V4.1-Flash-1017 官方模型卡",
+                "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+            },
+            {
+                "title": "DeepSeek 当前模型与接口对应表",
+                "url": "https://api-docs.deepseek.com/quick_start/pricing"
+            },
+            {
+                "title": "DeepSeek API 更新记录",
+                "url": "https://api-docs.deepseek.com/updates/"
+            }
+        ],
+        "parent": "DeepSeek-V4.1-Flash",
+        "apiId": "deepseek-flash",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "DeepSeek-V4.1-Flash",
+        "company": "DeepSeek",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-09-10",
+        "description": "原生支持图像和文字输入，输出文本。主干网络有 5520 亿参数，另配 1960 亿参数的 Engram 条件记忆模块。读取输入时每个词元激活约 80 亿参数，生成时约 160 亿。官方 Flash 接口已更新至 1017 版。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 384,
+        "relatedLinks": [
+            {
+                "title": "DeepSeek-V4.1-Flash 官方模型卡",
+                "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
+            },
+            {
+                "title": "DeepSeek 当前模型与接口对应表",
+                "url": "https://api-docs.deepseek.com/quick_start/pricing"
+            },
+            {
+                "title": "DeepSeek API 更新记录",
+                "url": "https://api-docs.deepseek.com/updates/"
+            }
+        ],
+        "apiId": "deepseek-flash",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "API 已更新至 1017 版"
+    },
+    {
+        "modelName": "DeepSeek-V4-Flash-Vision-Exp",
+        "company": "DeepSeek",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-08-21",
+        "description": "V4 Flash 的实验性视觉版本，可结合图片和文字分析图表、读取界面并调用工具。独立服务已于 9 月 10 日下线，原接口名转向 V4.1 Flash 系列。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "DeepSeek-V4-Flash-Vision-Exp 官方模型卡",
+                "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp"
+            },
+            {
+                "title": "视觉实验版发布公告",
+                "url": "https://api-docs.deepseek.com/news/news260821/"
+            },
+            {
+                "title": "DeepSeek API 更新记录",
+                "url": "https://api-docs.deepseek.com/updates/"
+            }
+        ],
+        "parent": "DeepSeek-V4-Flash",
+        "apiId": "deepseek-v4-flash-vision-exp",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "原接口转至 V4.1 Flash 系列"
+    },
+    {
+        "modelName": "DeepSeek-V4-Pro-0813",
+        "company": "DeepSeek",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-08-13",
+        "description": "V4 Pro 正式版，改进了跨多步操作的任务规划与代码执行。可按任务复杂程度选用低、高、最高三档思考强度，支持通过 Responses API 接入编程工具。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 384,
+        "relatedLinks": [
+            {
+                "title": "DeepSeek-V4-Pro-0813 官方模型卡",
+                "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813"
+            },
+            {
+                "title": "DeepSeek 当前模型与接口对应表",
+                "url": "https://api-docs.deepseek.com/quick_start/pricing"
+            },
+            {
+                "title": "DeepSeek API 更新记录",
+                "url": "https://api-docs.deepseek.com/updates/"
+            }
+        ],
+        "parent": "DeepSeek-V4-Pro",
+        "apiId": "deepseek-v4-pro",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "DeepSeek-V4-Flash-0731",
+        "company": "DeepSeek",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-07-31",
+        "description": "沿用 V4 Flash 预览版的架构与参数规模，通过重新后训练改善代码编写和工具调用。该版本的独立 API 服务已下线，权重仍可下载。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 384,
+        "relatedLinks": [
+            {
+                "title": "DeepSeek-V4-Flash-0731 官方模型卡",
+                "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731"
+            },
+            {
+                "title": "DeepSeek 当前模型与接口对应表",
+                "url": "https://api-docs.deepseek.com/quick_start/pricing"
+            },
+            {
+                "title": "DeepSeek API 更新记录",
+                "url": "https://api-docs.deepseek.com/updates/"
+            }
+        ],
+        "parent": "DeepSeek-V4-Flash",
+        "apiId": "deepseek-v4-flash",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "该版本的独立 API 已下线"
+    },
+    {
+        "modelName": "DeepSeek-OCR-2",
+        "company": "DeepSeek",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-01-27",
+        "description": "面向文档识别的视觉模型。它能根据页面内容调整视觉信息的读取顺序，将多栏排版、表格和公式等转成便于处理的文本。",
+        "modelTags": [
+            "视觉理解",
+            "文本生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "DeepSeek-OCR-2 官方模型卡",
+                "url": "https://huggingface.co/deepseek-ai/DeepSeek-OCR-2"
+            },
+            {
+                "title": "DeepSeek-OCR-2 官方代码",
+                "url": "https://github.com/deepseek-ai/DeepSeek-OCR-2"
+            }
+        ],
+        "parent": "DeepSeek-OCR",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "DeepSeek-V3.2",
+        "company": "DeepSeek",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2025-12-01",
+        "description": "V3.2 正式版采用稀疏注意力机制处理长文本，支持在思考过程中调用工具。发布时 deepseek-chat 和 deepseek-reasoner 分别提供非思考和思考模式，这两个接口名已不再指向该版本。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "DeepSeek-V3.2 官方模型卡",
+                "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2"
+            },
+            {
+                "title": "V3.2 正式版发布公告",
+                "url": "https://api-docs.deepseek.com/news/news251201"
+            },
+            {
+                "title": "DeepSeek API 更新记录",
+                "url": "https://api-docs.deepseek.com/updates/"
+            }
+        ],
+        "apiId": "deepseek-chat",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "原 API ID 已指向其他版本"
+    },
+    {
         "modelName": "DeepSeek-R1",
         "company": "DeepSeek",
         "country": "中国",
@@ -235,7 +464,7 @@
         "country": "中国",
         "openSourceStatus": "开源",
         "releaseDate": "2026-04-24",
-        "description": "DeepSeek-V4-Pro 是 DeepSeek V4 Preview 系列旗舰模型，采用 MoE 架构（总参数 1.6T、激活参数 49B），支持 Thinking / Non-Thinking 双模式、OpenAI Chat Completions 与 Anthropic API 兼容调用，原生 1M 上下文；官方定位为性能接近顶级闭源模型的高能力开源模型，适合复杂推理、长上下文智能体与企业级代码/研究工作流。",
+        "description": "V4 Pro 的首发预览版，混合专家架构含约 1.6 万亿参数，每个词元激活约 490 亿。支持百万词元上下文，可切换思考模式。官方 Pro 接口已更新至 0813 正式版。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -246,19 +475,21 @@
         "maxGenerationTokenLength": 384,
         "relatedLinks": [
             {
-                "title": "DeepSeek V4 Preview 官方发布（API Docs）",
+                "title": "DeepSeek-V4-Pro 官方模型卡",
+                "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
+            },
+            {
+                "title": "DeepSeek V4 预览版公告",
                 "url": "https://api-docs.deepseek.com/news/news260424"
             },
             {
-                "title": "DeepSeek API 变更日志：V4-Pro / V4-Flash",
-                "url": "https://api-docs.deepseek.com/updates"
-            },
-            {
-                "title": "DeepSeek-V4-Pro Hugging Face 模型页",
-                "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
+                "title": "DeepSeek API 更新记录",
+                "url": "https://api-docs.deepseek.com/updates/"
             }
         ],
-        "parent": "DeepSeek-V4"
+        "apiId": "deepseek-v4-pro",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "API 已更新至 0813 版"
     },
     {
         "modelName": "DeepSeek-V4-Flash",
@@ -266,30 +497,32 @@
         "country": "中国",
         "openSourceStatus": "开源",
         "releaseDate": "2026-04-24",
-        "description": "DeepSeek-V4-Flash 是 DeepSeek V4 Preview 系列的高速轻量版本，MoE 架构总参数 284B、激活参数 13B，支持 1M 上下文与 Thinking / Non-Thinking 双模式；DeepSeek 官方同时将 deepseek-chat 与 deepseek-reasoner 临时路由到 V4-Flash 的非思考/思考模式，适合高吞吐长上下文、智能体工具调用与成本敏感的生产场景。",
+        "description": "V4 Flash 的首发预览版，混合专家架构含约 2840 亿参数，每个词元激活约 130 亿。支持长文档分析和工具调用。独立服务已下线，原模型名转向 V4.1 Flash 系列。",
         "modelTags": [
             "文本生成",
             "深度思考",
-            "工具调用",
-            "代码增强"
+            "代码增强",
+            "工具调用"
         ],
         "contextWindow": 1000,
         "maxGenerationTokenLength": 384,
         "relatedLinks": [
             {
-                "title": "DeepSeek V4 Preview 官方发布（API Docs）",
+                "title": "DeepSeek-V4-Flash 官方模型卡",
+                "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash"
+            },
+            {
+                "title": "DeepSeek V4 预览版公告",
                 "url": "https://api-docs.deepseek.com/news/news260424"
             },
             {
-                "title": "DeepSeek API 变更日志：legacy API 路由到 V4-Flash",
-                "url": "https://api-docs.deepseek.com/updates"
-            },
-            {
-                "title": "DeepSeek-V4-Flash Hugging Face 模型页",
-                "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash"
+                "title": "DeepSeek API 更新记录",
+                "url": "https://api-docs.deepseek.com/updates/"
             }
         ],
-        "parent": "DeepSeek-V4"
+        "apiId": "deepseek-v4-flash",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "原接口转至 V4.1 Flash 系列"
     },
     {
         "modelName": "DeepSeek LLM",

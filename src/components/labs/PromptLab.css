@@ -1,0 +1,42 @@
+.prompt-lab { container-type: inline-size; font-size:15px; }
+.prompt-heading,.prompt-lab button,.prompt-current,.prompt-preview > div {
+  display:flex; align-items:center; gap:8px;
+}
+.prompt-heading {
+  background:#ffedbf; margin-inline:calc(-1 * var(--bench-pad)); padding:13px var(--bench-pad);
+  font-size:clamp(17px,1.55vw,21px);
+}
+.prompt-heading > svg { width:22px; }
+.prompt-lab button { min-height:42px; font-size:14px; font-weight:700; justify-content:center; }
+.prompt-heading button { margin-left:auto; font-size:13px; }
+.prompt-options { display:grid; gap:11px; padding-block:22px; }
+.prompt-options > div {
+  display:grid; grid-template-columns:3.4em 1fr 1fr; align-items:center; gap:10px; font-weight:700;
+}
+.prompt-options button { border:1px solid #cdded5; border-radius:12px; transition:background .18s; }
+.prompt-options button:hover { background:#f6f9ee; }
+.prompt-options button[aria-pressed=true] { background:#dcf3e6; border-color:#188064; color:#0d634f; }
+.prompt-current { background:#fffaeb; border-radius:13px; padding:12px 9px 12px 16px; line-height:1.9; }
+.prompt-current p { flex:1; user-select:all; }
+.prompt-current mark { color:#173e34; background:#ffdf84; font-weight:700; padding:1px 3px; margin:0 2px; border-radius:4px; }
+.prompt-current button { width:42px; border-radius:12px; }
+.prompt-current button svg { width:19px; }
+.prompt-current button:hover { background:#ffe49b; }
+.prompt-feedback { font-size:12px; margin-top:4px; text-align:right; color:#167465; }
+.prompt-preview { margin-top:14px; line-height:1.8; }
+.prompt-preview > div { color:#276451; font-size:13px; font-weight:700; margin-bottom:5px; }
+.prompt-preview ol { list-style:decimal; padding-left:1.4em; }
+.prompt-preview li::marker { font-weight:750; color:#157c67; }
+@media(prefers-reduced-motion:no-preference) {
+  .prompt-preview > :is(ol,p) { animation:lab-arrive .25s var(--ease); }
+}
+@container (max-width:340px) {
+  .prompt-options > div { grid-template-columns:2.4em 1fr 1fr; gap:6px; }
+  .prompt-options { gap:8px; padding-block:15px; font-size:13px; }
+  .prompt-lab button { font-size:13px; }
+  .prompt-current,.prompt-preview { font-size:14px; }
+}
+@media(min-width:861px) and (max-height:815px) {
+  .prompt-options { padding-block:15px; gap:8px; }
+  .prompt-preview { line-height:1.65; }
+}

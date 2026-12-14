@@ -1,5 +1,103 @@
 [
     {
+        "modelName": "Kimi K2.8 Preview",
+        "company": "月之暗面",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-11",
+        "verifiedAt": "2026-12-14",
+        "description": "在 Kimi Code 上线的编程预览版，针对比 K2.7 Code 更复杂的编程和智能体任务优化了思考效率。发布时沿用 Kimi Code 的统一服务标识，未提供独立的版本化 API ID。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Kimi Code 上线记录",
+                "url": "https://www.kimi.com/code/docs/kimi-code/whats-new.html"
+            }
+        ],
+        "parent": "Kimi K2",
+        "apiStatus": "Kimi Code 历史预览版"
+    },
+    {
+        "modelName": "Kimi K2.7 Code",
+        "company": "月之暗面",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-06-12",
+        "verifiedAt": "2026-12-14",
+        "apiId": "kimi-k2.7-code",
+        "description": "面向软件工程、长程编程和工具调用。采用总参数 1T、每个词元激活 32B 的混合专家架构，集成视觉编码器。API 限 11 月 1 日前注册的用户使用，权重已开放。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 256,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Kimi K2.7 Code 官方介绍",
+                "url": "https://www.kimi.com/resources/kimi-k2-7-code"
+            },
+            {
+                "title": "Kimi Code 上线记录",
+                "url": "https://www.kimi.com/code/docs/kimi-code/whats-new.html"
+            },
+            {
+                "title": "Kimi API 模型列表与供应状态",
+                "url": "https://platform.kimi.com/docs/models"
+            }
+        ],
+        "parent": "Kimi K2",
+        "apiStatus": "API 仅限存量用户，预计于 2026 年 12 月底下线"
+    },
+    {
+        "modelName": "Kimi K3.1 Pro",
+        "company": "月之暗面",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-10-23",
+        "verifiedAt": "2026-12-14",
+        "apiId": "kimi-k3.1-pro",
+        "description": "基于 K3 进一步训练的多模态 MoE 模型，总参数 2.8T，每个 Token 激活约 104B 参数。支持 1,048,576 Token 上下文，重点提升长程编程、3D 创作和专业研究。高速版 API 标识为 kimi-k3.1-pro-highspeed。官方已发布权重，使用需遵循 Kimi K3.1 Pro 许可证。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Kimi K3.1 Pro 技术报告",
+                "url": "https://www.kimi.com/en/blog/kimi-k3-1-pro"
+            },
+            {
+                "title": "Kimi K3.1 Pro 开放权重与架构",
+                "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+            },
+            {
+                "title": "Kimi API 模型列表与供应状态",
+                "url": "https://platform.kimi.com/docs/models"
+            },
+            {
+                "title": "Kimi Code 上线记录",
+                "url": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html"
+            }
+        ],
+        "parent": "Kimi K3"
+    },
+    {
         "modelName": "moonshot-v1-8k",
         "company": "月之暗面",
         "country": "中国",
@@ -14,6 +112,10 @@
         "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
+                "title": "Kimi API 模型下线公告",
+                "url": "https://platform.kimi.com/docs/changelog"
+            },
+            {
                 "title": "主要概念：模型列表（moonshot-v1 系列）",
                 "url": "https://platform.moonshot.cn/docs/introduction"
             },
@@ -21,7 +123,8 @@
                 "title": "为什么要推出 Kimi Latest（提及 moonshot-v1 系列与 128k）",
                 "url": "https://platform.moonshot.cn/blog/posts/kimi-latest"
             }
-        ]
+        ],
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "moonshot-v1-32k",
@@ -38,6 +141,10 @@
         "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
+                "title": "Kimi API 模型下线公告",
+                "url": "https://platform.kimi.com/docs/changelog"
+            },
+            {
                 "title": "主要概念：模型列表（moonshot-v1 系列）",
                 "url": "https://platform.moonshot.cn/docs/introduction"
             },
@@ -45,7 +152,8 @@
                 "title": "开始使用 Kimi API（Chat Completions）",
                 "url": "https://platform.moonshot.cn/docs/guide/start-using-kimi-api"
             }
-        ]
+        ],
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "moonshot-v1-128k",
@@ -62,6 +170,10 @@
         "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
+                "title": "Kimi API 模型下线公告",
+                "url": "https://platform.kimi.com/docs/changelog"
+            },
+            {
                 "title": "主要概念：模型列表（moonshot-v1 系列）",
                 "url": "https://platform.moonshot.cn/docs/introduction"
             },
@@ -69,7 +181,8 @@
                 "title": "为什么要推出 Kimi Latest（提及 128k 与 moonshot-v1）",
                 "url": "https://platform.moonshot.cn/blog/posts/kimi-latest"
             }
-        ]
+        ],
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "moonshot-v1-8k-vision-preview",
@@ -87,6 +200,10 @@
         "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
+                "title": "Kimi API 模型下线公告",
+                "url": "https://platform.kimi.com/docs/changelog"
+            },
+            {
                 "title": "使用 Kimi 视觉模型（Vision）官方指南",
                 "url": "https://platform.moonshot.cn/docs/guide/use-kimi-vision-model"
             },
@@ -94,7 +211,8 @@
                 "title": "开放平台 Changelog：vision 模型上线（2025-01-13）",
                 "url": "https://platform.moonshot.cn/blog/posts/changelog"
             }
-        ]
+        ],
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "moonshot-v1-32k-vision-preview",
@@ -112,6 +230,10 @@
         "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
+                "title": "Kimi API 模型下线公告",
+                "url": "https://platform.kimi.com/docs/changelog"
+            },
+            {
                 "title": "使用 Kimi 视觉模型（Vision）官方指南",
                 "url": "https://platform.moonshot.cn/docs/guide/use-kimi-vision-model"
             },
@@ -119,7 +241,8 @@
                 "title": "开放平台 Changelog：vision 模型上线（2025-01-13）",
                 "url": "https://platform.moonshot.cn/blog/posts/changelog"
             }
-        ]
+        ],
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "moonshot-v1-128k-vision-preview",
@@ -137,6 +260,10 @@
         "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
+                "title": "Kimi API 模型下线公告",
+                "url": "https://platform.kimi.com/docs/changelog"
+            },
+            {
                 "title": "使用 Kimi 视觉模型（Vision）官方指南",
                 "url": "https://platform.moonshot.cn/docs/guide/use-kimi-vision-model"
             },
@@ -144,7 +271,8 @@
                 "title": "开放平台 Changelog：vision 模型上线（2025-01-13）",
                 "url": "https://platform.moonshot.cn/blog/posts/changelog"
             }
-        ]
+        ],
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "kimi-k2",
@@ -163,6 +291,10 @@
         "maxGenerationTokenLength": 32,
         "relatedLinks": [
             {
+                "title": "Kimi API 模型下线公告",
+                "url": "https://platform.kimi.com/docs/changelog"
+            },
+            {
                 "title": "Kimi K2 技术报告",
                 "url": "https://arxiv.org/abs/2507.20534"
             },
@@ -174,7 +306,8 @@
                 "title": "Kimi K2 Github 地址",
                 "url": "https://github.com/moonshotai/kimi-K2"
             }
-        ]
+        ],
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "kimi-k2-0905-preview",
@@ -193,6 +326,10 @@
         "maxGenerationTokenLength": 32,
         "relatedLinks": [
             {
+                "title": "Kimi API 模型下线公告",
+                "url": "https://platform.kimi.com/docs/changelog"
+            },
+            {
                 "title": "Kimi K2 技术报告",
                 "url": "https://arxiv.org/abs/2507.20534"
             },
@@ -204,7 +341,8 @@
                 "title": "Kimi K2 Github 地址",
                 "url": "https://github.com/moonshotai/kimi-K2"
             }
-        ]
+        ],
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "kimi-k2-thinking",
@@ -223,6 +361,10 @@
         "maxGenerationTokenLength": 32,
         "relatedLinks": [
             {
+                "title": "Kimi API 模型下线公告",
+                "url": "https://platform.kimi.com/docs/changelog"
+            },
+            {
                 "title": "Kimi K2 快速开始（列出 thinking 版本与 256K）",
                 "url": "https://platform.moonshot.cn/docs/guide/kimi-k2-quickstart"
             },
@@ -234,7 +376,8 @@
                 "title": "Kimi K2 Thinking 模型 Hugging Face 地址",
                 "url": "https://huggingface.co/moonshotai/Kimi-K2-Thinking"
             }
-        ]
+        ],
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "Kimi-VL-A3B-Thinking",
@@ -316,6 +459,10 @@
         "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
+                "title": "Kimi API 模型下线公告",
+                "url": "https://platform.kimi.com/docs/changelog"
+            },
+            {
                 "title": "Kimi K2.5 Hugging Face 开源主页",
                 "url": "https://huggingface.co/moonshotai/Kimi-K2.5"
             },
@@ -328,7 +475,8 @@
                 "url": "https://www.kimi.com/blog/kimi-k2-5.html"
             }
         ],
-        "parent": "Kimi K2.5"
+        "parent": "Kimi K2",
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "Kimi K2.6",
@@ -336,7 +484,7 @@
         "country": "中国",
         "openSourceStatus": "开源",
         "releaseDate": "2026-04-20",
-        "description": "Kimi K2.6 是月之暗面最新多模态 Agent 模型，官方称其为 Kimi 当前最智能模型，支持文本、图片、视频输入，兼具思考/非思考模式与工具调用；提供 256K 上下文，强化长程代码编写、指令遵循、自我纠错和复杂软件工程任务，适合 Agentic Coding、视觉理解与长链路自动化执行。",
+        "description": "Kimi K2.6 是月之暗面的多模态 Agent 模型，支持文本、图片、视频输入，兼具思考/非思考模式与工具调用；提供 256K 上下文，强化长程代码编写、指令遵循、自我纠错和复杂软件工程任务，适合 Agentic Coding、视觉理解与长链路自动化执行。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -347,6 +495,10 @@
         "contextWindow": 256,
         "maxGenerationTokenLength": 32,
         "relatedLinks": [
+            {
+                "title": "Kimi API 模型列表与供应状态",
+                "url": "https://platform.kimi.com/docs/models"
+            },
             {
                 "title": "Kimi K2.6 官方快速开始",
                 "url": "https://platform.kimi.ai/docs/guide/kimi-k2-6-quickstart"
@@ -360,6 +512,44 @@
                 "url": "https://platform.kimi.ai/"
             }
         ],
-        "parent": "Kimi K2"
+        "parent": "Kimi K2",
+        "apiStatus": "API 仅限存量用户，预计于 2026 年 12 月底下线"
+    },
+    {
+        "modelName": "Kimi K3",
+        "company": "月之暗面",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-07-16",
+        "description": "Kimi K3 是月之暗面推出的新一代开放前沿多模态模型，采用 2.8T 参数的超稀疏 MoE 架构，每个 Token 激活 896 个专家中的 16 个，并引入 Kimi Delta Attention、Attention Residuals 与 Stable LatentMoE；原生支持文本、图像和视频理解，提供 1,048,576 Token 上下文，重点强化长周期智能体编码、复杂知识工作、视觉推理与多工具协同。官方已发布模型权重及推理说明。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Kimi K3 官方技术博客",
+                "url": "https://www.kimi.com/blog/kimi-k3"
+            },
+            {
+                "title": "Kimi K3 官方权重与模型卡",
+                "url": "https://huggingface.co/moonshotai/Kimi-K3"
+            },
+            {
+                "title": "Kimi API 模型列表与供应状态",
+                "url": "https://platform.kimi.com/docs/models"
+            },
+            {
+                "title": "Kimi Code 上线记录",
+                "url": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html"
+            }
+        ],
+        "apiId": "kimi-k3",
+        "verifiedAt": "2026-12-14"
     }
 ]

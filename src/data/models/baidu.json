@@ -1,5 +1,87 @@
 [
     {
+        "modelName": "ERNIE 5.5 Flash Preview",
+        "company": "百度",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-11-11",
+        "verifiedAt": "2026-12-14",
+        "apiId": "ernie-5.5-flash-preview",
+        "description": "基于 Flash Base 的首个后训练版本，总参数 280B，每次激活约 14B。适合编程、辅助 3D 建模、办公和创作。已按 Apache 2.0 发布权重。千帆标注的输入和输出上限共享 1M 上下文。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 1000,
+        "relatedLinks": [
+            {
+                "title": "文心发布公告",
+                "url": "https://ernie.baidu.com/zh/release/ernie-5-5-flash-preview/"
+            },
+            {
+                "title": "百度官方权重与许可",
+                "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+            },
+            {
+                "title": "百度智能云千帆模型规格",
+                "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/7m95lyy43-intl-en"
+            }
+        ],
+        "parent": "ERNIE 5.5 Flash Base"
+    },
+    {
+        "modelName": "ERNIE 5.5 Flash Base",
+        "company": "百度",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-11-05",
+        "verifiedAt": "2026-12-14",
+        "description": "面向继续训练与研究的基础模型，采用 280B 总参数、14B 激活参数的混合专家架构。使用约 33.5T Token 预训练，训练序列长度为 128K，微调和推理可扩展到 1M。权重适用文心专用许可，具体条件见模型卡。",
+        "modelTags": [
+            "文本生成",
+            "代码增强"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "百度官方权重与许可",
+                "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Base"
+            },
+            {
+                "title": "文心大模型发布记录",
+                "url": "https://ernie.baidu.com/zh"
+            }
+        ]
+    },
+    {
+        "modelName": "ERNIE-Image",
+        "company": "百度",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-04-15",
+        "verifiedAt": "2026-12-14",
+        "description": "由 8B 单流扩散 Transformer 和提示词增强模块构成。可根据简短描述生成包含中文文字、排版和多对象关系的图片，适合制作海报、图表与信息图。权重采用 Apache 2.0 许可。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "文心技术介绍",
+                "url": "https://ernie.baidu.com/zh/research/posts/ernie-image/"
+            },
+            {
+                "title": "百度官方权重与许可",
+                "url": "https://huggingface.co/baidu/ERNIE-Image"
+            }
+        ]
+    },
+    {
         "modelName": "ERNIE-5.0-Thinking-Preview",
         "company": "百度",
         "country": "中国",
@@ -36,7 +118,7 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2026-05",
-        "description": "ERNIE-5.1-Thinking 是百度文心 5.1 系列的深度思考模型，面向复杂推理、代码与智能体任务；百度智能云产品页将文心大模型 5.1 标注为最新模型，强调多模态、长上下文与企业应用能力，适用于企业问答、研究分析、内容生成与工具调用工作流。",
+        "description": "ERNIE-5.1-Thinking 是百度文心 5.1 系列的深度思考模型，面向复杂推理、代码与智能体任务，强调多模态、长上下文与企业应用能力，适用于企业问答、研究分析、内容生成与工具调用工作流。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -74,11 +156,11 @@
         "relatedLinks": [
             {
                 "title": "最新文心大模型上线千帆，性能飞跃，价格大降",
-                "url": " https://qianfan.cloud.baidu.com/qianfandev/topic/685928 "
+                "url": "https://qianfan.cloud.baidu.com/qianfandev/topic/685928"
             },
             {
                 "title": "文心4.5Turbo、X1Turbo发布（Create2025）",
-                "url": " https://qianfan.cloud.baidu.com/qianfandev/topic/685917 "
+                "url": "https://qianfan.cloud.baidu.com/qianfandev/topic/685917"
             }
         ],
         "parent": "ERNIE-4.5"
@@ -100,11 +182,11 @@
         "relatedLinks": [
             {
                 "title": "最新文心大模型上线千帆，性能飞跃，价格大降",
-                "url": " https://qianfan.cloud.baidu.com/qianfandev/topic/685928 "
+                "url": "https://qianfan.cloud.baidu.com/qianfandev/topic/685928"
             },
             {
                 "title": "文心4.5Turbo、X1Turbo发布（Create2025）",
-                "url": " https://qianfan.cloud.baidu.com/qianfandev/topic/685917 "
+                "url": "https://qianfan.cloud.baidu.com/qianfandev/topic/685917"
             }
         ],
         "parent": "ERNIE-4.5"
@@ -126,11 +208,11 @@
         "relatedLinks": [
             {
                 "title": "最新文心大模型上线千帆，性能飞跃，价格大降",
-                "url": " https://qianfan.cloud.baidu.com/qianfandev/topic/685928 "
+                "url": "https://qianfan.cloud.baidu.com/qianfandev/topic/685928"
             },
             {
                 "title": "文心4.5Turbo、X1Turbo发布（Create2025）",
-                "url": " https://qianfan.cloud.baidu.com/qianfandev/topic/685917 "
+                "url": "https://qianfan.cloud.baidu.com/qianfandev/topic/685917"
             }
         ],
         "parent": "ERNIE-X1"
@@ -178,11 +260,11 @@
         "relatedLinks": [
             {
                 "title": "ERNIE-4.0-Turbo-8K 推理服务 API",
-                "url": " https://cloud.baidu.com/doc/WENXINWORKSHOP/s/7lxwwtafj "
+                "url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/s/7lxwwtafj"
             },
             {
                 "title": "ERNIE-4.0-Turbo-8K-Preview 推理服务 API",
-                "url": " https://cloud.baidu.com/doc/WENXINWORKSHOP/s/flxwku3ea "
+                "url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/s/flxwku3ea"
             }
         ],
         "parent": "ERNIE-4.0"
@@ -203,11 +285,11 @@
         "relatedLinks": [
             {
                 "title": "ERNIE-4.0-Turbo-128K 推理服务 API",
-                "url": " https://cloud.baidu.com/doc/WENXINWORKSHOP/s/7m0oog4ra "
+                "url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/s/7m0oog4ra"
             },
             {
                 "title": "ERNIE 4.0 Turbo 精调服务上线公告（千帆社区）",
-                "url": " https://qianfan.cloud.baidu.com/qianfandev/topic/361594 "
+                "url": "https://qianfan.cloud.baidu.com/qianfandev/topic/361594"
             }
         ],
         "parent": "ERNIE-4.0"
@@ -228,11 +310,11 @@
         "relatedLinks": [
             {
                 "title": "ERNIE-4.0-8K 推理服务 API",
-                "url": " https://cloud.baidu.com/doc/WENXINWORKSHOP/s/clntwmv7t "
+                "url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/s/clntwmv7t"
             },
             {
                 "title": "文心大模型4.0发布（百度百科）",
-                "url": " https://baike.baidu.com/item/ERNIE4.0/64296404 "
+                "url": "https://baike.baidu.com/item/ERNIE4.0/64296404"
             }
         ],
         "parent": "ERNIE-4.0"
@@ -285,7 +367,7 @@
         "relatedLinks": [
             {
                 "title": "ERNIE 4.5 开源发布博客",
-                "url": "https://ernie.baidu.com/blog/posts/ernie4.5/ "
+                "url": "https://ernie.baidu.com/blog/posts/ernie4.5/"
             },
             {
                 "title": "ERNIE-4.5 技术报告",
@@ -293,7 +375,7 @@
             },
             {
                 "title": "PaddlePaddle/ERNIE 官方开源仓库",
-                "url": "https://github.com/PaddlePaddle/ERNIE "
+                "url": "https://github.com/PaddlePaddle/ERNIE"
             }
         ],
         "parent": "ERNIE-4.5"

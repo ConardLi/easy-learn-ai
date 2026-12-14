@@ -1,36 +1,275 @@
 [
     {
-        "modelName": "hunyuan-t1",
+        "modelName": "Hy-MT3-30B-A3B",
+        "company": "腾讯",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-11-24",
+        "description": "腾讯混元开放权重的 30B-A3B 翻译模型。覆盖 102 种语言，采用混合专家架构，适合自托管多语言翻译服务。",
+        "modelTags": [
+            "文本生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "腾讯混元官方模型卡",
+                "url": "https://huggingface.co/tencent/Hy-MT3-30B-A3B"
+            }
+        ],
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Hy-MT3-7B",
+        "company": "腾讯",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-11-24",
+        "description": "腾讯混元开放权重的 7B 翻译模型。覆盖 102 种语言，可在译文中保留指定术语和格式，适合多语言内容翻译。",
+        "modelTags": [
+            "文本生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "腾讯混元官方模型卡",
+                "url": "https://huggingface.co/tencent/Hy-MT3-7B"
+            }
+        ],
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Hy-MT3-1.8B",
+        "company": "腾讯",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-11-24",
+        "description": "腾讯混元开放权重的 1.8B 翻译模型。覆盖 102 种语言，参数规模较小，可用于本地翻译应用。",
+        "modelTags": [
+            "文本生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "腾讯混元官方模型卡",
+                "url": "https://huggingface.co/tencent/Hy-MT3-1.8B"
+            }
+        ],
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Hy-MT3-Pro",
         "company": "腾讯",
         "country": "中国",
         "openSourceStatus": "闭源",
-        "releaseDate": "2025-08-22",
-        "description": "混元 T1 是腾讯推出的强推理与长文本模型，采用 Hybrid-Transformer-Mamba 与 MoE 架构，强化高难数学、复杂逻辑与代码能力，支持工具调用与搜索增强，最大 32K 输入与 64K 输出，解码效率优化；适用于企业问答、研发辅助与决策分析等场景。",
+        "releaseDate": "2026-11-25",
+        "description": "腾讯云 TokenHub 的混元翻译服务，用于专业文档和对译文准确度要求较高的场景。上下文为 8K，单次输入与输出各限 4K。",
+        "modelTags": [
+            "文本生成"
+        ],
+        "contextWindow": 8,
+        "maxGenerationTokenLength": 4,
+        "relatedLinks": [
+            {
+                "title": "腾讯云 TokenHub 模型规格",
+                "url": "https://cloud.tencent.com/document/product/1823/130051"
+            },
+            {
+                "title": "腾讯云 TokenHub 产品动态",
+                "url": "https://cloud.tencent.com/document/product/1823/130675"
+            }
+        ],
+        "apiId": "hy-mt3-pro",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Hy-MT3-Plus",
+        "company": "腾讯",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-25",
+        "description": "腾讯云 TokenHub 的混元翻译服务，适合需要遵循术语和格式指令的翻译任务。上下文为 8K，单次输入与输出各限 4K。",
+        "modelTags": [
+            "文本生成"
+        ],
+        "contextWindow": 8,
+        "maxGenerationTokenLength": 4,
+        "relatedLinks": [
+            {
+                "title": "腾讯云 TokenHub 模型规格",
+                "url": "https://cloud.tencent.com/document/product/1823/130051"
+            },
+            {
+                "title": "腾讯云 TokenHub 产品动态",
+                "url": "https://cloud.tencent.com/document/product/1823/130675"
+            }
+        ],
+        "apiId": "hy-mt3-plus",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Hy-MT3-Lite",
+        "company": "腾讯",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-25",
+        "description": "腾讯云 TokenHub 的混元翻译服务，轻量版本，适合需要快速响应的翻译服务。上下文为 8K，单次输入与输出各限 4K。",
+        "modelTags": [
+            "文本生成"
+        ],
+        "contextWindow": 8,
+        "maxGenerationTokenLength": 4,
+        "relatedLinks": [
+            {
+                "title": "腾讯云 TokenHub 模型规格",
+                "url": "https://cloud.tencent.com/document/product/1823/130051"
+            },
+            {
+                "title": "腾讯云 TokenHub 产品动态",
+                "url": "https://cloud.tencent.com/document/product/1823/130675"
+            }
+        ],
+        "apiId": "hy-mt3-lite",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Hy4 Flash",
+        "company": "腾讯",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-11-16",
+        "description": "混元 Hy4 的轻量多模态分支，支持图片理解、推理、函数调用和结构化输出。文本部分每个 token 激活约 11.3B 参数，适合长文档和多轮工具协作。",
         "modelTags": [
             "文本生成",
             "深度思考",
+            "代码增强",
+            "视觉理解",
             "工具调用"
         ],
-        "contextWindow": 32,
+        "contextWindow": 1024,
         "maxGenerationTokenLength": 64,
         "relatedLinks": [
             {
-                "title": "腾讯混元大模型 产品概述（hunyuan-T1）",
-                "url": "https://cloud.tencent.com/document/product/1729/104753"
+                "title": "腾讯混元官方模型卡",
+                "url": "https://huggingface.co/tencent/Hy4-flash"
             },
             {
-                "title": "混元生文计费概述（模型列表与价格）",
-                "url": "https://cloud.tencent.com/document/product/1729/97731"
+                "title": "腾讯云 TokenHub 模型规格",
+                "url": "https://cloud.tencent.com/document/product/1823/130051"
+            },
+            {
+                "title": "腾讯云 TokenHub 产品动态",
+                "url": "https://cloud.tencent.com/document/product/1823/130675"
             }
-        ]
+        ],
+        "parent": "Hy4",
+        "apiId": "hy4-flash",
+        "verifiedAt": "2026-12-14"
     },
     {
-        "modelName": "hy3-preview",
+        "modelName": "Hy4",
+        "company": "腾讯",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-11-04",
+        "description": "混元多模态混合专家模型，语言主干约 770B 参数，每个文本 token 激活约 49B。可结合图片和长文档推理，支持保留思考内容、调用工具及输出结构化数据。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "腾讯混元官方模型卡",
+                "url": "https://huggingface.co/tencent/Hy4"
+            },
+            {
+                "title": "腾讯云 TokenHub 模型规格",
+                "url": "https://cloud.tencent.com/document/product/1823/130051"
+            },
+            {
+                "title": "腾讯云 TokenHub 产品动态",
+                "url": "https://cloud.tencent.com/document/product/1823/130675"
+            }
+        ],
+        "apiId": "hy4",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Hy-Image-3.5-Preview",
         "company": "腾讯",
         "country": "中国",
         "openSourceStatus": "闭源",
-        "releaseDate": "2026-05",
-        "description": "hy3-preview 是腾讯混元在 TokenHub 与 OpenAI 兼容接口中推荐的新一代预览模型，腾讯文档在多个接口示例中提示原 hyllm、hunyuan-code、hunyuan-turbos 等模型可迁移到 hy3-preview；支持文本生成、复杂推理和工具调用，适合作为混元新一代通用/编码/智能体能力的迁移目标。",
+        "releaseDate": "2026-09",
+        "description": "混元图像生成与编辑预览版，支持文本生成图片、参考图、多轮编辑与搜索增强。可用于制作海报、知识卡片和界面草图。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "腾讯云 TokenHub 模型规格",
+                "url": "https://cloud.tencent.com/document/product/1823/130051"
+            },
+            {
+                "title": "腾讯云图像生成接口",
+                "url": "https://cloud.tencent.com/document/product/1823/135744"
+            },
+            {
+                "title": "腾讯云 WorkBuddy 上线说明",
+                "url": "https://cloud.tencent.com/developer/article/2749902"
+            }
+        ],
+        "apiId": "hy-image-v3.5-preview",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Hy4 Preview",
+        "company": "腾讯",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-08-28",
+        "description": "混元 Hy4 的文本预览模型，采用 770B 混合专家架构，激活约 49B 参数。支持长上下文、深度思考和工具调用。腾讯云接口已于 2026 年 12 月 7 日下线，开放权重仍可下载。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1024,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "腾讯混元官方模型卡",
+                "url": "https://huggingface.co/tencent/Hy4-preview"
+            },
+            {
+                "title": "腾讯云 TokenHub 模型规格",
+                "url": "https://cloud.tencent.com/document/product/1823/130051"
+            },
+            {
+                "title": "腾讯云 TokenHub 产品动态",
+                "url": "https://cloud.tencent.com/document/product/1823/130675"
+            }
+        ],
+        "apiId": "hy4-preview",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "腾讯云接口已下线，可下载权重"
+    },
+    {
+        "modelName": "Hy3",
+        "company": "腾讯",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-07-06",
+        "description": "混元 Hy3 正式版，采用 295B 混合专家架构，每个 token 激活 21B 参数。支持多步推理、代码和工具调用，腾讯云接口输入上限为 192K，输出上限为 128K。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -38,18 +277,174 @@
             "工具调用"
         ],
         "contextWindow": 256,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "腾讯混元官方模型卡",
+                "url": "https://huggingface.co/tencent/Hy3"
+            },
+            {
+                "title": "腾讯云 TokenHub 模型规格",
+                "url": "https://cloud.tencent.com/document/product/1823/130051"
+            },
+            {
+                "title": "腾讯云 TokenHub 产品动态",
+                "url": "https://cloud.tencent.com/document/product/1823/130675"
+            }
+        ],
+        "apiId": "hy3",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Hy-Role",
+        "company": "腾讯",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-06-15",
+        "description": "面向角色扮演的对话模型，可按指定人物设定进行多轮对话和互动剧情创作。",
+        "modelTags": [
+            "文本生成"
+        ],
+        "contextWindow": 32,
+        "maxGenerationTokenLength": 4,
+        "relatedLinks": [
+            {
+                "title": "腾讯云 TokenHub 模型规格",
+                "url": "https://cloud.tencent.com/document/product/1823/130051"
+            },
+            {
+                "title": "腾讯云 TokenHub 产品动态",
+                "url": "https://cloud.tencent.com/document/product/1823/130675"
+            }
+        ],
+        "apiId": "hy-role",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Hy-Role-Latest",
+        "company": "腾讯",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-06-15",
+        "description": "由原 Hunyuan-Role 升级而来的角色对话接口，针对聊天体验、人物设定和剧情互动进行优化。",
+        "modelTags": [
+            "文本生成"
+        ],
+        "contextWindow": 32,
+        "maxGenerationTokenLength": 4,
+        "relatedLinks": [
+            {
+                "title": "腾讯云 TokenHub 模型规格",
+                "url": "https://cloud.tencent.com/document/product/1823/130051"
+            },
+            {
+                "title": "腾讯云 TokenHub 产品动态",
+                "url": "https://cloud.tencent.com/document/product/1823/130675"
+            }
+        ],
+        "apiId": "hunyuan-role-latest",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "HunyuanImage-3.0-Instruct",
+        "company": "腾讯",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-01-26",
+        "description": "腾讯混元图像 3.0 系列开放权重的指令模型。可通过推理完善提示词，并基于输入图像完成创意编辑。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "腾讯混元官方模型卡",
+                "url": "https://huggingface.co/tencent/HunyuanImage-3.0-Instruct"
+            }
+        ],
+        "parent": "HunyuanImage 3.0",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "HunyuanImage-3.0-Instruct-Distil",
+        "company": "腾讯",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-01-26",
+        "description": "腾讯混元图像 3.0 系列开放权重的指令模型。指令版的蒸馏模型，官方建议使用 8 步采样，适合降低图像编辑的推理开销。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "腾讯混元官方模型卡",
+                "url": "https://huggingface.co/tencent/HunyuanImage-3.0-Instruct-Distil"
+            }
+        ],
+        "parent": "HunyuanImage-3.0-Instruct",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "hunyuan-t1",
+        "company": "腾讯",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2025-08-22",
+        "description": "混元 T1 的 2025 年 8 月版，面向数学、复杂逻辑和代码推理，支持工具调用。腾讯云旧版接口已于 2026 年 6 月 22 日下线。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "工具调用"
+        ],
         "maxGenerationTokenLength": 64,
         "relatedLinks": [
             {
-                "title": "腾讯云 TokenHub 模型列表（hy3-preview）",
-                "url": "https://cloud.tencent.com/document/product/1729/111007"
+                "title": "腾讯云旧版本下线公告",
+                "url": "https://cloud.tencent.com/document/product/1729/131925"
             },
             {
-                "title": "腾讯混元模型服务产品概述",
+                "title": "腾讯混元大模型 产品概述（hunyuan-T1）",
                 "url": "https://cloud.tencent.com/document/product/1729/104753"
             }
         ],
-        "parent": "Hunyuan 3"
+        "apiStatus": "腾讯云旧版接口已下线",
+        "maxInputTokenLength": 32
+    },
+    {
+        "modelName": "hy3-preview",
+        "company": "腾讯",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-04-23",
+        "description": "混元 Hy3 预览版，采用 295B 混合专家架构，激活约 21B 参数，支持 256K 上下文。腾讯云已于 2026 年 8 月 31 日下线该接口并切换至 Hy3，开放权重可用于本地部署。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 256,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "腾讯混元官方模型卡",
+                "url": "https://huggingface.co/tencent/Hy3-preview"
+            },
+            {
+                "title": "腾讯云 TokenHub 产品动态",
+                "url": "https://cloud.tencent.com/document/product/1823/130675"
+            },
+            {
+                "title": "腾讯云 Hy3 Preview 下线通知",
+                "url": "https://cloud.tencent.com/announce/detail/2391"
+            }
+        ],
+        "apiId": "hy3-preview",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "腾讯云接口已下线，可下载权重"
     },
     {
         "modelName": "hunyuan-turbos",
@@ -57,7 +452,7 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-03-25",
-        "description": "混元 TurboS 是腾讯旗舰通用模型，基于升级的后训练策略与 MoE 结构，提升指令遵循、文创质量与理科推理，支持工具调用与多轮对话，最大 32K 输入与 16K 输出，兼顾速度与成本；适合内容创作、知识问答与业务自动化。",
+        "description": "混元 TurboS 通用文本模型，支持多轮对话、指令跟随和工具调用。腾讯云旧版接口已于 2026 年 6 月 22 日下线。",
         "modelTags": [
             "文本生成",
             "工具调用"
@@ -66,6 +461,10 @@
         "maxGenerationTokenLength": 16,
         "relatedLinks": [
             {
+                "title": "腾讯云旧版本下线公告",
+                "url": "https://cloud.tencent.com/document/product/1729/131925"
+            },
+            {
                 "title": "腾讯混元大模型 产品概述（hunyuan-TurboS）",
                 "url": "https://cloud.tencent.com/document/product/1729/104753"
             },
@@ -73,7 +472,8 @@
                 "title": "混元 OpenAI 兼容接口示例（chat completions）",
                 "url": "https://cloud.tencent.com/document/product/1729/111007"
             }
-        ]
+        ],
+        "apiStatus": "腾讯云旧版接口已下线"
     },
     {
         "modelName": "hunyuan-turbos-longtext-128k",
@@ -81,7 +481,7 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-03-25",
-        "description": "擅长处理长文任务如文档摘要和文档问答等，同时也具备处理通用文本生成任务的能力。在长文本的分析和生成上表现优异，能有效应对复杂和详尽的长文内容处理需求。",
+        "description": "混元 TurboS 的长文本版本，适合文档摘要和跨段落问答。腾讯云旧版接口已于 2026 年 6 月 22 日下线。",
         "modelTags": [
             "文本生成",
             "工具调用"
@@ -90,6 +490,10 @@
         "maxGenerationTokenLength": 6,
         "relatedLinks": [
             {
+                "title": "腾讯云旧版本下线公告",
+                "url": "https://cloud.tencent.com/document/product/1729/131925"
+            },
+            {
                 "title": "腾讯混元大模型 产品概述（hunyuan-TurboS）",
                 "url": "https://cloud.tencent.com/document/product/1729/104753"
             },
@@ -98,7 +502,8 @@
                 "url": "https://cloud.tencent.com/document/product/1729/111007"
             }
         ],
-        "parent": "hunyuan-turbos"
+        "parent": "hunyuan-turbos",
+        "apiStatus": "腾讯云旧版接口已下线"
     },
     {
         "modelName": "hunyuan-a13b",
@@ -153,7 +558,6 @@
             "文本生成",
             "工具调用"
         ],
-        "contextWindow": 6,
         "maxGenerationTokenLength": 16,
         "relatedLinks": [
             {
@@ -164,7 +568,8 @@
                 "title": "混元生文计费概述（多模态图片 token 说明）",
                 "url": "https://cloud.tencent.com/document/product/1729/97731"
             }
-        ]
+        ],
+        "maxInputTokenLength": 6
     },
     {
         "modelName": "hunyuan-t1-vision",
@@ -172,7 +577,7 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-09-16",
-        "description": "混元最新版 t1-vision 视觉深度思考模型，相比上一版模型在通用图文问答、视觉定位、OCR、图表、拍题解题、看图创作等任务上全面提升，显著优化了英文和小语种能力。",
+        "description": "混元 T1 的视觉推理分支，支持图文问答、视觉定位、文字识别、图表分析和看图创作。",
         "modelTags": [
             "视觉理解",
             "深度思考",
@@ -199,7 +604,7 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-06-26",
-        "description": "此模型适用于图文理解场景，是基于混元最新 turbos 的新一代视觉语言旗舰大模型，聚焦图文理解相关任务，包括基于图片的实体识别、知识问答、文案创作、拍照解题等方面，相比前一代模型全面提升。",
+        "description": "混元 TurboS 的视觉语言分支，面向图片实体识别、图文问答、拍照解题和文案创作。",
         "modelTags": [
             "视觉理解",
             "文本生成",
@@ -225,7 +630,7 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2024-11-12",
-        "description": "混元 Code 为代码增强专项模型，基于混元 MoE 体系与高质量代码语料精调，擅长代码生成、补全与重构，支持多语言与跨项目上下文理解，结合工具调用可执行测试与检索，适用于企业研发提效、单测生成与遗留系统改造；上下文与最大输出官方未公开。",
+        "description": "用于代码补全、生成、解释和重构的混元模型。腾讯云旧版接口已于 2026 年 6 月 22 日下线。",
         "modelTags": [
             "代码增强",
             "文本生成",
@@ -235,14 +640,15 @@
         "maxGenerationTokenLength": 4,
         "relatedLinks": [
             {
-                "title": "混元生文计费概述",
-                "url": "https://cloud.tencent.com/document/product/1729/97731"
+                "title": "腾讯云旧版本下线公告",
+                "url": "https://cloud.tencent.com/document/product/1729/131925"
             },
             {
                 "title": "腾讯混元大模型 产品概述",
                 "url": "https://cloud.tencent.com/document/product/1729/104753"
             }
-        ]
+        ],
+        "apiStatus": "腾讯云旧版接口已下线"
     },
     {
         "modelName": "hunyuan-standard",
@@ -250,7 +656,7 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-02-10",
-        "description": "混元 Standard 采用混合专家（MoE）结构与更优路由策略，面向 32K 长文本场景优化，官方标称最大输入 30K、最大输出 2K；在中文理解、文本生成与基础工具调用上表现均衡，适用于通用问答、摘要与业务流程编排。",
+        "description": "混元标准文本模型，用于通用问答和内容生成。腾讯云旧版接口已于 2026 年 6 月 22 日下线。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -260,14 +666,15 @@
         "maxGenerationTokenLength": 2,
         "relatedLinks": [
             {
-                "title": "腾讯混元大模型 产品概述",
-                "url": "https://cloud.tencent.com/document/product/1729/104753"
+                "title": "腾讯云旧版本下线公告",
+                "url": "https://cloud.tencent.com/document/product/1729/131925"
             },
             {
-                "title": "混元生文计费概述（模型列表与价格）",
-                "url": "https://cloud.tencent.com/document/product/1729/97731"
+                "title": "腾讯混元大模型 产品概述",
+                "url": "https://cloud.tencent.com/document/product/1729/104753"
             }
-        ]
+        ],
+        "apiStatus": "腾讯云旧版接口已下线"
     },
     {
         "modelName": "hunyuan-lite",
@@ -275,7 +682,7 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2024-10-30",
-        "description": "混元 Lite 升级为 MoE 结构，官方上下文窗口 256K、最大输入 250K、最大输出 6K，在 NLP、代码与数学多项评测领先同类开源模型；适合大规模文档处理、长文摘要与代码审阅场景，兼顾性价比与时延。",
+        "description": "混元轻量文本模型，用于摘要、分类和长文本问答。腾讯云旧版接口已于 2026 年 6 月 22 日下线。",
         "modelTags": [
             "文本生成",
             "代码增强"
@@ -284,6 +691,10 @@
         "maxGenerationTokenLength": 6,
         "relatedLinks": [
             {
+                "title": "腾讯云旧版本下线公告",
+                "url": "https://cloud.tencent.com/document/product/1729/131925"
+            },
+            {
                 "title": "腾讯混元大模型 产品概述",
                 "url": "https://cloud.tencent.com/document/product/1729/104753"
             },
@@ -291,7 +702,8 @@
                 "title": "混元对话接口：ChatCompletions（hunyuan-lite 说明）",
                 "url": "https://cloud.tencent.com/document/product/1729/105701"
             }
-        ]
+        ],
+        "apiStatus": "腾讯云旧版接口已下线"
     },
     {
         "modelName": "HunyuanImage 3.0",
@@ -299,7 +711,7 @@
         "country": "中国",
         "openSourceStatus": "开源",
         "releaseDate": "2025-09-28",
-        "description": "混元图像 3.0 是腾讯开源的文生图模型，采用 MoE+Transfusion 统一自回归架构（总参 80B、推理激活 13B），具备世界知识推理、千字级长文本理解与精确文字渲染，生成效果接近商业级，适用于海报设计、科普可视化与创意内容生产。",
+        "description": "混元图像 3.0 是开放权重的文生图模型，支持复杂文字指令和图像中的文字排版。腾讯云 hy-image-v3 接口已于 2026 年 11 月 12 日下线，仍可通过开放权重部署。",
         "modelTags": [
             "图片生成"
         ],
@@ -320,8 +732,13 @@
             {
                 "title": "HunyuanImage 3.0 技术报告（arXiv）",
                 "url": "https://arxiv.org/abs/2509.23951"
+            },
+            {
+                "title": "腾讯云 TokenHub 模型规格",
+                "url": "https://cloud.tencent.com/document/product/1823/130051"
             }
-        ]
+        ],
+        "apiStatus": "腾讯云接口已下线，可下载权重"
     },
     {
         "modelName": "HunyuanVideo 1.5",
@@ -334,7 +751,7 @@
             "视频生成"
         ],
         "outputImageMaxResolution": "1080P",
-        "maxGenerationVideoDuration": "10",
+        "maxGenerationVideoDuration": 10,
         "relatedLinks": [
             {
                 "title": "HunyuanVideo 1.5 官方 GitHub 仓库",

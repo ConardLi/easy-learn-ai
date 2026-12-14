@@ -19,8 +19,9 @@ import { useParams, useNavigate, Link } from "react-router-dom";
 import { ArrowLeft, Share2, ExternalLink, ArrowRight } from "lucide-react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import toast from "react-hot-toast";
-import { useDailyList, useDailyContent } from "../../hooks/useDailyData";
+import toast, { Toaster } from "react-hot-toast";
+import { dailyList } from "../../utils/dailyApi";
+import { useDailyContent } from "../../hooks/useDailyData";
 import { DailyReport } from "../../types/daily";
 
 const WEEKDAYS = ["日", "一", "二", "三", "四", "五", "六"] as const;
@@ -45,7 +46,6 @@ export const DailyDetail: React.FC = () => {
   const { date } = useParams<{ date: string }>();
   const navigate = useNavigate();
   const { content, loading, error } = useDailyContent(date || "");
-  const { dailyList } = useDailyList();
 
   useEffect(() => {
     if (!date) navigate("/ai-daily");
@@ -109,7 +109,7 @@ export const DailyDetail: React.FC = () => {
   }
 
   /* ─── Error ───────────────────────────────────────────── */
-  if (error) {
+  if (error && !current) {
     return (
       <div className="min-h-screen bg-white">
         <DetailNav onBack={() => navigate("/ai-daily")} />
@@ -137,7 +137,7 @@ export const DailyDetail: React.FC = () => {
   }
 
   /* ─── Empty content ───────────────────────────────────── */
-  if (!content) {
+  if (!content && !current) {
     return (
       <div className="min-h-screen bg-white">
         <DetailNav onBack={() => navigate("/ai-daily")} />
@@ -168,7 +168,7 @@ export const DailyDetail: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-white">
-      {/* ═════════ 顶部 sticky 导航条 ═════════ */}
+      <Toaster position="bottom-center" />
       <DetailNav onBack={() => navigate("/ai-daily")} onShare={handleShare} />
 
       {/* ═════════ Detail Masthead ═════════ */}
@@ -179,7 +179,7 @@ export const DailyDetail: React.FC = () => {
         <div className="max-w-[920px] mx-auto px-6 lg:px-10 pt-12 lg:pt-16 pb-10 lg:pb-12">
           {/* eyebrow rule */}
           <div className="flex items-center gap-3 mb-7 font-mono text-[10px] lg:text-[11px] font-semibold uppercase tracking-[0.28em] text-ink/55">
-            <span>§ Latest Issue · 本期日报</span>
+            <span>§ Daily · 本期日报</span>
             <span className="flex-1 border-t border-dotted border-ink/20" />
             <span className="text-ink/45 hidden sm:inline">
               Easy AI Daily
@@ -229,14 +229,23 @@ export const DailyDetail: React.FC = () => {
       {/* ═════════ Article ═════════ */}
       <article className="bg-white">
         <div className="max-w-[920px] mx-auto px-6 lg:px-10 pt-10 lg:pt-12 pb-16 lg:pb-20">
-          <div className="daily-article">
-            <ReactMarkdown
-              remarkPlugins={[remarkGfm]}
-              components={mdComponents}
-            >
-              {content}
-            </ReactMarkdown>
-          </div>
+          {content ? (
+            <div className="daily-article">
+              <ReactMarkdown remarkPlugins={[remarkGfm]} components={mdComponents}>
+                {content}
+              </ReactMarkdown>
+            </div>
+          ) : (
+            <div className="rounded-2xl border-2 border-ink bg-cream p-6">
+              <h1 className="text-xl font-bold">{current?.title}</h1>
+              <p role="status" className="mt-3 text-ink-secondary">
+                {error || "暂时没有本期正文。"}
+              </p>
+              <button className="mt-4 font-bold underline underline-offset-4" onClick={() => window.location.reload()}>
+                重新加载
+              </button>
+            </div>
+          )}
         </div>
       </article>
 
@@ -306,12 +315,6 @@ const TagChip: React.FC<{ label: string }> = ({ label }) => {
   return (
     <Link
       to={`/ai-daily?tag=${encodeURIComponent(label)}`}
-      onClick={(e) => {
-        /* HashRouter 不支持 query，直接跳列表页（archive 会清空筛选）。
-           保留 href 用于右键复制链接，但实际只是回列表。 */
-        e.preventDefault();
-        window.location.hash = `#/ai-daily`;
-      }}
       className="inline-flex items-center px-3.5 py-1.5 bg-butter text-ink border-2 border-ink rounded-full font-sans font-bold text-[13px] shadow-[2px_2px_0_0_#241C15] transition-all duration-200 ease-spring hover:-translate-x-[1px] hover:-translate-y-[1px] hover:[box-shadow:3px_3px_0_0_#241C15]"
     >
       {label}
@@ -330,7 +333,7 @@ const DetailNav: React.FC<{
   const handleOpenNewTab = () => window.open(window.location.href, "_blank");
 
   return (
-    <div className="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-ink/10">
+    <div className="sticky top-[var(--header-height)] z-40 bg-white border-b border-ink/10">
       <div className="max-w-[920px] mx-auto px-6 lg:px-10 h-12 lg:h-14 flex items-center justify-between">
         <button
           onClick={onBack}

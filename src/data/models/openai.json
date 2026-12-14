@@ -1,5 +1,626 @@
 [
     {
+        "modelName": "GPT-Live-1",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-10",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-live-1",
+        "description": "实时全双工语音模型。在后端处理较慢的推理或工具请求时，仍能继续听取用户输入并进行交流。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "GPT-Live-1 官方模型页",
+                "url": "https://developers.openai.com/api/docs/models/gpt-live-1"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            },
+            {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            }
+        ],
+        "apiStatus": "API 已弃用，计划于 2027-06-01 下线"
+    },
+    {
+        "modelName": "GPT-Transcribe",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-07-28",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-transcribe",
+        "description": "面向音频文件与完整语音片段的转写，可提供术语提示和预期语言，适合生成访谈和会议文字稿。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "GPT-Transcribe 官方模型页",
+                "url": "https://developers.openai.com/api/docs/models/gpt-transcribe"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ]
+    },
+    {
+        "modelName": "GPT-Live-Transcribe",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-07-28",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-live-transcribe",
+        "description": "面向实时流式转写，以低延迟返回文字，可提供术语、语境和语言提示，适合实时字幕。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "GPT-Live-Transcribe 官方模型页",
+                "url": "https://developers.openai.com/api/docs/models/gpt-live-transcribe"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ]
+    },
+    {
+        "modelName": "GPT-6.3 Astra",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-12-11",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-6.3-astra",
+        "description": "适合跨文件编程、视觉设计和研究。可通过 Responses API 直接输入音频，也可让模型借助视频理解工具选择要查看的片段。持续推理功能处于测试阶段，可在多轮工具调用中检查并修正结果。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用",
+            "音频处理"
+        ],
+        "contextWindow": 1050,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GPT-6.3 Astra 模型规格",
+                "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ],
+        "parent": "GPT-6 Astra"
+    },
+    {
+        "modelName": "GPT-Live-1.1",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-19",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-live-1.1",
+        "description": "面向实时多语种语音对话的全双工模型，说话时仍可听取对方的声音。相较 GPT-Live-1 改进转写、发音和口音一致性，复杂任务可交给后端处理。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "GPT-Live-1.1 模型规格",
+                "url": "https://developers.openai.com/api/docs/models/gpt-live-1.1"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ],
+        "parent": "GPT-Live-1"
+    },
+    {
+        "modelName": "GPT-6.2 Astra",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-17",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-6.2-astra",
+        "description": "可根据文字和图片开发、修改软件，操作电脑并处理文档。使用 Responses API 时可以调用工具，也可在多智能体测试功能中委派子任务。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1050,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GPT-6.2 Astra 模型规格",
+                "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ],
+        "parent": "GPT-6 Astra"
+    },
+    {
+        "modelName": "GPT-6.2 Sol",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-17",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-6.2-sol",
+        "description": "适合需要兼顾响应速度和调用成本的日常编程、多步骤任务。接受文本和图像，输出文本。网页搜索、电脑操作等工具需通过 Responses API 使用。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1050,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GPT-6.2 Sol 模型规格",
+                "url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ],
+        "parent": "GPT-6 Sol"
+    },
+    {
+        "modelName": "GPT-Image-2.6 Sunburst",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-04",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-image-2.6-sunburst",
+        "description": "以精细构图与图片编辑为主，可用文字与图片作为输入，支持标注引导编辑、复杂度控制，以及 SVG 和动画 GIF 输出。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "GPT-Image-2.6 Sunburst 模型规格",
+                "url": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ],
+        "parent": "GPT Image 2"
+    },
+    {
+        "modelName": "GPT-Image-2.6 Flare",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-04",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-image-2.6-flare",
+        "description": "面向需要快速反馈的交互式生图和改图，适合多轮试稿。支持标注引导编辑、调整复杂度、生成 SVG 和动画 GIF。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "GPT-Image-2.6 Flare 模型规格",
+                "url": "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ],
+        "parent": "GPT Image 2"
+    },
+    {
+        "modelName": "GPT-6.1 Terra",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-10-26",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-6.1-terra",
+        "description": "擅长从图片提取细节、理解界面并执行操作。可将商品图与目录条目匹配、解读技术图纸，也适合起草和修改文案。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1050,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GPT-6.1 Terra 模型规格",
+                "url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ]
+    },
+    {
+        "modelName": "GPT-6.1 Sol",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-29",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-6.1-sol",
+        "description": "面向复杂编程和专业文档工作。此处为 API 规格，Codex 与 ChatGPT Work 的默认上下文窗口为 500K。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1050,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GPT-6.1 Sol 模型规格",
+                "url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ],
+        "parent": "GPT-6 Sol"
+    },
+    {
+        "modelName": "GPT-6 Sol",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-22",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-6-sol",
+        "description": "面向复杂代码和智能体工作流，支持六档推理强度，可关闭推理。内置工具和函数调用通过 Responses API 提供。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1050,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GPT-6 Sol 模型规格",
+                "url": "https://developers.openai.com/api/docs/models/gpt-6-sol"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ]
+    },
+    {
+        "modelName": "GPT-6 Luna",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-22",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-6-luna",
+        "description": "面向高频、目标明确的批量任务，如分类和信息提取。可根据延迟要求选择推理强度，也可作为大型工作流中的子任务模型。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 1050,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GPT-6 Luna 模型规格",
+                "url": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ]
+    },
+    {
+        "modelName": "GPT-Image-2.5 Sunburst",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-08",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-image-2.5-sunburst",
+        "description": "注重图像编辑精度，支持文字与参考图输入和多档质量设置。可通过图像 API 或 Responses API 的图像生成工具调用。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "GPT-Image-2.5 Sunburst 模型规格",
+                "url": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ],
+        "parent": "GPT Image 2"
+    },
+    {
+        "modelName": "GPT-Image-2.5 Flare",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-08",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-image-2.5-flare",
+        "description": "面向快速迭代的图像生成和编辑模型。支持文字、图像输入，可在多轮修改中生成新版本。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "GPT-Image-2.5 Flare 模型规格",
+                "url": "https://developers.openai.com/api/docs/models/gpt-image-2.5-flare"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ],
+        "parent": "GPT Image 2"
+    },
+    {
+        "modelName": "GPT-6 Astra",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-03",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-6-astra",
+        "description": "GPT-6 系列面向复杂推理、工程开发和研究的模型。可结合电脑操作、资料检索和文档制作推进多步骤工作，支持从 low 到 max 的五档推理强度。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1050,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GPT-6 Astra 模型规格",
+                "url": "https://developers.openai.com/api/docs/models/gpt-6-astra"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ]
+    },
+    {
+        "modelName": "GPT-Realtime-2.1",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-07-06",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-realtime-2.1",
+        "description": "面向实时语音智能体，支持语音推理和工具调用。改进字母数字识别、静音与背景噪声处理，以及对用户打断的响应。",
+        "modelTags": [
+            "音频处理",
+            "深度思考",
+            "工具调用"
+        ],
+        "contextWindow": 128,
+        "maxGenerationTokenLength": 32,
+        "relatedLinks": [
+            {
+                "title": "GPT-Realtime-2.1 模型规格",
+                "url": "https://developers.openai.com/api/docs/models/gpt-realtime-2.1"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ]
+    },
+    {
+        "modelName": "GPT-Realtime-2.1 mini",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-07-06",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-realtime-2.1-mini",
+        "description": "实时语音推理系列的小型版本，支持低延迟对话和工具调用，适合需要实时反馈的语音应用。",
+        "modelTags": [
+            "音频处理",
+            "深度思考",
+            "工具调用"
+        ],
+        "contextWindow": 128,
+        "maxGenerationTokenLength": 32,
+        "relatedLinks": [
+            {
+                "title": "GPT-Realtime-2.1 mini 模型规格",
+                "url": "https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ],
+        "parent": "GPT-Realtime-2.1"
+    },
+    {
+        "modelName": "GPT-5.4 mini",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-03-17",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-5.4-mini",
+        "description": "适用于批量编程与图像理解，也可以在智能体中承接子任务。支持工具搜索、电脑操作和上下文压缩。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 400,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GPT-5.4 mini 模型规格",
+                "url": "https://developers.openai.com/api/docs/models/gpt-5.4-mini"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ],
+        "parent": "GPT-5.4"
+    },
+    {
+        "modelName": "GPT-5.4 nano",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-03-17",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-5.4-nano",
+        "description": "适合规模化处理分类、信息抽取和排序等任务。支持上下文压缩，不支持内置电脑操作和工具搜索。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "工具调用"
+        ],
+        "contextWindow": 400,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
+                "title": "GPT-5.4 nano 模型规格",
+                "url": "https://developers.openai.com/api/docs/models/gpt-5.4-nano"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ],
+        "parent": "GPT-5.4",
+        "apiStatus": "API 已弃用，计划于 2027-04-01 下线"
+    },
+    {
+        "modelName": "GPT-5.4",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-03-05",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-5.4",
+        "description": "面向跨软件的专业工作，支持操作电脑、查找工具和压缩上下文。可通过 Chat Completions 和 Responses API 使用。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1050,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GPT-5.4 模型规格",
+                "url": "https://developers.openai.com/api/docs/models/gpt-5.4"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ]
+    },
+    {
+        "modelName": "GPT-5.4 Pro",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-03-05",
+        "verifiedAt": "2026-12-14",
+        "apiId": "gpt-5.4-pro",
+        "description": "在推理阶段投入更多计算，适合需要多步分析、对延迟不敏感的任务。通过 Responses API 提供。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解"
+        ],
+        "contextWindow": 1050,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GPT-5.4 Pro 模型规格",
+                "url": "https://developers.openai.com/api/docs/models/gpt-5.4-pro"
+            },
+            {
+                "title": "OpenAI API 发布记录",
+                "url": "https://developers.openai.com/api/docs/changelog"
+            }
+        ],
+        "parent": "GPT-5.4"
+    },
+    {
         "modelName": "GPT-4",
         "company": "OpenAI",
         "country": "美国",
@@ -14,6 +635,10 @@
         "maxGenerationTokenLength": 4,
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "官方页面：GPT‑4",
                 "url": "https://openai.com/product/gpt-4"
             },
@@ -21,7 +646,8 @@
                 "title": "GPT‑4 技术报告（arXiv）",
                 "url": "https://arxiv.org/abs/2303.08774"
             }
-        ]
+        ],
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "GPT-3.5 Turbo",
@@ -38,14 +664,19 @@
         "maxGenerationTokenLength": 4,
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "平台文档：GPT‑3.5 Turbo",
-                "url": " https://platform.openai.com/docs/models/gpt-3-5-turbo "
+                "url": "https://platform.openai.com/docs/models/gpt-3-5-turbo"
             },
             {
                 "title": "平台文档：GPT‑3.5 系列概览",
-                "url": " https://platform.openai.com/docs/models/gpt-3-5 "
+                "url": "https://platform.openai.com/docs/models/gpt-3-5"
             }
-        ]
+        ],
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "GPT-4 Turbo",
@@ -63,15 +694,20 @@
         "maxGenerationTokenLength": 4,
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "DevDay 发布：GPT‑4 Turbo 等新模型",
-                "url": " https://openai.com/blog/new-models-and-developer-products-announced-at-devday "
+                "url": "https://openai.com/blog/new-models-and-developer-products-announced-at-devday"
             },
             {
                 "title": "平台文档：GPT‑4 与 GPT‑4 Turbo",
-                "url": " https://platform.openai.com/docs/models/gpt-4-and-gpt-4-turbo "
+                "url": "https://platform.openai.com/docs/models/gpt-4-and-gpt-4-turbo"
             }
         ],
-        "parentModel": "GPT-4"
+        "apiStatus": "官方 API 已下线",
+        "parent": "GPT-4"
     },
     {
         "modelName": "GPT-4o",
@@ -89,14 +725,19 @@
         "maxGenerationTokenLength": 16,
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "官方介绍：你好 GPT‑4o",
-                "url": " https://openai.com/index/hello-gpt-4o/ "
+                "url": "https://openai.com/index/hello-gpt-4o/"
             },
             {
                 "title": "平台文档：GPT‑4o",
-                "url": " https://platform.openai.com/docs/models/gpt-4o "
+                "url": "https://platform.openai.com/docs/models/gpt-4o"
             }
-        ]
+        ],
+        "apiStatus": "API 已弃用，计划于 2027-01-14 下线"
     },
     {
         "modelName": "GPT-4o mini",
@@ -114,6 +755,10 @@
         "maxGenerationTokenLength": 16,
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "平台文档：GPT‑4o mini",
                 "url": "https://platform.openai.com/docs/models/gpt-4o-mini"
             },
@@ -122,7 +767,8 @@
                 "url": "https://platform.openai.com/docs/models/gpt-4o"
             }
         ],
-        "parent": "GPT-4o"
+        "parent": "GPT-4o",
+        "apiStatus": "API 已弃用，计划于 2027-01-14 下线"
     },
     {
         "modelName": "GPT-4.1",
@@ -141,14 +787,19 @@
         "maxGenerationTokenLength": 32,
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "官方博文：Introducing GPT‑4.1 in the API",
-                "url": " https://openai.com/index/gpt-4-1/ "
+                "url": "https://openai.com/index/gpt-4-1/"
             },
             {
                 "title": "平台文档：GPT‑4.1",
-                "url": " https://platform.openai.com/docs/models/gpt-4.1 "
+                "url": "https://platform.openai.com/docs/models/gpt-4.1"
             }
-        ]
+        ],
+        "apiStatus": "API 已弃用，计划于 2027-01-14 下线"
     },
     {
         "modelName": "GPT-4.1 mini",
@@ -167,6 +818,10 @@
         "maxGenerationTokenLength": 32,
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "平台文档：GPT‑4.1 mini",
                 "url": "https://platform.openai.com/docs/models/gpt-4.1-mini"
             },
@@ -175,7 +830,8 @@
                 "url": "https://openai.com/index/gpt-4-1/"
             }
         ],
-        "parent": "GPT-4.1"
+        "parent": "GPT-4.1",
+        "apiStatus": "API 已弃用，计划于 2027-01-14 下线"
     },
     {
         "modelName": "GPT-4.1 nano",
@@ -194,6 +850,10 @@
         "maxGenerationTokenLength": 32,
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "平台文档：GPT‑4.1 nano",
                 "url": "https://platform.openai.com/docs/models/gpt-4.1-nano"
             },
@@ -202,7 +862,8 @@
                 "url": "https://openai.com/index/gpt-4-1/"
             }
         ],
-        "parent": "GPT-4.1"
+        "parent": "GPT-4.1",
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "GPT-5",
@@ -328,6 +989,10 @@
         "maxGenerationTokenLength": 128,
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "平台文档：GPT‑5 Codex",
                 "url": "https://platform.openai.com/docs/models/gpt-5-codex"
             },
@@ -336,7 +1001,8 @@
                 "url": "https://openai.com/index/introducing-gpt-5-for-developers/"
             }
         ],
-        "parent": "GPT-5"
+        "parent": "GPT-5",
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "GPT OSS",
@@ -384,23 +1050,28 @@
         "maxGenerationTokenLength": 128,
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "GPT-5.1 官方发布页",
-                "url": " https://openai.com/index/gpt-5-1/ "
+                "url": "https://openai.com/index/gpt-5-1/"
             },
             {
                 "title": "Introducing GPT-5.1 for developers",
-                "url": " https://openai.com/index/gpt-5-1-for-developers/ "
+                "url": "https://openai.com/index/gpt-5-1-for-developers/"
             },
             {
                 "title": "GPT-5.1 系统卡附录（PDF）",
-                "url": " https://cdn.openai.com/pdf/4173ec8d-1229-47db-96de-06d87147e07e/5_1_system_card.pdf "
+                "url": "https://cdn.openai.com/pdf/4173ec8d-1229-47db-96de-06d87147e07e/5_1_system_card.pdf"
             },
             {
                 "title": "GPT-5 官方页面（上下文与输出限制）",
-                "url": " https://openai.com/gpt-5/ "
+                "url": "https://openai.com/gpt-5/"
             }
         ],
-        "parent": "GPT-5"
+        "parent": "GPT-5",
+        "apiStatus": "API 已弃用，计划于 2027-04-01 下线"
     },
     {
         "modelName": "GPT-5.1-Codex-Max",
@@ -419,6 +1090,10 @@
         "maxGenerationTokenLength": 128,
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "GPT‑5.1‑Codex‑Max 官方发布公告",
                 "url": "https://openai.com/index/gpt-5-1-codex-max/"
             },
@@ -431,7 +1106,8 @@
                 "url": "https://platform.openai.com/docs/models/gpt-5.1-codex"
             }
         ],
-        "parent": "GPT-5"
+        "parent": "GPT-5",
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "GPT-5.2",
@@ -506,6 +1182,10 @@
         "maxGenerationTokenLength": 128,
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "平台文档：GPT-5.2-Codex",
                 "url": "https://platform.openai.com/docs/models/gpt-5.2-codex"
             },
@@ -514,7 +1194,8 @@
                 "url": "https://platform.openai.com/docs/guides/latest-model"
             }
         ],
-        "parent": "GPT-5.2"
+        "parent": "GPT-5.2",
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "GPT-5.3-Codex",
@@ -534,6 +1215,10 @@
         "maxGenerationTokenLength": 128,
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "GPT-5.3-Codex 官方发布公告",
                 "url": "https://openai.com/index/introducing-gpt-5-3-codex/"
             },
@@ -542,7 +1227,8 @@
                 "url": "https://platform.openai.com/docs/models/gpt-5-3-codex"
             }
         ],
-        "parent": "GPT-5"
+        "parent": "GPT-5",
+        "apiStatus": "API 已弃用，计划于 2027-04-01 下线"
     },
     {
         "modelName": "GPT-5.5",
@@ -550,7 +1236,7 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2026-04-23",
-        "description": "GPT-5.5 是 OpenAI 面向复杂专业工作的最新前沿模型，支持文本与图像输入、文本输出，提供 1,050K 上下文与 128K 最大输出；在智能体编码、电脑使用、知识工作、工具调用和科学研究任务上相较 GPT-5.4 明显提升，同时保持较高推理效率。API 支持 Chat Completions 与 Responses，reasoning.effort 支持 none、low、medium、high、xhigh，适合大型代码库、长文档研究、企业自动化与多工具智能体工作流。",
+        "description": "GPT-5.5 是 OpenAI 面向复杂专业工作的前沿模型，支持文本与图像输入、文本输出，提供 1,050K 上下文与 128K 最大输出；在智能体编码、电脑使用、知识工作、工具调用和科学研究任务上相较 GPT-5.4 明显提升，同时保持较高推理效率。API 支持 Chat Completions 与 Responses，reasoning.effort 支持 none、low、medium、high、xhigh，适合大型代码库、长文档研究、企业自动化与多工具智能体工作流。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -573,8 +1259,7 @@
                 "title": "GPT-5.5 系统卡",
                 "url": "https://openai.com/index/gpt-5-5-system-card/"
             }
-        ],
-        "parent": "GPT-5.5"
+        ]
     },
     {
         "modelName": "GPT-5.5 pro",
@@ -609,6 +1294,108 @@
         "parent": "GPT-5.5"
     },
     {
+        "modelName": "GPT-5.6 Sol",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-07-09",
+        "description": "GPT-5.6 Sol 是 OpenAI GPT-5.6 家族的旗舰闭源模型，面向复杂专业工作、前沿推理与智能体编码；支持文本和图像输入、文本输出，提供 1,050K 上下文与 128K 最大输出，reasoning.effort 支持 none、low、medium、high、xhigh、max。API 模型 ID 为 gpt-5.6-sol，别名 gpt-5.6，支持函数调用、结构化输出、网页/文件搜索、代码解释器、电脑使用、MCP 与多智能体等工具，适合大型软件工程、研究分析、文档/表格/演示制作及长程自动化工作流。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1050,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GPT-5.6 官方发布公告",
+                "url": "https://openai.com/index/gpt-5-6/"
+            },
+            {
+                "title": "GPT-5.6 Sol 模型文档",
+                "url": "https://developers.openai.com/api/docs/models/gpt-5.6-sol"
+            },
+            {
+                "title": "OpenAI 最新模型总览",
+                "url": "https://developers.openai.com/api/docs/models"
+            }
+        ],
+        "parent": "GPT-5.6",
+        "apiId": "gpt-5.6-sol",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "GPT-5.6 Terra",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-07-09",
+        "description": "GPT-5.6 Terra 是 GPT-5.6 家族中兼顾能力、速度与成本的均衡型闭源模型，大致对应早期 GPT-5 家族的 mini 层级；支持文本和图像输入、文本输出，提供 1,050K 上下文与 128K 最大输出，支持 none 至 max 六档推理强度。API 模型 ID 为 gpt-5.6-terra，具备函数调用、结构化输出、网页/文件搜索、代码执行、电脑使用与 MCP 等工具能力，适合规模化智能体、企业知识工作、代码维护和长文档处理。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1050,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GPT-5.6 官方发布公告",
+                "url": "https://openai.com/index/gpt-5-6/"
+            },
+            {
+                "title": "GPT-5.6 Terra 模型文档",
+                "url": "https://developers.openai.com/api/docs/models/gpt-5.6-terra"
+            },
+            {
+                "title": "OpenAI 模型对比",
+                "url": "https://developers.openai.com/api/docs/models/compare"
+            }
+        ],
+        "parent": "GPT-5.6",
+        "apiId": "gpt-5.6-terra",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "GPT-5.6 Luna",
+        "company": "OpenAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-07-09",
+        "description": "GPT-5.6 Luna 是 GPT-5.6 家族面向成本敏感与高吞吐场景的轻量闭源模型，也是该家族速度最快、价格最低的层级；支持文本和图像输入、文本输出，提供 1,050K 上下文与 128K 最大输出，支持 none、low、medium、high、xhigh、max 推理强度。API 模型 ID 为 gpt-5.6-luna，支持函数调用、结构化输出及主要 Responses API 工具，适合大批量内容处理、子智能体执行、分类抽取、低延迟代码辅助与自动化流水线。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1050,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GPT-5.6 官方发布公告",
+                "url": "https://openai.com/index/gpt-5-6/"
+            },
+            {
+                "title": "GPT-5.6 Luna 模型文档",
+                "url": "https://developers.openai.com/api/docs/models/gpt-5.6-luna"
+            },
+            {
+                "title": "OpenAI 模型对比",
+                "url": "https://developers.openai.com/api/docs/models/compare"
+            }
+        ],
+        "parent": "GPT-5.6",
+        "apiId": "gpt-5.6-luna",
+        "verifiedAt": "2026-12-14"
+    },
+    {
         "modelName": "o1",
         "company": "OpenAI",
         "country": "美国",
@@ -625,10 +1412,15 @@
         "maxGenerationTokenLength": 100,
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "平台文档：o1",
                 "url": "https://platform.openai.com/docs/models/o1"
             }
-        ]
+        ],
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "o1-pro",
@@ -647,11 +1439,16 @@
         "maxGenerationTokenLength": 100,
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "平台文档：o1‑pro",
                 "url": "https://platform.openai.com/docs/models/o1-pro"
             }
         ],
-        "parent": "o1"
+        "parent": "o1",
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "o1-mini",
@@ -669,11 +1466,16 @@
         "maxGenerationTokenLength": 65,
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "平台文档：o1‑mini",
                 "url": "https://platform.openai.com/docs/models/o1-mini"
             }
         ],
-        "parent": "o1"
+        "parent": "o1",
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "o3",
@@ -725,7 +1527,7 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-01-31",
-        "description": "o3‑mini 是最新的小型推理模型，在与 o1‑mini 相同成本与延迟下提供更高智能；支持结构化输出、函数调用与批量 API；文本 I/O。",
+        "description": "o3‑mini 是小型推理模型，在与 o1‑mini 相同成本与延迟下提供更高智能；支持结构化输出、函数调用与批量 API；文本 I/O。",
         "modelTags": [
             "深度思考",
             "工具调用",
@@ -735,11 +1537,16 @@
         "maxGenerationTokenLength": 100,
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "平台文档：o3‑mini",
                 "url": "https://platform.openai.com/docs/models/o3-mini"
             }
         ],
-        "parent": "o3"
+        "parent": "o3",
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "o3-deep-research",
@@ -757,11 +1564,16 @@
         "maxGenerationTokenLength": 100,
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "平台文档：o3‑deep‑research",
                 "url": "https://platform.openai.com/docs/models/o3-deep-research"
             }
         ],
-        "parent": "o3"
+        "parent": "o3",
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "o4-mini",
@@ -769,7 +1581,7 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-04-16",
-        "description": "o4‑mini 是最新的小型 o 系列推理模型，优化编码与视觉任务的效率与效果；提供 200K 上下文与 100K 输出，支持文本与图像输入；官方说明其后续由 GPT‑5 mini 接任。",
+        "description": "o4‑mini 是小型 o 系列推理模型，优化编码与视觉任务的效率与效果；提供 200K 上下文与 100K 输出，支持文本与图像输入；官方说明其后续由 GPT‑5 mini 接任。",
         "modelTags": [
             "深度思考",
             "视觉理解",
@@ -779,10 +1591,15 @@
         "maxGenerationTokenLength": 100,
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "平台文档：o4‑mini",
                 "url": "https://platform.openai.com/docs/models/o4-mini"
             }
-        ]
+        ],
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "o4-mini-deep-research",
@@ -800,6 +1617,10 @@
         "maxGenerationTokenLength": 100,
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "平台文档：o4-mini-deep-research",
                 "url": "https://platform.openai.com/docs/models/o4-mini-deep-research"
             },
@@ -808,7 +1629,8 @@
                 "url": "https://platform.openai.com/docs/guides/deep-research"
             }
         ],
-        "parent": "o4-mini"
+        "parent": "o4-mini",
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "DALL·E 2",
@@ -823,6 +1645,10 @@
         "maxOutputResolution": "1024x1024",
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "DALL·E 2 官方介绍",
                 "url": "https://openai.com/index/dall-e-2/"
             },
@@ -834,7 +1660,8 @@
                 "title": "Images API：Edits（仅 DALL·E 2）",
                 "url": "https://platform.openai.com/docs/guides/images/edits-dall-e-2-only"
             }
-        ]
+        ],
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "DALL·E 3",
@@ -842,12 +1669,16 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2023-10-19",
-        "description": "DALL·E 3 是 OpenAI 最新文本到图像模型，基于扩散生成与改进的图像字幕训练，并结合 GPT‑4 提示重写提升对复杂描述的遵循度；可生成高清且构图稳定的图像，能更好处理文字与手部细节，支持多种长宽比，适用于插画创作、品牌设计、营销素材与产品概念可视化。上下文窗口与最大输出 Token 限制官方未公开。",
+        "description": "DALL·E 3 是 OpenAI 文本到图像模型，基于扩散生成与改进的图像字幕训练，并结合 GPT‑4 提示重写提升对复杂描述的遵循度；可生成高清且构图稳定的图像，能更好处理文字与手部细节，支持多种长宽比，适用于插画创作、品牌设计、营销素材与产品概念可视化。上下文窗口与最大输出 Token 限制官方未公开。",
         "modelTags": [
             "图片生成"
         ],
         "maxOutputResolution": "1792x1024",
         "relatedLinks": [
+            {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
             {
                 "title": "DALL·E 3 现已在 ChatGPT Plus/Enterprise 提供（2023-10-19）",
                 "url": "https://openai.com/index/dall-e-3-is-now-available-in-chatgpt-plus-and-enterprise/"
@@ -860,7 +1691,8 @@
                 "title": "Images API 指南（生成）",
                 "url": "https://platform.openai.com/docs/guides/images"
             }
-        ]
+        ],
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "GPT Image 1",
@@ -876,10 +1708,15 @@
         "maxOutputResolution": "1536x1024",
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "GPT Image 1 模型文档",
-                "url": " https://platform.openai.com/docs/models/gpt-image-1 "
+                "url": "https://platform.openai.com/docs/models/gpt-image-1"
             }
-        ]
+        ],
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "GPT Image 1 Mini",
@@ -895,10 +1732,15 @@
         "maxOutputResolution": "1536x1024",
         "relatedLinks": [
             {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
                 "title": "gpt-image-1-mini 模型文档",
-                "url": " https://platform.openai.com/docs/models/gpt-image-1-mini "
+                "url": "https://platform.openai.com/docs/models/gpt-image-1-mini"
             }
-        ]
+        ],
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "GPT Image 2",
@@ -906,13 +1748,17 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2026-04-21",
-        "description": "GPT Image 2 是 OpenAI 最新的图像生成与编辑模型，模型快照为 gpt-image-2-2026-04-21，支持文本与图像输入并输出图片；官方文档强调其具备快速、高质量生成与编辑能力，支持灵活尺寸和高保真图像输入，适合品牌设计、商品图、广告创意、复杂图像编辑与规模化素材生产。",
+        "description": "GPT Image 2 是 OpenAI 图像生成与编辑模型，模型快照为 gpt-image-2-2026-04-21，支持文本与图像输入并输出图片；官方文档强调其具备快速、高质量生成与编辑能力，支持灵活尺寸和高保真图像输入，适合品牌设计、商品图、广告创意、复杂图像编辑与规模化素材生产。",
         "modelTags": [
             "图片生成",
             "视觉理解"
         ],
         "maxOutputResolution": "官方未公开",
         "relatedLinks": [
+            {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
             {
                 "title": "GPT Image 2 模型文档",
                 "url": "https://developers.openai.com/api/docs/models/gpt-image-2"
@@ -922,7 +1768,8 @@
                 "url": "https://developers.openai.com/api/docs/guides/image-generation"
             }
         ],
-        "parent": "GPT Image"
+        "parent": "GPT Image",
+        "apiStatus": "API 已弃用，计划于 2027-02-10 下线"
     },
     {
         "modelName": "Sora 2",
@@ -935,8 +1782,12 @@
             "视频生成"
         ],
         "outputImageMaxResolution": "1080P",
-        "maxGenerationVideoDuration": "15",
+        "maxGenerationVideoDuration": 15,
         "relatedLinks": [
+            {
+                "title": "OpenAI API 停用与迁移记录",
+                "url": "https://developers.openai.com/api/docs/deprecations"
+            },
             {
                 "title": "Sora 2 正式发布（OpenAI 官方博客）",
                 "url": "https://openai.com/index/sora-2/"
@@ -949,7 +1800,8 @@
                 "title": "Sora 发布说明（功能与时长）",
                 "url": "https://help.openai.com/en/articles/12593142-sora-release-notes"
             }
-        ]
+        ],
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "Sora 1.0",
@@ -962,7 +1814,7 @@
             "视频生成"
         ],
         "outputImageMaxResolution": "1080P",
-        "maxGenerationVideoDuration": "20",
+        "maxGenerationVideoDuration": 20,
         "relatedLinks": [
             {
                 "title": "Introducing Sora（模型介绍页）",

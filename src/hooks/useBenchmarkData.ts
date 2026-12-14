@@ -3,42 +3,23 @@
  * 负责数据加载、筛选、排序和搜索
  */
 
-import { useState, useEffect, useMemo, useCallback } from "react";
+import { useListState } from "./useListState";
+import { useMemo, useCallback } from "react";
 import {
-  Benchmark,
   BenchmarkFilters,
   BenchmarkSortOption,
 } from "../types/benchmark";
-import { benchmarkApiUtils } from "../utils/benchmarkApi";
+import { benchmarks, benchmarkApiUtils } from "../utils/benchmarkApi";
 
 export const useBenchmarkData = () => {
-  const [benchmarks, setBenchmarks] = useState<Benchmark[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
-  const [filters, setFilters] = useState<BenchmarkFilters>({
+  const [filters, setFilters] = useListState<BenchmarkFilters>("filters", {
     searchQuery: "",
     selectedTypes: [],
     selectedYears: [],
     selectedLicenses: [],
   });
   const [sortOption, setSortOption] =
-    useState<BenchmarkSortOption>("year-desc");
-
-  useEffect(() => {
-    const loadData = async () => {
-      try {
-        setLoading(true);
-        const data = await benchmarkApiUtils.fetchBenchmarkList();
-        setBenchmarks(data);
-        setError(null);
-      } catch (err) {
-        setError(err instanceof Error ? err.message : "加载失败");
-      } finally {
-        setLoading(false);
-      }
-    };
-    loadData();
-  }, []);
+    useListState<BenchmarkSortOption>("sort", "year-desc");
 
   const allTypes = useMemo(
     () => benchmarkApiUtils.getAllTypes(benchmarks),
@@ -56,8 +37,8 @@ export const useBenchmarkData = () => {
   const filteredBenchmarks = useMemo(() => {
     let result = [...benchmarks];
 
-    if (filters.searchQuery) {
-      const query = filters.searchQuery.toLowerCase();
+    if (filters.searchQuery.trim()) {
+      const query = filters.searchQuery.trim().toLowerCase();
       result = result.filter(
         (b) =>
           b.name.toLowerCase().includes(query) ||
@@ -127,7 +108,7 @@ export const useBenchmarkData = () => {
 
   const hasActiveFilters = useMemo(() => {
     return (
-      filters.searchQuery !== "" ||
+      filters.searchQuery.trim() !== "" ||
       filters.selectedTypes.length > 0 ||
       filters.selectedYears.length > 0 ||
       filters.selectedLicenses.length > 0
@@ -137,8 +118,6 @@ export const useBenchmarkData = () => {
   return {
     benchmarks: filteredBenchmarks,
     totalCount: benchmarks.length,
-    loading,
-    error,
     filters,
     sortOption,
     allTypes,

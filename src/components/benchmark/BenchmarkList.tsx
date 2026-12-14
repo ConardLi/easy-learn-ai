@@ -4,14 +4,12 @@
  * 支持两种渲染模式：
  *   - 不分组：直接平铺卡片网格
  *   - 分组：分组标题 + 计数 chip + ink 横线 + 卡片网格（参考 ModelList）
- *
- * Loading / Error / Empty 全部 stamp 风
  */
 
 import React from "react";
 import { Benchmark } from "../../types/benchmark";
 import { BenchmarkCard } from "./BenchmarkCard";
-import { Database, AlertCircle } from "lucide-react";
+import { Database } from "lucide-react";
 
 interface BenchmarkListProps {
   /**
@@ -21,52 +19,12 @@ interface BenchmarkListProps {
    */
   benchmarks: Benchmark[];
   groups?: Map<string, Benchmark[]>;
-  loading: boolean;
-  error: string | null;
 }
 
 export const BenchmarkList: React.FC<BenchmarkListProps> = ({
   benchmarks,
   groups,
-  loading,
-  error,
 }) => {
-  if (loading) {
-    return (
-      <div className="flex flex-col items-center justify-center py-24">
-        <div className="relative mb-6">
-          <div className="w-16 h-16 border-[3px] border-ink/15 border-t-ink rounded-full animate-spin" />
-        </div>
-        <p className="font-display font-extrabold text-[20px] text-ink mb-1">
-          正在加载基准测试
-        </p>
-        <p className="font-sans text-[13px] text-ink-secondary">稍候片刻…</p>
-      </div>
-    );
-  }
-
-  if (error) {
-    return (
-      <div className="flex flex-col items-center justify-center py-20 px-4 bg-white border-2 border-ink rounded-3xl shadow-stamp">
-        <div className="inline-flex items-center justify-center w-16 h-16 mb-5 bg-coral border-2 border-ink rounded-full">
-          <AlertCircle className="w-8 h-8 text-white" strokeWidth={2.5} />
-        </div>
-        <h3 className="font-display font-extrabold text-display-lg text-ink mb-2">
-          加载失败
-        </h3>
-        <p className="font-sans text-ink-secondary max-w-md text-center mb-6">
-          {error}
-        </p>
-        <button
-          onClick={() => window.location.reload()}
-          className="inline-flex items-center gap-2 px-6 py-2.5 bg-ink text-cream font-sans font-bold text-[14px] rounded-full border-2 border-ink shadow-stamp transition-all duration-250 ease-spring hover:-translate-x-1 hover:-translate-y-1 hover:[box-shadow:6px_6px_0_0_#241C15]"
-        >
-          重新加载
-        </button>
-      </div>
-    );
-  }
-
   const isGrouped = !!groups;
   /* Map.entries() 按插入顺序遍历，正是我们排好的顺序（数字 key 不会被自动升序） */
   const groupEntries = groups ? Array.from(groups.entries()) : [];

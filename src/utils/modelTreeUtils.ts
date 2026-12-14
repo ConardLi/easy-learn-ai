@@ -48,66 +48,36 @@ export const buildModelTree = (models: AIModel[]): TreeNode[] => {
     const statusNodes: TreeNode[] = [];
 
     statusMap.forEach((statusModels, status) => {
-      // 分离父模型和子模型
-      const parentModels = statusModels.filter((m) => !m.parent);
-      const childModels = statusModels.filter((m) => m.parent);
-
-      // 构建模型节点
-      const modelNodes: TreeNode[] = parentModels.map((model) => {
-        // 查找该模型的子模型
-        const children = childModels
-          .filter((child) => child.parent === model.modelName)
-          .map((child) => ({
-            id: `${companyName}-${status}-${model.modelName}-${child.modelName}`,
-            name: child.modelName,
-            type: "submodel" as const,
-            model: child,
-          }));
-
-        return {
-          id: `${companyName}-${status}-${model.modelName}`,
-          name: model.modelName,
-          type: "model" as const,
-          model,
-          count: children.length,
-          children: children.length > 0 ? children : undefined,
-        };
+      // 先为真实型号建索引，再挂接各代版本，避免第三代的父项重复显示成空分组。
+      const nodes = new Map<string, TreeNode>();
+      const modelNodes: TreeNode[] = [];
+      const makeNode = (name: string, model?: AIModel): TreeNode => ({
+        id: JSON.stringify([companyName, status, name]),
+        name,
+        type: "model",
+        model,
       });
-
-      // 处理孤儿子模型（parent不是实际模型名称的情况）
-      const orphanChildren = childModels.filter((child) => {
-        // 检查是否有实际的父模型
-        return !parentModels.some(
-          (parent) => parent.modelName === child.parent
-        );
-      });
-
-      // 按parent分组孤儿子模型
-      const orphanGroups = new Map<string, AIModel[]>();
-      orphanChildren.forEach((child) => {
-        if (!orphanGroups.has(child.parent!)) {
-          orphanGroups.set(child.parent!, []);
+      for (const model of statusModels) {
+        nodes.set(model.modelName, makeNode(model.modelName, model));
+      }
+      for (const model of statusModels) {
+        const node = nodes.get(model.modelName)!;
+        if (!model.parent || model.parent === model.modelName) {
+          modelNodes.push(node);
+          continue;
         }
-        orphanGroups.get(child.parent!)!.push(child);
-      });
-
-      // 为每个孤儿组创建虚拟父节点
-      orphanGroups.forEach((children, parentName) => {
-        const virtualChildren = children.map((child) => ({
-          id: `${companyName}-${status}-${parentName}-${child.modelName}`,
-          name: child.modelName,
-          type: "submodel" as const,
-          model: child,
-        }));
-
-        modelNodes.push({
-          id: `${companyName}-${status}-${parentName}`,
-          name: parentName,
-          type: "model" as const,
-          count: virtualChildren.length,
-          children: virtualChildren,
-        });
-      });
+        // 系列名或筛选后缺失的父项只保留分组，不将其计入模型数。
+        let parent = nodes.get(model.parent);
+        if (!parent) {
+          parent = makeNode(model.parent);
+          nodes.set(model.parent, parent);
+          modelNodes.push(parent);
+        }
+        node.type = "submodel";
+        if (!parent.children) parent.children = [];
+        parent.children.push(node);
+        parent.count = parent.children.length;
+      }
 
       statusNodes.push({
         id: `${companyName}-${status}`,

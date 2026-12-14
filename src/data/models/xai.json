@@ -1,5 +1,146 @@
 [
     {
+        "modelName": "Grok Imagine Image 2.0",
+        "company": "xAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-08-07",
+        "verifiedAt": "2026-12-14",
+        "apiId": "grok-imagine-image-2.0",
+        "description": "支持用文字生成图像和编辑参考图，重点改进对构图、排版、小字号文字与多项约束的处理。API 可自动选择生成质量，也可以指定质量档位。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Grok 图像模型发布公告",
+                "url": "https://grok.com/news/grok-imagine-image-2"
+            },
+            {
+                "title": "Grok API 发布记录",
+                "url": "https://docs.grok.com/developers/release-notes"
+            }
+        ]
+    },
+    {
+        "modelName": "Grok Voice 3.0",
+        "company": "xAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-10-14",
+        "verifiedAt": "2026-12-14",
+        "apiId": "grok-voice-3.0",
+        "description": "面向实时语音对话的语音到语音模型。可用指定版本调用，发布时取代 2.0 成为 grok-voice-latest 的指向版本。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Grok API 发布记录",
+                "url": "https://docs.grok.com/developers/release-notes"
+            }
+        ]
+    },
+    {
+        "modelName": "Grok 4.7",
+        "company": "xAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-21",
+        "verifiedAt": "2026-12-14",
+        "apiId": "grok-4.7",
+        "description": "强化长时间编码任务中的自检，也适合整理专业文档、制作演示和处理多步骤工作。接受文本和图片，输出文本。支持从 low 到 xhigh 的四档推理强度，默认 high。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 500,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Grok 4.7 发布公告",
+                "url": "https://x.ai/news/grok-4-7"
+            },
+            {
+                "title": "官方模型页",
+                "url": "https://docs.grok.com/developers/models/grok-4.7"
+            },
+            {
+                "title": "Grok API 发布记录",
+                "url": "https://docs.grok.com/developers/release-notes"
+            }
+        ],
+        "parent": "Grok 4",
+        "maxOutputNote": "受上下文窗口限制，未设独立文本上限"
+    },
+    {
+        "modelName": "Grok Voice Transcribe 2.0",
+        "company": "xAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-17",
+        "verifiedAt": "2026-12-14",
+        "apiId": "grok-voice-transcribe-2.0",
+        "description": "面向录音和流式语音的多语言转写模型。日期采用 API 上线时间，适合生成字幕、会议记录和可检索的文字稿。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Grok API 发布记录",
+                "url": "https://docs.grok.com/developers/release-notes"
+            },
+            {
+                "title": "Grok Voice Transcribe 2.0 介绍",
+                "url": "https://x.ai/news/grok-voice-transcribe-2"
+            }
+        ]
+    },
+    {
+        "modelName": "Grok 4.6",
+        "company": "xAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-08-12",
+        "verifiedAt": "2026-12-14",
+        "apiId": "grok-4.6",
+        "description": "基于 Grok 4.5 改进长时间运行的智能体任务，侧重交互界面开发、视觉理解和编程。接受文本和图片，输出文本。支持从 low 到 xhigh 的四档推理强度，默认 high。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 500,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Grok 4.6 发布公告",
+                "url": "https://x.ai/news/grok-4-6"
+            },
+            {
+                "title": "官方模型页",
+                "url": "https://docs.grok.com/developers/models/grok-4.6"
+            },
+            {
+                "title": "Grok API 发布记录",
+                "url": "https://docs.grok.com/developers/release-notes"
+            }
+        ],
+        "parent": "Grok 4",
+        "maxOutputNote": "受上下文窗口限制，未设独立文本上限"
+    },
+    {
         "modelName": "Grok-1",
         "company": "xAI",
         "country": "美国",
@@ -68,6 +209,10 @@
         "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
+                "title": "Grok API 旧型号迁移公告",
+                "url": "https://docs.grok.com/developers/migration/may-15-retirement"
+            },
+            {
                 "title": "Grok 3 官方发布新闻",
                 "url": "https://x.ai/news/grok-3"
             },
@@ -75,7 +220,8 @@
                 "title": "Grok 3 模型文档",
                 "url": "https://docs.x.ai/docs/models/grok-3"
             }
-        ]
+        ],
+        "apiStatus": "原 API 请求转至 Grok 4.3"
     },
     {
         "modelName": "Grok 4",
@@ -83,7 +229,7 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-08-28",
-        "description": "Grok 4 是 xAI 最新一代闭源模型，主打更强深度推理与可扩展代理能力；官方 0709 版本上下文窗口 256K，同时提供 Fast 变体支持 2M 上下文与更高吞吐。支持多模态输入、工具调用与检索集成，适用于复杂工作流、长材料理解与企业应用。",
+        "description": "Grok 4 是 xAI 推出的闭源模型，主打更强深度推理与可扩展代理能力；官方 0709 版本上下文窗口 256K，同时提供 Fast 变体支持 2M 上下文与更高吞吐。支持多模态输入、工具调用与检索集成，适用于复杂工作流、长材料理解与企业应用。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -93,6 +239,10 @@
         "contextWindow": 256,
         "maxGenerationTokenLength": 0,
         "relatedLinks": [
+            {
+                "title": "Grok API 旧型号迁移公告",
+                "url": "https://docs.grok.com/developers/migration/may-15-retirement"
+            },
             {
                 "title": "Grok 4 官方发布新闻",
                 "url": "https://x.ai/news/grok-4"
@@ -105,7 +255,8 @@
                 "title": "Grok‑4 Fast（2M 上下文）",
                 "url": "https://docs.x.ai/docs/models/grok-4-fast-reasoning"
             }
-        ]
+        ],
+        "apiStatus": "原 API 请求转至 Grok 4.3"
     },
     {
         "modelName": "Grok Code Fast 1",
@@ -123,6 +274,10 @@
         "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
+                "title": "Grok API 旧型号迁移公告",
+                "url": "https://docs.grok.com/developers/migration/may-15-retirement"
+            },
+            {
                 "title": "grok-code-fast-1 模型文档",
                 "url": "https://docs.x.ai/docs/models/grok-code-fast-1"
             },
@@ -130,7 +285,8 @@
                 "title": "Grok Code Fast 1 官方发布新闻",
                 "url": "https://x.ai/news/grok-code-fast-1"
             }
-        ]
+        ],
+        "apiStatus": "原 API 请求转至 Grok 4.3"
     },
     {
         "modelName": "Grok 4 Fast Reasoning",
@@ -149,6 +305,10 @@
         "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
+                "title": "Grok API 旧型号迁移公告",
+                "url": "https://docs.grok.com/developers/migration/may-15-retirement"
+            },
+            {
                 "title": "grok-4-fast 模型文档（Reasoning）",
                 "url": "https://docs.x.ai/docs/models/grok-4-fast-reasoning"
             },
@@ -157,7 +317,8 @@
                 "url": "https://x.ai/news/grok-4-fast"
             }
         ],
-        "parent": "Grok 4"
+        "parent": "Grok 4",
+        "apiStatus": "原 API 请求转至 Grok 4.3"
     },
     {
         "modelName": "Grok 4.1",
@@ -228,6 +389,10 @@
         "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
+                "title": "Grok API 旧型号迁移公告",
+                "url": "https://docs.grok.com/developers/migration/may-15-retirement"
+            },
+            {
                 "title": "grok-4-1-fast 模型文档（Reasoning）",
                 "url": "https://docs.x.ai/docs/models/grok-4-1-fast-reasoning"
             },
@@ -236,6 +401,41 @@
                 "url": "https://x.ai/news/grok-4-1-fast"
             }
         ],
-        "parent": "Grok 4.1"
+        "parent": "Grok 4.1",
+        "apiStatus": "原 API 请求转至 Grok 4.3"
+    },
+    {
+        "modelName": "Grok 4.5",
+        "company": "xAI",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-07-16",
+        "description": "Grok 4.5 是 xAI 面向编码、智能体任务与专业知识工作的前沿闭源模型，支持文本和图像输入、文本输出，提供 500K 上下文窗口与 low、medium、high 三档推理强度；原生支持函数调用、结构化输出，并可结合网页搜索、X 搜索和代码执行工具完成长链路任务。API 模型 ID 为 grok-4.5，知识截止 2026-02-01，适合大型代码库开发、工程分析、研究检索和办公自动化；单次最大输出 Token 数官方尚未公开。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 500,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Grok 4.5 官方发布公告",
+                "url": "https://x.ai/news/grok-4-5"
+            },
+            {
+                "title": "Grok 4.5 模型规格",
+                "url": "https://docs.x.ai/developers/models/grok-4.5"
+            },
+            {
+                "title": "Grok 4.5 API 使用指南",
+                "url": "https://docs.x.ai/developers/grok-4-5"
+            }
+        ],
+        "parent": "Grok 4",
+        "apiId": "grok-4.5",
+        "verifiedAt": "2026-12-14"
     }
 ]

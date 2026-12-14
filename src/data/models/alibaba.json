@@ -1,11 +1,913 @@
 [
     {
-        "modelName": "Qwen3.5-Plus",
+        "modelName": "Qwen-Audio-3.1-Understanding",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-12-08",
+        "description": "能区分录音中的不同说话人、逐人转写对话，也能根据问题分析音乐和环境声音。",
+        "modelTags": [
+            "音频处理",
+            "文本生成"
+        ],
+        "contextWindow": 64,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Qwen-Audio-3.1-Understanding 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-3-1-understanding"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen-audio-3.1-understanding",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen4-35B-A3B",
         "company": "阿里巴巴",
         "country": "中国",
         "openSourceStatus": "开源",
-        "releaseDate": "2026-02-16",
-        "description": "Qwen3.5-Plus 是通义千问 3.5 系列的开源旗舰模型，采用混合架构（线性注意力 + MoE），总参数 397B、激活 17B；在 MMLU-Pro 达到 87.8%，GPQA 达到 88.4%，性能超越万亿参数的 Qwen3-Max；支持原生多模态与 256K 上下文，推理吞吐量提升最高 19 倍，API 价格仅为 Gemini 3 Pro 的 1/18，适用于企业级智能体与高性价比推理场景。",
+        "releaseDate": "2026-12-04",
+        "description": "开放权重的多模态混合专家模型。主干网络共 350 亿参数，每个词元激活约 30 亿，另配词组嵌入和多词元预测模块。百炼接口在非思考模式下最多输出 128K，思考模式下为 256K。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 256,
+        "relatedLinks": [
+            {
+                "title": "Qwen4-35B-A3B 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen4-35b-a3b"
+            },
+            {
+                "title": "Qwen4-35B-A3B 官方模型卡",
+                "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen4-35b-a3b",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen-Audio-3.1-Live",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-23",
+        "description": "面向实时语音对话。后台应用执行耗时任务时，用户仍可继续交谈，任务完成后由模型播报结果。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Qwen-Audio-3.1-Live 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-3-1-live"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen-audio-3.1-live",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen-Audio-3.1-Captioner",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-23",
+        "description": "将说话人、时间戳、音乐和环境声整理成音频标注，可区分人声与背景音，适合录音检索和素材整理。",
+        "modelTags": [
+            "音频处理",
+            "文本生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Qwen-Audio-3.1-Captioner 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-3-1-captioner"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen-audio-3.1-captioner",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen4-Max",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-16",
+        "description": "可结合文字、图像和视频理解需求，编写代码、制作办公文档或调用工具。百炼接口在非思考模式下最多输出 128K，思考模式下推理与输出合计最多 256K。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 256,
+        "relatedLinks": [
+            {
+                "title": "Qwen4-Max 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen4-max"
+            },
+            {
+                "title": "百炼文本与视觉模型规格",
+                "url": "https://help.aliyun.com/zh/model-studio/text-generation-model/"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen4-max",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen-Audio-3.1-Realtime-Flash",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-10-27",
+        "description": "实时双工语音对话模型，支持文字和语音输入输出，可边听边说、调用外部工具和联网检索。",
+        "modelTags": [
+            "音频处理",
+            "文本生成",
+            "工具调用"
+        ],
+        "contextWindow": 256,
+        "maxGenerationTokenLength": 16,
+        "relatedLinks": [
+            {
+                "title": "Qwen-Audio-3.1-Realtime-Flash 官方文档",
+                "url": "https://help.aliyun.com/en/model-studio/qwen-audio-3-1-realtime-flash"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen-audio-3.1-realtime-flash",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen-Audio-3.1-TTS-Plus",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-10-21",
+        "description": "面向有声内容与影视配音的语音合成模型。可用自然语言或标签调节情绪、语速、语气和音量，支持多种语言及方言。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Qwen-Audio-3.1-TTS-Plus 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-3-1-tts-plus"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen-audio-3.1-tts-plus",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen-Image-2.1-Turbo",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-10-09",
+        "description": "用 8 步去噪完成图像生成或编辑，可参考多张图片控制局部细节，也支持透明背景。公开权重采用 Qwen Research 许可。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Qwen-Image-2.1-Turbo 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen-image-2-1-turbo"
+            },
+            {
+                "title": "Qwen-Image-2.1-Turbo 官方模型卡",
+                "url": "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo"
+            },
+            {
+                "title": "Qwen-Image 2.1 开源项目与 API 说明",
+                "url": "https://github.com/QwenLM/Qwen-Image-2.1"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "parent": "Qwen-Image-2.1",
+        "apiId": "qwen-image-2.1-turbo",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen-Image-2.1-Pro",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-10-02",
+        "description": "百炼提供的 2.1 Pro 图像生成与编辑接口，支持透明背景、主体提取和参考图编辑。日期按百炼上架记录，公开权重另列为 Qwen-Image-2.1。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Qwen-Image-2.1-Pro 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen-image-2-1-pro"
+            },
+            {
+                "title": "Qwen-Image 2.1 开源项目与 API 说明",
+                "url": "https://github.com/QwenLM/Qwen-Image-2.1"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "parent": "Qwen-Image-2.1",
+        "apiId": "qwen-image-2.1-pro",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen3.8-Omni-Flash-Realtime",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-21",
+        "description": "面向实时音视频交互，可收听多路声音、结合视频理解现场情况，并以语音或文字回复。支持调用远程 MCP 工具。",
+        "modelTags": [
+            "文本生成",
+            "视觉理解",
+            "音频处理",
+            "工具调用"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Qwen3.8-Omni-Flash-Realtime 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-omni-flash-realtime"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen3.8-omni-flash-realtime",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen-Audio-3.1-TTS-Next",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-21",
+        "description": "以文本、时间戳和参考录音为条件，在一段音频中合成人声、音效和环境声，可用于多人播客、短片配音或场景音效。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Qwen-Audio-3.1-TTS-Next 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-3-1-tts-next"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen-audio-3.1-tts-next",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen-Audio-3.1-ASR-Flash",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-21",
+        "description": "短音频识别模型，支持多语种和中文方言，可根据上下文补全标点、规范转写文字并区分说话人。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Qwen-Audio-3.1-ASR-Flash 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-3-1-asr-flash"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen-audio-3.1-asr-flash",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen-Audio-3.1-ASR-Flash-Message",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-21",
+        "description": "针对语音消息和语音输入法优化，可结合前文识别人名和业务热词，按需润色转写结果。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Qwen-Audio-3.1-ASR-Flash-Message 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-3-1-asr-flash-message"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen-audio-3.1-asr-flash-message",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen-Audio-3.1-ASR-Flash-Streaming",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-21",
+        "description": "面向会议和直播字幕的流式语音识别模型，可边接收音频边返回文字，支持热词提示、标点预测和方言识别。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Qwen-Audio-3.1-ASR-Flash-Streaming 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-3-1-asr-flash-streaming"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen-audio-3.1-asr-flash-streaming",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen-Audio-3.1-ASR-Flash-Filetrans",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-21",
+        "description": "面向录音文件的离线转写模型，可在长会议录音中区分发言人，并结合热词和上下文整理文字记录。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Qwen-Audio-3.1-ASR-Flash-Filetrans 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-3-1-asr-flash-filetrans"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen-audio-3.1-asr-flash-filetrans",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen-Image-2.1",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-09-20",
+        "description": "开放权重的图像生成与编辑模型，视觉生成模块约 70 亿参数。可直接生成带透明通道的图像，也可修改图片局部区域或从照片提取主体。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Qwen-Image-2.1 官方模型卡",
+                "url": "https://huggingface.co/Qwen/Qwen-Image-2.1"
+            },
+            {
+                "title": "Qwen-Image 2.1 开源项目与 API 说明",
+                "url": "https://github.com/QwenLM/Qwen-Image-2.1"
+            }
+        ],
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen-Audio-3.1-Realtime-Plus",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-20",
+        "description": "支持实时双工语音对话、声音复刻、函数调用和联网搜索，可结合较长的对话历史连续交流。",
+        "modelTags": [
+            "音频处理",
+            "文本生成",
+            "工具调用"
+        ],
+        "contextWindow": 256,
+        "maxGenerationTokenLength": 16,
+        "relatedLinks": [
+            {
+                "title": "Qwen-Audio-3.1-Realtime-Plus 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-3-1-realtime-plus"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen-audio-3.1-realtime-plus",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen-Audio-3.1-TTS-Flash",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-18",
+        "description": "适用于语音助手和实时客服的流式语音合成模型，可按文字指令控制角色、语速和语气。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Qwen-Audio-3.1-TTS-Flash 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-3-1-tts-flash"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen-audio-3.1-tts-flash",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen3.8-Omni-Flash",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-17",
+        "description": "可在同一请求中分析文字、图片、录音和视频，返回文本结果。支持切换思考模式、调用函数和联网检索，适合整理会议录像或分析多媒体资料。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "音频处理",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "Qwen3.8-Omni-Flash 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-omni-flash"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen3.8-omni-flash",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen3.8-LiveTranslate-Flash-Realtime",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-11",
+        "description": "实时同声传译模型，能结合语音和画面理解说话内容，再输出文字或译后语音。支持识别 60 种源语言，其中 29 种语言可用于语音输出。",
+        "modelTags": [
+            "文本生成",
+            "音频处理",
+            "视觉理解"
+        ],
+        "contextWindow": 52,
+        "maxGenerationTokenLength": 4,
+        "relatedLinks": [
+            {
+                "title": "Qwen3.8-LiveTranslate-Flash-Realtime 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-livetranslate-flash-realtime"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen3.8-livetranslate-flash-realtime",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen3.8-Max-0902",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-02",
+        "description": "Qwen3.8 Max 的固定快照，重点改进跨多个文件的工程开发、多工具协作和图表推理。可通过固定模型 ID 复用这一版，便于比较不同版本的执行结果。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "Qwen3.8-Max-0902 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-max"
+            },
+            {
+                "title": "百炼文本与视觉模型规格",
+                "url": "https://help.aliyun.com/zh/model-studio/text-generation-model/"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "parent": "Qwen3.8-Max",
+        "apiId": "qwen3.8-max-0902",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen3.8-Flash",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-08-26",
+        "description": "面向需要快速响应的多模态应用。可在一个会话里读取代码库、屏幕截图和长视频，结合工具调用修复代码或操作桌面应用。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "Qwen3.8-Flash 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-flash"
+            },
+            {
+                "title": "百炼文本与视觉模型规格",
+                "url": "https://help.aliyun.com/zh/model-studio/text-generation-model/"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen3.8-flash",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Wan3.0-Video-Prime",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-08-20",
+        "description": "万相 3.0 的优先推理版本。可混合参考文字、图片、视频和声音，支持首尾帧控制，最长可生成 30 秒、30 帧每秒的 1080P 视频。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Wan3.0-Video-Prime 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/wan3-0-video-prime"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "parent": "Wan3.0-Video",
+        "apiId": "wan3.0-video-prime",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen3.8-27B",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-08-17",
+        "description": "采用 270 亿参数的稠密架构，可根据截图编写界面、读取图表并处理办公文档。开放权重的原生上下文为 256K，百炼托管服务支持 1M。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "Qwen3.8-27B 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-27b"
+            },
+            {
+                "title": "Qwen3.8-27B 官方模型卡",
+                "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen3.8-27b",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen3.8-2.4T-A95B",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-08-12",
+        "description": "开放权重的文本推理模型，总参数约 2.4 万亿，每个词元激活约 950 亿。原生上下文为 256K，扩展部署及百炼托管服务可达百万词元。使用权重需遵循千问模型许可。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "Qwen3.8-2.4T-A95B 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-2-4t-a95b"
+            },
+            {
+                "title": "Qwen3.8-2.4T-A95B 官方模型卡",
+                "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen3.8-2.4t-a95b",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Wan3.0-Video",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-08-06",
+        "description": "统一支持文字生成视频、图片生成视频和多素材参考。可结合声音、人物与场景参考保持镜头连贯，支持 480P、720P、1080P 输出，最长 30 秒。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Wan3.0-Video 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/wan3-0-video"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "wan3.0-video",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen-Image-3.0",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-08-04",
+        "description": "3.0 系列标准版，支持约 4.5K 词元的图文指令以及 12 种语言的文字渲染，适用于批量生成海报、信息图和界面草图。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Qwen-Image-3.0 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen-image-3-0"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen-image-3.0",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen3.8-Max",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-08-02",
+        "description": "基于 2.4 万亿参数混合专家架构的托管模型，支持图像和视频理解，也可关闭思考模式。适合对照需求文档开发软件、分析长视频或分步完成办公任务。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "Qwen3.8-Max 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-max"
+            },
+            {
+                "title": "百炼文本与视觉模型规格",
+                "url": "https://help.aliyun.com/zh/model-studio/text-generation-model/"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen3.8-max",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen3.7-Flash",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-07-21",
+        "description": "面向高频请求的视觉语言模型，能综合文字、图像和视频分析问题，调用工具查询资料并按指定结构输出结果。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Qwen3.7-Flash 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-7-flash"
+            },
+            {
+                "title": "百炼文本与视觉模型规格",
+                "url": "https://help.aliyun.com/zh/model-studio/text-generation-model/"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen3.7-flash",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen-Image-3.0-Pro",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-07-20",
+        "description": "面向复杂版面的图像生成模型，可在画面中安排多张插图和密集文字，支持 12 种语言的文字渲染，适合制作菜单、分镜和试卷。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Qwen-Image-3.0-Pro 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen-image-3-0-pro"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen-image-3.0-pro",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen3.5-OCR",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-06-16",
+        "description": "针对文档识别优化，可定位文字、解析版面，并从卡证和表单中提取指定字段。",
+        "modelTags": [
+            "文本生成",
+            "视觉理解"
+        ],
+        "contextWindow": 64,
+        "maxGenerationTokenLength": 16,
+        "relatedLinks": [
+            {
+                "title": "Qwen3.5-OCR 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-5-ocr"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen3.5-ocr",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen3.7-Plus",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-06-01",
+        "description": "支持百万词元的多模态上下文，可结合文字、图片和视频完成长文档分析、代码编写及多步工具调用。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "Qwen3.7-Plus 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-7-plus"
+            },
+            {
+                "title": "百炼文本与视觉模型规格",
+                "url": "https://help.aliyun.com/zh/model-studio/text-generation-model/"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen3.7-plus",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen3.6-27B",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-04-22",
+        "description": "采用 270 亿参数的稠密视觉语言架构。支持图文推理、代码生成和工具调用，可以在本地部署后接入编程助手。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -14,17 +916,365 @@
             "工具调用"
         ],
         "contextWindow": 256,
-        "maxGenerationTokenLength": 32,
+        "maxGenerationTokenLength": 64,
         "relatedLinks": [
             {
-                "title": "Qwen3.5 官方发布公告",
-                "url": "https://qwenlm.github.io/blog/qwen3.5"
+                "title": "Qwen3.6-27B 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-6-27b"
             },
             {
-                "title": "Qwen3.5 GitHub 仓库",
-                "url": "https://github.com/QwenLM/Qwen3.5"
+                "title": "Qwen3.6-27B 官方模型卡",
+                "url": "https://huggingface.co/Qwen/Qwen3.6-27B"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
             }
-        ]
+        ],
+        "apiId": "qwen3.6-27b",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen3.6-35B-A3B",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-04-16",
+        "description": "拥有约 350 亿参数，每个词元激活约 30 亿。该混合专家模型支持图像、视频和文字输入，可处理文档、编程及智能体任务。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 256,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Qwen3.6-35B-A3B 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-6-35b-a3b"
+            },
+            {
+                "title": "百炼文本与视觉模型规格",
+                "url": "https://help.aliyun.com/zh/model-studio/text-generation-model/"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen3.6-35b-a3b",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Wan2.7-T2V",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-04-03",
+        "description": "根据文字描述生成视频，可用提示词安排人物表情、动作和镜头切换。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Wan2.7-T2V 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/wan2-7-t2v"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "wan2.7-t2v",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Wan2.7-I2V",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-04-03",
+        "description": "以输入图像为起点生成动态画面，可用文字描述人物的动作变化和镜头运动。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Wan2.7-I2V 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/wan2-7-i2v"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "wan2.7-i2v",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Wan2.7-R2V",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-04-03",
+        "description": "参考素材生成视频，最多可混合使用 5 个图片或视频素材来指定人物、道具和场景，并可加入音色参考。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Wan2.7-R2V 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/wan2-7-r2v"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "wan2.7-r2v",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Wan2.7-VideoEdit",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-04-03",
+        "description": "按自然语言指令修改已有视频，可局部替换画面元素、调整整体效果，或参考另一段视频中的动作和运镜。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Wan2.7-VideoEdit 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/wan2-7-videoedit"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "wan2.7-videoedit",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen3.5-Flash",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-02-23",
+        "description": "3.5 系列面向低延迟需求的托管模型。支持图像和视频理解，可从长文本提取关键信息、调用函数并生成结构化结果。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Qwen3.5-Flash 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-5-flash"
+            },
+            {
+                "title": "百炼文本与视觉模型规格",
+                "url": "https://help.aliyun.com/zh/model-studio/text-generation-model/"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen3.5-flash",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen3.5-122B-A10B",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-02-23",
+        "description": "将线性注意力与稀疏混合专家架构结合，拥有约 1220 亿参数，每个词元激活约 100 亿。可联合理解文字、图像和视频。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 256,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Qwen3.5-122B-A10B 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-5-122b-a10b"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen3.5-122b-a10b",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen3.5-27B",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-02-23",
+        "description": "3.5 系列的 270 亿参数稠密模型。使用线性注意力机制处理长序列，支持文档问答、视觉理解和工具调用。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 256,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Qwen3.5-27B 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-5-27b"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen3.5-27b",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen3.5-35B-A3B",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-02-23",
+        "description": "采用混合专家架构，拥有约 350 亿参数，每个词元激活约 30 亿。可结合图文输入完成多步问答与推理。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 256,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Qwen3.5-35B-A3B 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-5-35b-a3b"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen3.5-35b-a3b",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen3-Coder-Next",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-02-20",
+        "description": "面向编程智能体的混合专家模型，总参数约 800 亿，每个词元激活约 30 亿。可结合整个代码库的上下文，多轮使用开发工具来修改和验证代码。",
+        "modelTags": [
+            "文本生成",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 256,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "Qwen3-Coder-Next 官方模型卡",
+                "url": "https://huggingface.co/Qwen/Qwen3-Coder-Next"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen3-coder-next",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen3.5-397B-A17B",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-02-15",
+        "description": "3.5 系列开放权重的混合专家模型，总参数约 3970 亿，每个词元激活约 170 亿，支持视觉理解、思考模式与工具调用。百炼托管版提供 256K 上下文。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 256,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Qwen3.5-397B-A17B 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-5-397b-a17b"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen3.5-397b-a17b",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "Qwen3.5-Plus",
+        "company": "阿里巴巴",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-02-15",
+        "description": "3.5 系列的托管多模态模型，支持百万词元上下文，能根据输入的文字、图像和视频进行推理并调用外部工具。该接口与可下载的 397B-A17B 权重分别提供。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 64,
+        "relatedLinks": [
+            {
+                "title": "Qwen3.5-Plus 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-5-plus"
+            },
+            {
+                "title": "百炼文本与视觉模型规格",
+                "url": "https://help.aliyun.com/zh/model-studio/text-generation-model/"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "apiId": "qwen3.5-plus",
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "Qwen3.7-Max",
@@ -32,26 +1282,28 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2026-05-21",
-        "description": "Qwen3.7-Max 是阿里云百炼/Model Studio 最新旗舰通义千问模型，官方更新公告称其为 Qwen3.7-Max 最新版本，显著提升长链思考、Agent 能力、编程、推理与安全性；支持超长上下文与工具调用，适合高复杂度智能体、企业研发协作与多轮深度推理任务。",
+        "description": "面向复杂编程与长链推理。首发版以文本任务为主，6 月更新后支持结合图片和视频分析需求、调用工具并验证结果。",
         "modelTags": [
             "文本生成",
             "深度思考",
+            "视觉理解",
             "代码增强",
             "工具调用"
         ],
         "contextWindow": 1000,
-        "maxGenerationTokenLength": 64,
+        "maxGenerationTokenLength": 128,
         "relatedLinks": [
             {
-                "title": "Model Studio 更新记录：Qwen3.7-Max",
-                "url": "https://help.aliyun.com/zh/model-studio/release-notes"
+                "title": "Qwen3.7-Max 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-7-max"
             },
             {
-                "title": "通义千问文本生成模型列表",
-                "url": "https://help.aliyun.com/zh/model-studio/text-generation-model/"
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
             }
         ],
-        "parent": "Qwen3.7"
+        "apiId": "qwen3.7-max",
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "Qwen3.6-Plus",
@@ -59,10 +1311,11 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2026-04-02",
-        "description": "Qwen3.6-Plus 是通义千问 3.6 系列的旗舰 Plus 模型，Model Studio 文档列出其支持 1M 上下文、64K 输出与 80K 思考预算，强化推理、代码与工具调用，适合长文档、复杂业务流程与高可靠智能体场景。",
+        "description": "支持百万词元上下文，可综合代码、需求文档和界面截图规划任务，调用外部工具并生成结构化结果。",
         "modelTags": [
             "文本生成",
             "深度思考",
+            "视觉理解",
             "代码增强",
             "工具调用"
         ],
@@ -70,15 +1323,20 @@
         "maxGenerationTokenLength": 64,
         "relatedLinks": [
             {
-                "title": "通义千问文本生成模型列表：Qwen3.6-Plus",
+                "title": "Qwen3.6-Plus 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-6-plus"
+            },
+            {
+                "title": "百炼文本与视觉模型规格",
                 "url": "https://help.aliyun.com/zh/model-studio/text-generation-model/"
             },
             {
-                "title": "Model Studio 更新记录：Qwen3.6-Plus",
-                "url": "https://help.aliyun.com/zh/model-studio/release-notes"
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
             }
         ],
-        "parent": "Qwen3.6"
+        "apiId": "qwen3.6-plus",
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "Qwen3.6-Flash",
@@ -86,25 +1344,32 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2026-04-16",
-        "description": "Qwen3.6-Flash 是通义千问 3.6 系列的低成本高速模型，官方模型列表显示其提供 1M 上下文与 64K 输出，面向高吞吐文本生成、长文档摘要、检索问答和轻量智能体工具调用；相比 Plus 更重视延迟与规模化成本。",
+        "description": "侧重快速处理多模态请求，可读取长文档、图片和视频，适用于摘要、检索问答和工具调用。",
         "modelTags": [
             "文本生成",
             "深度思考",
+            "视觉理解",
+            "代码增强",
             "工具调用"
         ],
         "contextWindow": 1000,
         "maxGenerationTokenLength": 64,
         "relatedLinks": [
             {
-                "title": "通义千问文本生成模型列表：Qwen3.6-Flash",
+                "title": "Qwen3.6-Flash 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/qwen3-6-flash"
+            },
+            {
+                "title": "百炼文本与视觉模型规格",
                 "url": "https://help.aliyun.com/zh/model-studio/text-generation-model/"
             },
             {
-                "title": "Model Studio 更新记录：Qwen3.6-Flash",
-                "url": "https://help.aliyun.com/zh/model-studio/release-notes"
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
             }
         ],
-        "parent": "Qwen3.6"
+        "apiId": "qwen3.6-flash",
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "Qwen3-235B-A22B-Instruct-2507",
@@ -698,28 +1963,29 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-09-24",
-        "description": "Wan2.5‑Preview 为通义万相最新一代多模态生成模型，原生支持音画同步，提供 10 秒 1080P 24fps 文生视频与图像生成、图像编辑能力；改进提示遵循与结构稳定性，支持复杂文本与图像融合，适用于广告创意、影视分镜、社媒内容与电商素材。",
+        "description": "万相 2.5 预览系列提供独立的文生图、图像编辑和文生视频接口。视频模型可同步生成声音与画面，图像编辑模型支持单图修改和多图融合。",
         "modelTags": [
             "图片生成",
-            "视频生成",
-            "视觉理解"
+            "视频生成"
         ],
-        "maxOutputResolution": "1440x1440",
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
-                "title": "通义万相 文生图V2 API（wan2.5-t2i-preview）",
+                "title": "万相 2.5 文生图 官方文档",
                 "url": "https://help.aliyun.com/zh/model-studio/text-to-image-v2-api-reference"
             },
             {
-                "title": "通义万相 文生视频 API（wan2.5-t2v-preview）",
-                "url": "https://help.aliyun.com/zh/model-studio/text-to-video-api-reference"
+                "title": "万相 2.5 文生视频 官方文档",
+                "url": "https://help.aliyun.com/zh/model-studio/wan2-5-t2v"
             },
             {
-                "title": "通义万相 图像编辑 API（wan2.5-i2i-preview）",
+                "title": "万相 2.5 图像编辑 官方文档",
                 "url": "https://help.aliyun.com/zh/model-studio/wan2-5-image-edit-api-reference"
             }
         ],
-        "parent": "Wan"
+        "verifiedAt": "2026-12-14",
+        "maxOutputResolution": "1440x1440"
     },
     {
         "modelName": "Wan2.2",

@@ -32,7 +32,7 @@
         "country": "中国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-09-23",
-        "description": "Kling AI 2.5 Turbo Video Model 由快手推出，面向文本到视频与图像到视频场景，显著提升提示遵循、运动与物理模拟、风格一致性与审美质量；在多镜头叙事与角色保持方面增强，生成质量更稳且成本降低（5 秒 1080P 25 积分），适用于广告创意、影视分镜与社媒内容制作。",
+        "description": "快手的可灵 2.5 Turbo 可以根据文字和图片生成视频，改进了对提示词、运动和物理效果的处理，适合制作需要保持角色与风格一致的多镜头分镜。",
         "modelTags": [
             "视频生成"
         ],
@@ -45,6 +45,159 @@
             {
                 "title": "Kling AI 官方网站",
                 "url": "https://klingai.kuaishou.com/"
+            }
+        ]
+    },
+    {
+        "modelName": "Kling Video O1",
+        "company": "快手",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2025-12-01",
+        "description": "可灵 O1 将视频生成与编辑放在同一个模型中。可以用文字、图片、视频或主体素材指定角色与场景，也可以给出首尾帧，或用自然语言替换已有视频中的物体。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "快手发布可灵 O1（PDF）",
+                "url": "https://ir.kuaishou.com/node/11101/pdf"
+            }
+        ]
+    },
+    {
+        "modelName": "Kling Video 2.6",
+        "company": "快手",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2025-12-03",
+        "description": "可灵视频 2.6 能从文字或配有提示词的图片生成最长 10 秒的有声视频。模型同步生成中英文对白、动作音效和环境声，适合制作带台词的短片。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "快手发布可灵视频 2.6（PDF）",
+                "url": "https://ir.kuaishou.com/node/11111/pdf"
+            }
+        ]
+    },
+    {
+        "modelName": "Kling Video 3.0",
+        "company": "快手",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-02-05",
+        "description": "可灵视频 3.0 能按分镜指令生成最长 15 秒的视频，支持多语言、多角色对白和镜头切换。可用视频和多张图片作参考，保持不同镜头中的人物和场景一致。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "maxOutputResolution": "4K",
+        "parent": "Kling Video 2.6",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "快手发布可灵 3.0 系列",
+                "url": "https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be"
+            },
+            {
+                "title": "快手披露可灵 3.0 系列原生 4K 视频功能",
+                "url": "https://ir.kuaishou.com/news-releases/news-release-details/kuaishou-technology-announces-second-quarter-and-interim-2026"
+            }
+        ]
+    },
+    {
+        "modelName": "Kling Video 3.0 Omni",
+        "company": "快手",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-02-05",
+        "description": "可灵视频 3.0 Omni 延续了 O1 的主体参考功能，可以从参考视频中提取角色外观与音色，在新场景中还原同一角色。自定义分镜可分别指定每个镜头的时长和机位。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "parent": "Kling Video O1",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "快手发布可灵 3.0 系列",
+                "url": "https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be"
+            },
+            {
+                "title": "快手披露可灵 3.0 系列原生 4K 视频功能",
+                "url": "https://ir.kuaishou.com/news-releases/news-release-details/kuaishou-technology-announces-second-quarter-and-interim-2026"
+            }
+        ]
+    },
+    {
+        "modelName": "Kling Image 3.0",
+        "company": "快手",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-02-05",
+        "description": "可灵图片 3.0 支持 2K 和 4K 图像输出，适合制作虚拟场景预览、布景方案和拍摄前的视觉参考图。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "maxOutputResolution": "4K",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "快手发布可灵 3.0 系列",
+                "url": "https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be"
+            }
+        ]
+    },
+    {
+        "modelName": "Kling Image 3.0 Omni",
+        "company": "快手",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-02-05",
+        "description": "可灵图片 3.0 Omni 是 3.0 系列的图像模型，支持 2K 和 4K 输出，适合呈现产品材质、表面纹理和场景光照等细节。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "maxOutputResolution": "4K",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "快手发布可灵 3.0 系列",
+                "url": "https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be"
+            }
+        ]
+    },
+    {
+        "modelName": "Kling 4.0",
+        "company": "快手",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-10-15",
+        "description": "可灵 4.0 单次可生成最长 30 秒的视频，改善高速动作与复杂运镜的连续性。Omni Reference 支持组合最多 15 份参考素材，也可输入最多 10 个关键帧来安排镜头。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "快手发布可灵 4.0",
+                "url": "https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-officially-launches-next-generation-kling-40-raising/"
             }
         ]
     }

@@ -1,5 +1,17 @@
 [
     {
+        "date": "2026-09-10",
+        "title": "ChatGPT 默认体验升级，GPT-5.6 快档推理超 o3；DeepSeek V4.1 Flash 接替 Pro；OpenAI 数学突破与 Anthropic 联网事故引发治理争议",
+        "tags": [
+            "大模型推理",
+            "Agent工具链",
+            "本地推理基础设施",
+            "开源模型生态",
+            "AI安全治理",
+            "机器人与自动驾驶"
+        ]
+    },
+    {
         "date": "2026-07-18",
         "title": "Kimi K3上线并冲进多项编码榜前排，长上下文机制受关注；Inkling成ARC最高分开权重模型；Agent竞争转向记忆、工具编排与验收",
         "tags": [

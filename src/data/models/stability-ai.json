@@ -5,7 +5,7 @@
         "country": "英国",
         "openSourceStatus": "开源",
         "releaseDate": "2024-02-22",
-        "description": "Stable Diffusion 3 是 Stability AI 推出的新一代文生图模型，采用多模态扩散 Transformer（MMDiT）与 Rectified Flow 训练，结合 CLIP 与 T5 文本编码器，显著提升提示遵循度、排版与文字渲染。支持多主体与多风格生成，适用于商业设计、品牌营销、插画与电商场景。",
+        "description": "Stable Diffusion 3 是采用多模态扩散 Transformer 与 Rectified Flow 训练的文生图系列。2024 年 2 月 22 日首次预览，4 月 17 日开放 API，6 月 12 日发布 Medium 版的模型权重。系列中的不同版本有各自的授权条件。",
         "modelTags": [
             "图片生成",
             "视觉理解"
@@ -30,9 +30,9 @@
         "modelName": "Stable Diffusion 3 Large",
         "company": "StabilityAI",
         "country": "英国",
-        "openSourceStatus": "开源",
+        "openSourceStatus": "闭源",
         "releaseDate": "2024-02-22",
-        "description": "Stable Diffusion 3 Large 为 SD3 系列的 8B 参数高阶版本，基于 MMDiT 架构与 Rectified Flow，强化提示理解与拼写准确性，在 1MP 分辨率下提供更高的审美质量与多主体一致性；通过 API 提供生成与编辑能力，面向专业海报、产品图与广告创意。",
+        "description": "Stable Diffusion 3 Large 是 SD3 系列的大型文生图模型，曾通过 Stable Assistant 和 Amazon Bedrock 提供，适合创建环境纹理与角色概念图。所列日期为 SD3 系列的首次预览日。该版本未公开下载权重。",
         "modelTags": [
             "图片生成",
             "视觉理解"
@@ -40,12 +40,12 @@
         "maxOutputResolution": "1024x1024",
         "relatedLinks": [
             {
-                "title": "Stable Diffusion 3 Medium FAQ（含 Large 说明）",
-                "url": "https://stability.ai/sd3-faq"
+                "title": "Stability AI 对 SD3 Large 与 Medium 的发布说明",
+                "url": "https://stability.ai/news-updates/stable-diffusion-3-medium"
             },
             {
-                "title": "Stable Diffusion 3 官方发布（Early Preview）",
-                "url": "https://stability.ai/news/stable-diffusion-3"
+                "title": "Stable Diffusion 3 Large 在 Amazon Bedrock 上线",
+                "url": "https://stability.ai/news-updates/stability-ais-top-3-text-to-image-models-now-available-in-amazon-bedrock"
             },
             {
                 "title": "Scaling Rectified Flow Transformers（arXiv 2403.03206）",
@@ -131,6 +131,245 @@
             {
                 "title": "Stability AI Community License",
                 "url": "https://stability.ai/license"
+            }
+        ]
+    },
+    {
+        "modelName": "Stable Diffusion 3 Medium",
+        "company": "StabilityAI",
+        "country": "英国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2024-06-12",
+        "description": "Stable Diffusion 3 Medium 是 SD3 系列公开权重的 20 亿参数版本，适合在消费级显卡上运行和微调，可根据文本生成含多个人物、物体或文字的图像。权重采用 Stability AI 社区许可。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "parent": "Stable Diffusion 3",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "Stable Diffusion 3 Medium 权重发布",
+                "url": "https://stability.ai/news-updates/stable-diffusion-3-medium"
+            },
+            {
+                "title": "Stability AI 核心模型列表",
+                "url": "https://stability.ai/core-models"
+            }
+        ]
+    },
+    {
+        "modelName": "Stable Audio Open",
+        "company": "StabilityAI",
+        "country": "英国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2024-06-05",
+        "description": "Stable Audio Open 根据文字生成最长 47 秒的音频采样，适合制作鼓点、乐器短句、环境声和拟音。可下载权重进行本地创作。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "Stable Audio Open 官方发布",
+                "url": "https://stability.ai/news-updates/introducing-stable-audio-open"
+            }
+        ]
+    },
+    {
+        "modelName": "Stable Video 4D",
+        "company": "StabilityAI",
+        "country": "英国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2024-07-24",
+        "description": "Stable Video 4D 根据一段视频推断同一物体从八个不同角度观察时的动态外观。最初公开的研究模型以合成数据为主，可用于探索多视角视频和动态三维重建。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "Stable Video 4D 官方发布",
+                "url": "https://stability.ai/news-updates/stable-video-4d"
+            }
+        ]
+    },
+    {
+        "modelName": "Stable Audio Open Small",
+        "company": "StabilityAI",
+        "country": "英国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2025-05-14",
+        "description": "Stable Audio Open Small 是面向 Arm 处理器的 3.41 亿参数文生音频模型，可在手机上本地生成最长 11 秒的声音片段。权重按 Stability AI 社区许可开放。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "Stability AI 与 Arm 发布 Stable Audio Open Small",
+                "url": "https://stability.ai/news-updates/stability-ai-and-arm-release-stable-audio-open-small-enabling-real-world-deployment-for-on-device-audio-control"
+            }
+        ]
+    },
+    {
+        "modelName": "Stable Video 4D 2.0",
+        "company": "StabilityAI",
+        "country": "英国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2025-05-20",
+        "description": "Stable Video 4D 2.0 用一段以物体为中心的视频生成多个视角的动态画面，改进了实拍素材中的跨视角一致性，可用于动态三维资产重建。权重采用 Stability AI 社区许可。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "parent": "Stable Video 4D",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "Stable Video 4D 2.0 官方发布",
+                "url": "https://stability.ai/news-updates/stable-video-4d-20-new-upgrades-for-high-fidelity-novel-views-and-4d-generation-from-a-single-video"
+            }
+        ]
+    },
+    {
+        "modelName": "Stable Audio 2.5",
+        "company": "StabilityAI",
+        "country": "英国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2025-09-10",
+        "description": "Stable Audio 2.5 面向音乐与音效制作，可生成最长 3 分钟的音轨。用户可以选中已有音频的局部重新生成，保留其余段落。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "Stable Audio 2.5 官方发布",
+                "url": "https://stability.ai/news-updates/stability-ai-introduces-stable-audio-25-the-first-audio-model-built-for-enterprise-sound-production-at-scale"
+            }
+        ]
+    },
+    {
+        "modelName": "Stable Audio 3.0 Small Music",
+        "company": "StabilityAI",
+        "country": "英国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-05-20",
+        "description": "Stable Audio 3.0 Small Music 面向手机、笔记本等设备，可根据文字创作最长 2 分钟的音乐，适合快速尝试旋律与编曲。权重按 Stability AI 社区许可开放。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "Stable Audio 3.0 官方发布",
+                "url": "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models"
+            },
+            {
+                "title": "Stable Audio 3.0 各型号规格对比",
+                "url": "https://stability.ai/guides/stable-audio-3-model-comparison-guide"
+            },
+            {
+                "title": "官方模型卡与权重",
+                "url": "https://huggingface.co/stabilityai/stable-audio-3-small-music"
+            }
+        ]
+    },
+    {
+        "modelName": "Stable Audio 3.0 Small SFX",
+        "company": "StabilityAI",
+        "country": "英国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-05-20",
+        "description": "Stable Audio 3.0 Small SFX 专门生成音效，可在本地根据文字制作环境声和动作拟音，支持最长 2 分钟的音频。权重按 Stability AI 社区许可开放。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "Stable Audio 3.0 官方发布",
+                "url": "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models"
+            },
+            {
+                "title": "Stable Audio 3.0 各型号规格对比",
+                "url": "https://stability.ai/guides/stable-audio-3-model-comparison-guide"
+            },
+            {
+                "title": "官方模型卡与权重",
+                "url": "https://huggingface.co/stabilityai/stable-audio-3-small-sfx"
+            }
+        ]
+    },
+    {
+        "modelName": "Stable Audio 3.0 Medium",
+        "company": "StabilityAI",
+        "country": "英国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-05-20",
+        "description": "Stable Audio 3.0 Medium 可生成音乐和音效，支持最长 6 分 20 秒的音轨，侧重长曲中的段落结构和旋律连贯性。权重按 Stability AI 社区许可开放，支持自行部署。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "Stable Audio 3.0 官方发布",
+                "url": "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models"
+            },
+            {
+                "title": "Stable Audio 3.0 各型号规格对比",
+                "url": "https://stability.ai/guides/stable-audio-3-model-comparison-guide"
+            },
+            {
+                "title": "官方模型卡与权重",
+                "url": "https://huggingface.co/stabilityai/stable-audio-3-medium"
+            }
+        ]
+    },
+    {
+        "modelName": "Stable Audio 3.0 Large",
+        "company": "StabilityAI",
+        "country": "英国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-05-20",
+        "description": "Stable Audio 3.0 Large 支持最长 6 分 20 秒的音乐创作，可对已有音轨做局部重绘或续写。官方通过 API 和企业授权部署提供模型，未公开下载权重。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "apiId": "stable-audio-3",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "Stable Audio 3.0 官方发布",
+                "url": "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models"
+            },
+            {
+                "title": "Stable Audio 3.0 各型号规格对比",
+                "url": "https://stability.ai/guides/stable-audio-3-model-comparison-guide"
+            },
+            {
+                "title": "Stability AI 开发者平台调用示例",
+                "url": "https://platform.stability.ai/community/sample-tracker"
             }
         ]
     }

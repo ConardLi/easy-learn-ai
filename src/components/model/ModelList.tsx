@@ -54,7 +54,7 @@ export const ModelList: React.FC<ModelListProps> = ({
 
           <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-6">
             {groupModels.map((model) => (
-              <ModelCard key={model.modelName} model={model} />
+              <ModelCard key={model.company + "/" + model.modelName} model={model} />
             ))}
           </div>
         </div>

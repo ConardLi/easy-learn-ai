@@ -1,0 +1,310 @@
+.home {
+  --forest:#173e34;
+  --parchment:#fffcf4;
+  --gold:#ffcd47;
+  --line:#173e3426;
+  color:var(--forest);
+  background:var(--parchment);
+}
+.home :is(a,button) { -webkit-tap-highlight-color:transparent; }
+.home button { cursor:pointer; }
+.explorer {
+  background:radial-gradient(ellipse at 3% 0%,#fffbd8 0%,#e8f9d8 12%,transparent 40%),
+    radial-gradient(ellipse at 90% 11%,#c7f3dd,transparent 42%),
+    linear-gradient(162deg,#b4f0d9,#87ded4 55%,#67cbd1);
+  overflow:clip;
+  isolation:isolate;
+  border-bottom:1px solid var(--line);
+}
+.explorer-inner {
+  position:relative;
+  height:clamp(610px,calc(100svh - var(--header-height)),min(61vw,900px));
+  max-width:1640px;
+  margin:auto;
+  container-type:size;
+}
+.sea-title { position:absolute; top:7.5%; left:5.4%; z-index:3; pointer-events:none; }
+.sea-title h1 { font-weight:850; font-size:clamp(42px,4.9cqw,83px); letter-spacing:-.04em; line-height:1.26; position:relative; width:max-content; }
+.sea-title h1:after {
+  content:""; position:absolute; bottom:-3%; left:28%; width:74%; height:12%; background:#ffc740;
+  clip-path:polygon(0 45%,31% 10%,91% 1%,100% 25%,97% 64%,45% 72%,6% 96%);
+  transform:rotate(-1deg);
+}
+.sea-title h1 span { position:absolute; font-size:.45em; top:-.04em; right:-.84em; color:#ffb621; -webkit-text-stroke:1.5px #1c453b; }
+.sea-title h1 span:after { content:"✦"; position:absolute; font-size:.53em; bottom:-.53em; right:-.44em; }
+.sea-title p { margin-top:clamp(12px,1.25cqw,21px); font-size:clamp(13px,1.16cqw,18px); font-weight:650; letter-spacing:.015em; }
+.view-choice,.view-choice button,.sea-dock,.sea-dock :is(button,a),.next-zone,.sea-motion,.sun-action {
+  display:flex; align-items:center; justify-content:center; gap:8px; font-size:14px; font-weight:700;
+}
+.explorer .view-choice { position:absolute; top:5.8%; right:4.6%; z-index:5; }
+.view-choice {
+  background:#fffdf3eb; padding:4px; gap:0; border-radius:36px; box-shadow:0 3px 10px #136b5a12, inset 0 0 0 1px #173e342e;
+}
+.view-choice button { height:36px; border-radius:24px; padding:0 17px; gap:6px; transition:background .22s,color .22s; }
+.view-choice button[aria-pressed="true"] { background:var(--forest); color:white; }
+.view-choice svg { width:16px; height:16px; }
+.ocean,.ocean-art,.sea-shelf,.sea-texture { position:absolute; inset:0; width:100%; height:100%; }
+.ocean-art { pointer-events:none; }
+.sea-texture {
+  left:-50vw; width:200vw; opacity:.85;
+  background:url(./ripples.svg) center/345px 201px repeat,
+    linear-gradient(to right,#1862570e 1px,transparent 1px) center/90px 90px,
+    linear-gradient(to bottom,#1862570e 1px,transparent 1px) center/90px 90px;
+}
+.water-route path { stroke:#226559; stroke-width:2.5; stroke-linecap:round; stroke-dasharray:4 9; vector-effect:non-scaling-stroke; opacity:.76; }
+.narrow-course { display:none; }
+.sea-compass,.sea-whale,.sea-gulls,.sea-boat { position:absolute; }
+.sea-compass { right:6%; bottom:9%; width:11.5%; transform:rotate(14deg); color:#1f726c; opacity:.74; }
+.sea-whale { width:8.4%; bottom:11%; left:26%; transform:rotate(-6deg); }
+.sea-gulls { top:16%; width:6.6%; left:70%; }
+.sea-boat { width:6.3%; left:56.7%; top:44.4%; overflow:visible; }
+.boat-hull { transform-origin:center bottom; }
+.island {
+  position:absolute;
+  left:var(--x); top:var(--y);
+  transform:translate(-50%,-100%);
+  width:min(calc(var(--w)*1cqw),calc(var(--w)*2.05cqh));
+  aspect-ratio:1; display:grid; justify-items:center;
+  color:var(--forest); outline-offset:7px;
+  border-radius:40%; isolation:isolate;
+}
+.island img {
+  width:100%; height:auto; position:relative; z-index:1;
+  transition: transform .43s var(--ease); user-select:none;
+}
+.shore,.shore:before,.shore:after {
+  position:absolute; border-radius:47% 55% 46% 55% / 56% 45% 54% 43%;
+}
+.shore {
+  bottom:6.3%; left:-2.5%; width:105%; height:44%; background:#43ada7;
+  box-shadow:0 5px 0 6px #eaffd6cc,0 8px 0 13px #8ae5cc,0 7px 0 22px #3bafa622;
+}
+.shore:before,.shore:after { content:""; inset:-18% -10% -28%; border:1.6px solid #ffffe3ad; transform:rotate(-5deg); }
+.shore:after { inset:-21% -16% -34%; border-color:#ffffe353; transform:rotate(4deg); }
+.island-name {
+  z-index:2; position:absolute; bottom:-5%; border:1.6px solid #173e34; border-radius:30px; background:var(--parchment);
+  color:#153f33; display:flex; align-items:center; justify-content:center; white-space:nowrap;
+  font-size:clamp(14px,1.2cqw,19px); font-weight:800; line-height:1; padding:.46em .64em .46em .5em; gap:.46em;
+  box-shadow:0 3px 0 #184536,0 7px 10px #155e4e24;
+  transition:transform .22s var(--ease),background .22s;
+}
+.island-name b { display:grid; place-items:center; width:1.65em; height:1.65em; background:#1d5045; color:white; border-radius:50%; font-size:.81em; font-weight:800; }
+.island-name > svg { width:1em; height:1em; stroke-width:2.7; }
+.island-name[data-current="true"] { background:var(--gold); }
+.island-meter { position:absolute; width:50%; height:5px; bottom:calc(-5% - 14px); border-radius:5px; background:#fffcf4c9; overflow:hidden; }
+.island-meter i { display:block; height:100%; background:#175c4d; }
+.island-hint {
+  pointer-events:none; opacity:0; position:absolute; z-index:3; top:calc(105% + 13px); white-space:nowrap;
+  font-size:14px; font-weight:600; padding:9px 15px; border-radius:12px; color:white; background:#173e34;
+  transform:translateY(-5px); transition:opacity .18s, transform .23s var(--ease);
+}
+.island-hint:before { content:""; position:absolute; top:-5px; left:calc(50% - 6px); width:12px; height:12px; background:inherit; transform:rotate(45deg); }
+.sea-dock,.next-zone,.sea-motion { position:absolute; bottom:5%; gap:12px; z-index:4; }
+.sea-dock { left:4.8%; }
+.sea-dock :is(button,a),.sun-action { height:50px; padding:0 22px; border-radius:30px; transition:transform .2s var(--ease),box-shadow .2s; gap:9px; font-size:15px; }
+.sea-dock svg,.next-zone svg,.sea-motion svg { width:19px; height:19px; }
+.sea-dock .go { background:#173e34; color:white; box-shadow:0 4px 9px #1b695337; }
+.sea-dock .go span { max-width:min(16vw,210px); overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
+.sea-dock .go svg:first-child { color:#ffdc61; width:22px; height:22px; }
+.sea-dock .lucky,.sea-motion { background:var(--parchment); box-shadow:0 3px 8px #155e4e1c; border:1px solid #1d544445; }
+.sea-dock .lab-jump { display:none; background:var(--gold); border:1px solid #1d544445; }
+.sea-motion { right:4.6%; width:42px; height:42px; border-radius:50%; }
+.next-zone { left:50%; transform:translateX(-50%); height:42px; gap:6px; color:#164d46; }
+.next-zone:hover { text-decoration:underline; text-underline-offset:4px; }
+@media(hover:hover) {
+  .island:hover,.island:focus-visible { z-index:5; }
+  .island:is(:hover,:focus-visible) img { transform:translateY(-5%) scale(1.04); }
+  .island:is(:hover,:focus-visible) .island-name { transform:translateY(-4px); background:var(--gold); }
+  .island:is(:hover,:focus-visible) .island-hint { opacity:1; transform:translateY(0); }
+  .sea-dock :is(button,a):hover,.sun-action:hover { transform:translateY(-3px); box-shadow:0 6px 14px #18594730; }
+  .sea-motion:hover,.view-choice button[aria-pressed="false"]:hover { background:#e1f2dc; }
+}
+@media(prefers-reduced-motion:no-preference) {
+  .boat-hull { animation:boat-roll 4.5s ease-in-out infinite; }
+  .sea-whale { animation:surface 10s ease-in-out infinite; }
+  .sea-gulls { animation:glide 12s ease-in-out alternate infinite; }
+  .shore:after { animation:surf 4.2s ease-out infinite; }
+  .island:nth-child(odd) .shore:after { animation-delay:-1.8s; }
+  .explorer[data-animate=false] :is(.boat-hull,.sea-whale,.sea-gulls),
+  .explorer[data-animate=false] .shore:after { animation-play-state:paused; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .sea-motion { display:none; }
+}
+@keyframes boat-roll { 0%,100% {transform:rotate(3deg)} 48% {transform:translateY(-3px) rotate(-4deg)} }
+@keyframes surface { 0%,100% {transform:translateY(0) rotate(-4deg)} 42% {transform:translateY(-6px) rotate(3deg)} }
+@keyframes glide { to { transform:translate(32%,-28%); } }
+@keyframes surf { 0% {opacity:0; transform:scale(.8) rotate(3deg)} 20% {opacity:1} 100% {opacity:0; transform:scale(1.1) rotate(-5deg)} }
+
+/* 岛屿手册 */
+.island-guide {
+  position:fixed; inset:0; margin:auto; padding:0; border:none; border-radius:26px;
+  width:min(860px,94vw); max-width:100%; max-height:92dvh; background:var(--parchment);
+  color:var(--forest); box-shadow:0 28px 75px #0c353a4d; overflow:hidden;
+}
+.island-guide[open] { transform-origin:var(--origin); animation:guide-open .3s var(--ease); }
+@keyframes guide-open { from { opacity:.1; transform:scale(.9); } }
+.island-guide::backdrop { background:#0a403f75; }
+.guide-layout { display:grid; grid-template-columns:40% 60%; height:min(610px,86dvh); }
+.guide-close {
+  position:absolute; top:14px; right:14px; width:40px; height:40px; background:#ebf0e6; display:grid; place-items:center;
+  border-radius:50%; z-index:2;
+}
+.guide-close:hover { background:var(--gold); }
+.guide-close svg { width:20px; }
+.guide-intro {
+  background:url(./ripples.svg) center/380px auto,linear-gradient(156deg,#d9f6d0,#88dedd);
+  display:flex; flex-direction:column; justify-content:safe center; padding:32px; gap:22px;
+  min-height:0; overflow-y:auto;
+}
+.guide-intro img { margin:0 auto; width:min(85%,33vh); }
+.guide-count { font-size:13px; font-weight:750; }
+.guide-intro h2 { font-size:clamp(32px,3vw,45px); margin:4px 0 10px; line-height:1.25; }
+.guide-intro p { font-size:14px; line-height:1.8; }
+.sun-action { color:white; background:var(--forest); min-height:46px; }
+.guide-stops { min-height:0; overflow-y:auto; overscroll-behavior:contain; padding:30px 32px; scrollbar-width:thin; }
+.guide-stops h3 { padding-right:35px; font-size:21px; line-height:1.45; font-weight:800; }
+.guide-lab {
+  display:flex; align-items:center; gap:8px; width:100%; min-height:44px; margin-top:14px;
+  background:#fff0ba; padding:8px 14px; border-radius:12px; font-size:14px; font-weight:750;
+}
+.guide-lab svg:last-child { margin-left:auto; }
+.guide-lab:hover { background:#ffdf7e; }
+.guide-group,.guide-stops li,.guide-stops li a,.guide-group span,.guide-bonus { display:flex; align-items:center; }
+.guide-group { margin:26px 0 4px; padding:0 0 9px; justify-content:space-between; font-size:14px; font-weight:750; color:#437463; }
+.guide-group span { font-size:13px; gap:3px; }
+.guide-stops li { gap:6px; border-top:1px solid var(--line); }
+.guide-stops li a { flex:1; padding-block:14px; min-height:54px; gap:14px; font-size:16px; min-width:0; }
+.guide-stops li strong { overflow-wrap:anywhere; }
+.guide-stops li a > span { font-size:12px; color:#5a7c71; width:22px; font-weight:700; font-variant-numeric:tabular-nums; }
+.guide-stops li .guide-done { display:grid; place-items:center; background:#d6f1d6; border-radius:100%; height:22px; color:#236249; }
+.guide-stops li i { font-style:normal; background:#ffdf7e; padding:2px 8px; flex-shrink:0; font-size:11px; font-weight:700; border-radius:20px; }
+.guide-stops li button { width:40px; height:40px; border-radius:50%; display:grid; place-items:center; }
+.guide-stops li button:hover { background:#f4eecf; }
+.guide-stops li a:hover strong,.guide-group:hover { text-decoration:underline; text-underline-offset:4px; }
+.guide-bonus { margin-top:20px; padding:14px; gap:14px; background:#ebf4e6; border-radius:16px; font-size:12px; }
+.guide-bonus strong { display:block; font-size:15px; }
+.guide-bonus svg { margin-left:auto; }
+.guide-bonus:hover { background:#d7edda; }
+
+/* 路线列表与全站索引 */
+.route-catalog,.directory { padding:clamp(40px,5vw,78px) 0; background:#edf6ea; }
+.route-catalog { min-height:calc(100svh - var(--header-height)); }
+.route-heading,.route-heading a,.catalog-routes button,.directory-grid a,.home-footer,.home-footer :is(a,button),.gateway-link { display:flex; align-items:center; }
+.route-heading { justify-content:space-between; gap:12px; }
+.route-heading :is(h1,h2) { font-size:clamp(32px,4vw,56px); line-height:1.3; }
+.route-heading a { gap:6px; font-size:15px; font-weight:700; }
+.route-heading a svg { width:18px; }
+.route-catalog p { font-size:15px; margin:10px 0 22px; }
+.catalog-routes,.directory-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.catalog-routes button,.directory-grid a { background:#fffefa; border:1px solid var(--line); padding:18px 22px; border-radius:20px; gap:18px; text-align:left; transition:transform .23s,box-shadow .23s; }
+.catalog-routes :is(b,small) { display:block; }
+.catalog-routes b,.directory-grid h3 { font-size:19px; font-weight:800; }
+.catalog-routes small,.directory-grid p { color:#506c61; font-size:14px; margin-top:4px; }
+.list-count { margin-left:auto; white-space:nowrap; font-size:13px; font-weight:700; }
+.directory-grid { margin-top:32px; grid-template-columns:repeat(3,minmax(0,1fr)); }
+.directory-grid img,.catalog-routes img { flex-shrink:0; }
+.directory-grid svg,.catalog-routes svg { flex-shrink:0; width:17px; }
+.directory-grid svg { align-self:flex-start; margin-left:auto; }
+.directory-grid a:hover,.catalog-routes button:hover { transform:translateY(-3px); box-shadow:0 10px 26px #35633516; }
+.gateway-link { width:fit-content; margin:30px auto 0; font-weight:700; font-size:14px; gap:10px; }
+.gateway-link span { font-size:13px; font-weight:500; }
+.home-footer { font-size:14px; padding-block:36px; gap:24px; flex-wrap:wrap; font-weight:650; }
+.home-footer span { margin-right:auto; color:#496456; }
+.home-footer :is(a:not(.brand),button) { gap:6px; min-height:42px; }
+.home-footer :is(a:not(.brand),button):hover,.gateway-link:hover,.route-heading a:hover { text-decoration:underline; }
+@media (max-width:1030px) {
+  .explorer-inner { height:clamp(570px,80svh,73vw); }
+  .sea-title { left:4.6%; }
+  .sea-title p { font-size:12px; }
+  .sea-dock { gap:8px; }
+  .sea-dock :is(button,a) { font-size:14px; padding:0 16px; height:46px; }
+  .sea-whale { bottom:15%; left:24%; }
+  .catalog-routes button { gap:12px; padding:14px; }
+  .catalog-routes img { width:70px; }
+  .directory-grid { grid-template-columns:1fr 1fr; }
+}
+@media (max-width:790px) {
+  .guide-layout { grid-template-columns:1fr; grid-template-rows:auto minmax(0,1fr); height:min(730px,89dvh); }
+  .island-guide { width:min(94vw,540px); border-radius:22px; }
+  .guide-intro { display:grid; grid-template-columns:82px minmax(0,1fr); gap:12px; align-items:center; padding:18px; }
+  .guide-intro img { width:100%; }
+  .guide-intro h2 { font-size:28px; margin:2px 0; }
+  .guide-intro p { display:none; }
+  .guide-intro a { grid-column:span 2; min-height:42px; height:42px; }
+  .guide-stops { padding:20px; }
+  .guide-stops h3 { font-size:18px; padding:0; }
+  .guide-group { margin-top:16px; }
+  .guide-close { top:8px; right:8px; width:34px; height:34px; background:var(--parchment); }
+  .guide-stops li a { gap:8px; font-size:15px; }
+  .catalog-routes { grid-template-columns:1fr; gap:12px; }
+}
+@media (max-width:740px) {
+  .island-guide[open] { transform-origin:var(--origin-mobile); }
+  .explorer-inner { height:clamp(605px,100svh - var(--header-height),965px); min-height:calc(min(104vw,680px) + 180px); }
+  .explorer .view-choice { top:25px; right:4%; }
+  .view-choice button { gap:4px; font-size:13px; padding:0 11px; height:33px; }
+  .view-choice svg { width:15px; }
+  .sea-title { top:20px; left:5.5%; }
+  .sea-title h1 { font-size:clamp(32px,8.5cqw,44px); }
+  .sea-title p { margin-top:10px; font-size:13px; max-width:none; }
+  .ocean { inset:112px 0 87px; height:auto; container-type:size; }
+  .ocean-art > .sea-texture { inset:-112px 0 -87px; width:100%; height:auto; background-size:260px 152px,60px 60px,60px 60px; }
+  .ocean-art > .sea-shelf:not(.water-route) { display:none; }
+  .wide-course,.island-hint,.next-zone { display:none; }
+  .narrow-course { display:block; }
+  .water-route path { stroke-width:2; stroke-dasharray:3 7; }
+  .island { left:var(--mx); top:var(--my); width:min(37cqw,25.6cqh); }
+  .island-name { font-size:clamp(13px,3.4cqw,15px); padding:7px 8px; gap:5px; bottom:-5px; box-shadow:0 2px #173e34; }
+  .island-meter { bottom:-14px; }
+  .shore { box-shadow:0 2px 0 4px #eaffd6cc,0 3px 0 9px #8ae5cc; }
+  .sea-compass { display:none; }
+  .sea-boat { left:44%; top:31%; width:11%; }
+  .sea-whale { left:43%; bottom:27%; width:12%; }
+  .sea-gulls { left:45%; top:1.5%; width:11%; }
+  .sea-dock { bottom:22px; left:5%; }
+  .sea-dock .lab-jump { display:flex; }
+  .sea-dock .go span { max-width:clamp(66px,calc(90vw - 353px),185px); }
+  .sea-dock a.go svg:last-child { display:none; }
+  .sea-motion { bottom:24px; right:5%; }
+  .sea-dock :is(button,a) { padding:0 14px; gap:6px; }
+  .sea-dock svg { width:16px; }
+  .sea-dock :is(button,a).go svg:first-child { width:18px; }
+  .directory-grid { gap:12px; grid-template-columns:1fr; margin-top:22px; }
+  .directory-grid a { padding:16px; gap:12px; }
+  .directory-grid img { width:60px; }
+  .catalog-routes b,.directory-grid h3 { font-size:17px; }
+  .catalog-routes small,.directory-grid p { font-size:13px; }
+  .route-heading :is(h1,h2) { font-size:29px; }
+  .route-heading a { font-size:13px; gap:3px; }
+  .route-heading a svg { width:15px; }
+  .gateway-link { gap:5px; font-size:13px; }
+  .gateway-link span { font-size:12px; }
+  .home-footer { gap:12px; padding-block:18px; font-size:13px; }
+  .home-footer .brand { margin-right:auto; }
+  .home-footer span { order:1; font-size:12px; }
+}
+@media(max-width:510px) {
+  .sea-dock .lucky span { display:none; }
+  .sea-dock button.lucky { width:42px; padding:0; }
+  .sea-dock .go span { max-width:clamp(66px,90vw - 278px,175px); }
+  .sea-dock :is(button,a).go svg:last-child { display:none; }
+}
+@media(max-width:375px) {
+  .explorer .view-choice { top:22px; }
+  .view-choice button { padding-inline:10px; }
+  .sea-dock { gap:5px; }
+  .sea-dock a.go span { max-width:clamp(54px,90vw - 254px,90px); }
+  .view-choice svg { display:none; }
+  .sea-dock :is(button,a) { padding:0 9px; font-size:13px; }
+  .catalog-routes img { width:53px; }
+  .catalog-routes button { gap:9px; padding:10px; }
+  .guide-intro { grid-template-columns:58px minmax(0,1fr); }
+}
+@media(max-height:560px) {
+  .guide-layout { display:block; overflow:auto; }
+  .guide-intro { display:flex; gap:8px; padding:20px; align-items:flex-start; }
+  .guide-intro h2 { font-size:26px; }
+  .guide-intro img,.guide-intro p { display:none; }
+  .guide-stops { overflow:visible; }
+}

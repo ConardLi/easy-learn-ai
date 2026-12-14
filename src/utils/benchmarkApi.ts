@@ -6,19 +6,9 @@
 import { Benchmark } from "../types/benchmark";
 import benchmarkData from "./bench/bentch.json";
 
-export const benchmarkApiUtils = {
-  /**
-   * 获取基准测试列表
-   */
-  async fetchBenchmarkList(): Promise<Benchmark[]> {
-    try {
-      return benchmarkData as Benchmark[];
-    } catch (error) {
-      console.error("Error fetching benchmark list:", error);
-      throw new Error("获取基准测试列表失败，请稍后重试");
-    }
-  },
+export const benchmarks = benchmarkData as Benchmark[];
 
+export const benchmarkApiUtils = {
   /**
    * 获取所有类型标签
    */

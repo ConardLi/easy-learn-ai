@@ -1,83 +1,43 @@
-/**
- * 标签筛选功能的自定义 Hook
- * 提供标签筛选功能，支持多标签选择
- */
+import { useMemo } from "react";
+import { DailyReport } from "../types/daily";
+import { useListState } from "./useListState";
 
-import { useState, useMemo } from 'react';
-import { DailyReport } from '../types/daily';
+const normalize = (tag: string) => tag.replace(/\s+/g, "").toLowerCase();
 
-export const useTagFilter = (dailyList: DailyReport[]) => {
-  const [selectedTags, setSelectedTags] = useState<string[]>([]);
-
-  // 获取所有可用标签（去重并排序）
-  const allTags = useMemo(() => {
-    const tagMap = new Map<string, string>();
-    dailyList.forEach(item => {
-      item.tags.forEach(tag => {
-        const trimmedTag = tag.trim();
-        if (trimmedTag !== '') {
-          // 使用标准化的key进行去重（去除空格、转小写）
-          const normalizedKey = trimmedTag.replace(/\s+/g, '').toLowerCase();
-          // 如果还没有这个标签，或者当前标签更规范（没有多余空格），则使用当前标签
-          if (!tagMap.has(normalizedKey) || trimmedTag.length < tagMap.get(normalizedKey)!.length) {
-            tagMap.set(normalizedKey, trimmedTag);
-          }
-        }
-      });
-    });
-    return Array.from(tagMap.values()).sort();
-  }, [dailyList]);
-
-  // 根据选中的标签筛选日报
-  const filteredByTags = useMemo(() => {
-    if (selectedTags.length === 0) {
-      return dailyList;
+export const useTagFilter = (dailyList: DailyReport[], requestedTag: string | null) => {
+  // 标签列表、详情跳转和筛选按同一规则匹配，避免 AI Agent 和 AIAgent 各漏一部分。
+  const tags = useMemo(() => {
+    const map = new Map<string, string>();
+    for (const item of dailyList) {
+      for (const label of item.tags) {
+        const tag = label.trim();
+        const key = normalize(tag);
+        const previous = map.get(key);
+        if (key && (!previous || tag.length < previous.length)) map.set(key, tag);
+      }
     }
+    return map;
+  }, [dailyList]);
+  const allTags = useMemo(() => Array.from(tags.values()).sort(), [tags]);
+  const initialTag = tags.get(normalize(requestedTag || ""));
+  const [selectedTags, setSelectedTags] = useListState<string[]>("tags", initialTag ? [initialTag] : []);
 
-    return dailyList.filter(item => 
-      selectedTags.some(selectedTag => 
-        item.tags.includes(selectedTag)
-      )
-    );
+  const filteredByTags = useMemo(() => {
+    if (!selectedTags.length) return dailyList;
+    const selected = new Set(selectedTags.map(normalize));
+    return dailyList.filter((item) => item.tags.some((tag) => selected.has(normalize(tag))));
   }, [dailyList, selectedTags]);
 
-  // 添加标签到筛选列表
-  const addTag = (tag: string) => {
-    if (!selectedTags.includes(tag)) {
-      setSelectedTags(prev => [...prev, tag]);
-    }
-  };
-
-  // 从筛选列表中移除标签
-  const removeTag = (tag: string) => {
-    setSelectedTags(prev => prev.filter(t => t !== tag));
-  };
-
-  // 切换标签选择状态
   const toggleTag = (tag: string) => {
-    if (selectedTags.includes(tag)) {
-      removeTag(tag);
-    } else {
-      addTag(tag);
-    }
+    setSelectedTags((prev) => prev.includes(tag) ? prev.filter((t) => t !== tag) : [...prev, tag]);
   };
-
-  // 清除所有选中的标签
-  const clearTags = () => {
-    setSelectedTags([]);
-  };
-
-  const hasTagFilter = selectedTags.length > 0;
 
   return {
     selectedTags,
     allTags,
     filteredByTags,
-    hasTagFilter,
-    addTag,
-    removeTag,
+    hasTagFilter: selectedTags.length > 0,
     toggleTag,
-    clearTags,
-    setSelectedTags
+    clearTags: () => setSelectedTags([]),
   };
 };

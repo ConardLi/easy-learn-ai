@@ -1,25 +1,6 @@
-/**
- * AI 应用 → 作品集 Works
- *
- * 隐喻：个人工作室档案陈列（Mailchimp 早期 careers / Stripe Press 作者页）
- *   ─ 作者退场，作品本身为主角
- *   ─ Hero 是宣言 + 工具栏（分类 chip + 作品索引下拉）
- *   ─ 每件作品是一张"装裱过的展品"：stamp 大卡 + 截图 + 大字标题 + 自定义 actions
- *
- * 信息架构：
- *   1. HERO        宣言 + manifesto + 分类筛选 + 作品索引（快速跳转）
- *   2. WORKS       2 列 grid 大卡
- *   3. COLOPHON    底部"工坊版权页"
- *
- * 选中 demo 时：保留 Header 的全屏内嵌预览 + stamp sub-nav
- *
- * 关键能力：
- *   - WorkCard 渲染自定义 actions 数组：每件作品可配 N 个按钮，
- *     按钮文案任意，类型分 embed（站内 iframe）/ external（新窗跳转）
- *   - 旧数据 demoUrl / githubUrl 自动 fallback 到 actions
- *   - 作品索引下拉：搜索 + 单击 → scroll 到卡片 + coral 闪烁高亮 1.2s
- */
-
+import { useListState } from "../hooks/useListState";
+import { scrollToContent } from "../utils/scrollToContent";
+import ChapterHeading from "../components/ChapterHeading";
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import {
@@ -29,6 +10,7 @@ import {
   ArrowUpRight,
 } from "lucide-react";
 import { aiApplicationData } from "../data/aiApplicationData";
+import previewSources from "../../public/imgs/previews/index.json";
 import { AIApplicationItem, WorkAction } from "../types";
 import { WorkFilter } from "../components/application/WorkFilter";
 
@@ -84,7 +66,7 @@ const resolveVariant = (
 const AIApplication: React.FC = () => {
   const { id } = useParams();
   const navigate = useNavigate();
-  const [selectedCategory, setSelectedCategory] = useState<string>(ALL_LABEL);
+  const [selectedCategory, setSelectedCategory] = useListState<string>("category", ALL_LABEL);
   const [selectedDemo, setSelectedDemo] = useState<AIApplicationItem | null>(
     null,
   );
@@ -148,7 +130,7 @@ const AIApplication: React.FC = () => {
       requestAnimationFrame(() => {
         const el = document.getElementById(`work-${workId}`);
         if (!el) return;
-        el.scrollIntoView({ behavior: "smooth", block: "center" });
+        scrollToContent(el, true);
         setHighlightedId(workId);
         if (highlightTimerRef.current) {
           window.clearTimeout(highlightTimerRef.current);
@@ -304,75 +286,16 @@ const AIApplication: React.FC = () => {
   const totalCount = aiApplicationData.length;
 
   return (
-    <div className="relative bg-white">
+    <div className="field-guide field-guide--application relative">
       {/* ═════════ HERO · cream 工坊门厅 ═════════ */}
-      <section className="relative bg-cream border-b-2 border-ink overflow-hidden">
-        {/* 右上"装裱卡"装饰组 */}
-        <div className="absolute top-8 lg:top-10 right-4 lg:right-8 hidden md:block pointer-events-none">
-          <div className="relative w-[170px] h-[120px]">
-            <div className="absolute top-2 -left-3 w-[150px] h-[100px] bg-coral border-2 border-ink rounded-xl shadow-stamp rotate-[-6deg]" />
-            <div className="absolute -top-3 left-6 w-[150px] h-[100px] bg-butter border-2 border-ink rounded-xl shadow-stamp rotate-[7deg]" />
-            <div className="absolute top-1 left-1 w-[150px] h-[100px] bg-white border-2 border-ink rounded-xl shadow-stamp rotate-[1deg] flex flex-col items-center justify-center">
-              <span className="font-mono text-[9px] font-bold uppercase tracking-[0.22em] text-ink/45 mb-1">
-                § Works
-              </span>
-              <span className="font-display font-extrabold text-[32px] text-ink leading-none tabular-nums">
-                {String(totalCount).padStart(2, "0")}
-              </span>
-            </div>
-          </div>
-        </div>
-
-        <div className="relative max-w-7xl mx-auto px-6 lg:px-8 pt-14 lg:pt-20 pb-12 lg:pb-16">
-          <div className="max-w-[680px]">
-            <div className="flex items-center gap-3 mb-6 font-mono text-[10px] lg:text-[11px] font-semibold uppercase tracking-[0.28em] text-ink/55">
-              <span>§ Works · 作品陈列</span>
-              <span className="hidden sm:inline-block flex-1 max-w-[120px] border-t border-ink/15" />
-            </div>
-
-            <h1 className="font-display font-extrabold text-ink leading-[1.05] tracking-[-0.02em] mb-7">
-              <span
-                className="block"
-                style={{ fontSize: "clamp(2.5rem, 6vw, 4.5rem)" }}
-              >
-                我做过的
-                <span className="relative inline-block ml-[0.1em]">
-                  <span className="relative z-10">东西</span>
-                  <span
-                    aria-hidden
-                    className="absolute -bottom-1 left-0 right-0 h-3 lg:h-4 bg-butter -z-0 rounded-sm"
-                  />
-                </span>
-                。
-              </span>
-            </h1>
-
-            <p className="font-sans text-[16px] lg:text-[17px] text-ink-secondary leading-[1.65] max-w-xl mb-8">
-              花园老师开源的 Agent、Skills、工具、都在这里啦。
-            </p>
-
-            <div className="flex items-center gap-3 mb-5 font-mono text-[11px] lg:text-[12px] text-ink/55 tabular-nums">
-              <span>
-                共 <span className="font-bold text-ink">{totalCount}</span> 件作品
-              </span>
-              <span className="text-ink/25">·</span>
-              <span>持续在做</span>
-              {selectedCategory !== ALL_LABEL && (
-                <>
-                  <span className="text-ink/25">·</span>
-                  <span>
-                    本次显示{" "}
-                    <span className="font-bold text-ink">
-                      {filteredData.length}
-                    </span>{" "}
-                    件
-                  </span>
-                </>
-              )}
-            </div>
-
-            {/* 工具栏：分类筛选 chip row + 作品索引下拉 */}
-            <div className="flex flex-wrap items-center gap-2.5 lg:gap-3">
+      <section className="chapter-mast">
+        <div className="site-width">
+          <ChapterHeading art="application">
+            花园老师的 {totalCount} 个开源项目，涵盖 Agent、Skills 和开发工具。
+            {selectedCategory !== ALL_LABEL && `当前显示 ${filteredData.length} 个。`}
+          </ChapterHeading>
+          <div className="flex flex-wrap gap-3 items-center justify-between">
+            <div className="filter-chips min-w-0" role="group" aria-label="作品分类">
               {orderedCategories.map((cat) => {
                 const active = selectedCategory === cat;
                 const count =
@@ -383,43 +306,22 @@ const AIApplication: React.FC = () => {
                   <button
                     key={cat}
                     onClick={() => setSelectedCategory(cat)}
-                    className={`inline-flex items-center gap-2 pl-4 pr-3 py-2 rounded-full border-2 border-ink font-sans font-bold text-[13px] transition-all duration-250 ease-spring ${
-                      active
-                        ? "bg-ink text-cream shadow-stamp"
-                        : "bg-white text-ink shadow-[2px_2px_0_0_#241C15] hover:-translate-x-[1px] hover:-translate-y-[1px] hover:[box-shadow:4px_4px_0_0_#241C15]"
-                    }`}
+                    aria-pressed={active}
                   >
-                    <span>{cat}</span>
-                    <span
-                      className={`inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full font-mono font-bold text-[10px] tabular-nums ${
-                        active
-                          ? "bg-butter text-ink"
-                          : "bg-cream text-ink-secondary"
-                      }`}
-                    >
-                      {count}
-                    </span>
+                    {cat} <span>{count}</span>
                   </button>
                 );
               })}
 
-              {/* 分隔点 */}
-              <span className="hidden sm:inline-block w-px h-6 bg-ink/15 mx-1" />
-
-              {/* 作品索引下拉 */}
-              <WorkFilter
-                works={aiApplicationData}
-                numberMap={numberMap}
-                onJump={handleJumpTo}
-              />
             </div>
+            <WorkFilter works={aiApplicationData} numberMap={numberMap} onJump={handleJumpTo} />
           </div>
         </div>
       </section>
 
       {/* ═════════ WORKS · 2 列大卡 grid ═════════ */}
       <section className="bg-white">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 py-14 lg:py-20">
+        <div className="site-width py-8 lg:py-10">
           {filteredData.length > 0 ? (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
               {filteredData.map((item) => (
@@ -457,8 +359,8 @@ const AIApplication: React.FC = () => {
 
       {/* ═════════ COLOPHON · 工坊版权页 ═════════ */}
       <section className="bg-cream border-t-2 border-ink">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 py-14 lg:py-20">
-          <div className="bg-white border-2 border-ink rounded-3xl shadow-stamp px-8 lg:px-12 py-10 lg:py-12 text-center max-w-2xl mx-auto">
+        <div className="site-width pb-10">
+          <div className="field-card px-6 py-8 text-center">
             <div className="font-mono text-[10px] uppercase tracking-[0.28em] text-ink/55 mb-3">
               § Colophon · 工坊版权页
             </div>
@@ -494,15 +396,6 @@ const AIApplication: React.FC = () => {
         </div>
       </section>
 
-      {/* 闪烁高亮动画 keyframe（局部注入，避免污染全局） */}
-      <style>{`
-        @keyframes workFlash {
-          0%   { box-shadow: 4px 4px 0 0 #241C15, 0 0 0 0 rgba(224, 122, 95, 0.85); }
-          25%  { box-shadow: 4px 4px 0 0 #241C15, 0 0 0 8px rgba(224, 122, 95, 0.4); }
-          100% { box-shadow: 4px 4px 0 0 #241C15, 0 0 0 0 rgba(224, 122, 95, 0); }
-        }
-        .work-flash { animation: workFlash 1.4s ease-out 1; }
-      `}</style>
     </div>
   );
 };
@@ -542,15 +435,18 @@ const WorkCard: React.FC<WorkCardProps> = ({
   return (
     <article
       id={`work-${item.id}`}
-      className={`group flex flex-col bg-white border-2 border-ink rounded-3xl shadow-stamp overflow-hidden transition-all duration-300 ease-spring hover:-translate-x-[3px] hover:-translate-y-[3px] hover:[box-shadow:8px_8px_0_0_#241C15] scroll-mt-24 ${
+      className={`group flex flex-col overflow-hidden scroll-mt-24 ${
         isHighlighted ? "work-flash" : ""
       }`}
     >
-      <div className="relative aspect-[20/9] bg-cream overflow-hidden border-b-2 border-ink">
+      <div className="relative aspect-[20/9] bg-cream overflow-hidden border-b border-ink">
         <img
+          sizes="auto, (min-width: 1280px) 592px, (min-width: 1024px) calc(50vw - 48px), (min-width: 768px) calc(50vw - 36px), calc(100vw - 48px)"
+          srcSet={previewSources[item.imageUrl]}
           src={item.imageUrl}
           alt={item.title}
           loading="lazy"
+          decoding="async"
           className="block w-full h-full object-cover transition-transform duration-[600ms] ease-spring group-hover:scale-[1.04]"
           onError={(e) => {
             (e.currentTarget as HTMLImageElement).style.display = "none";
@@ -559,7 +455,7 @@ const WorkCard: React.FC<WorkCardProps> = ({
 
         {catColor && (
           <div
-            className={`absolute top-3 right-3 inline-flex items-center px-2.5 py-1 ${catColor.bg} ${catColor.text} border-2 ${catColor.border} rounded-full font-sans font-bold text-[11px] shadow-[2px_2px_0_0_#241C15]`}
+            className={`absolute top-3 right-3 inline-flex items-center px-2.5 py-1 ${catColor.bg} ${catColor.text} border-2 ${catColor.border} rounded-full font-sans font-bold text-[11px]`}
           >
             {item.category}
           </div>
@@ -600,7 +496,6 @@ const WorkCard: React.FC<WorkCardProps> = ({
                 key={`${act.type}-${idx}-${act.url}`}
                 action={act}
                 variant={resolveVariant(act, idx)}
-                isOnlyOne={actions.length === 1}
                 onEmbedClick={onEmbed}
               />
             ))
@@ -619,21 +514,19 @@ const WorkCard: React.FC<WorkCardProps> = ({
  * ActionButton · 单个 CTA 按钮
  *
  * variant 决定视觉权重；type 决定 icon 与点击行为。
- *   - primary   coral 实底 + flex-1（如果是唯一按钮也 flex-1 撑满）
- *   - secondary 白底 ink 边
+ *   - primary   金黄色，填充可用宽度
+ *   - secondary 白底细描边
  * ──────────────────────────────────────────────────────────────────── */
 
 interface ActionButtonProps {
   action: WorkAction;
   variant: "primary" | "secondary";
-  isOnlyOne: boolean;
   onEmbedClick: () => void;
 }
 
 const ActionButton: React.FC<ActionButtonProps> = ({
   action,
   variant,
-  isOnlyOne,
   onEmbedClick,
 }) => {
   /* 根据 type 选 icon：embed 用 ExternalLink（打开 demo），
@@ -645,12 +538,9 @@ const ActionButton: React.FC<ActionButtonProps> = ({
     ? ExternalLink
     : ArrowUpRight;
 
-  const className =
-    variant === "primary"
-      ? `${
-          isOnlyOne ? "flex-1" : "flex-1"
-        } inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-coral text-white border-2 border-ink rounded-full font-sans font-bold text-[13px] shadow-[3px_3px_0_0_#241C15] transition-all duration-250 ease-spring hover:-translate-x-[1px] hover:-translate-y-[1px] hover:[box-shadow:5px_5px_0_0_#241C15]`
-      : `inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-white text-ink border-2 border-ink rounded-full font-sans font-bold text-[13px] shadow-[3px_3px_0_0_#241C15] transition-all duration-250 ease-spring hover:-translate-x-[1px] hover:-translate-y-[1px] hover:[box-shadow:5px_5px_0_0_#241C15] hover:bg-ink hover:text-cream`;
+  const className = variant === "primary"
+    ? "field-action flex-1"
+    : "field-action secondary";
 
   if (action.type === "embed") {
     return (

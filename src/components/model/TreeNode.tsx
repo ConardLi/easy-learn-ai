@@ -11,10 +11,11 @@ import {
   Shield,
   Cpu,
   GitBranch,
-  Calendar,
 } from "lucide-react";
 import { TreeNode as TreeNodeType } from "../../utils/modelTreeUtils";
 import { ModelDetailModal } from "./ModelDetailModal";
+import { countryFlag } from "../../utils/modelFormat";
+import { CompanyLogo } from "./CompanyLogo";
 
 interface TreeNodeProps {
   node: TreeNodeType;
@@ -42,33 +43,6 @@ export const TreeNode: React.FC<TreeNodeProps> = ({
 
   const hasChildren = node.children && node.children.length > 0;
 
-  // 格式化日期
-  const formatDate = (dateStr: string) => {
-    try {
-      const date = new Date(dateStr);
-      return date
-        .toLocaleDateString("zh-CN", {
-          year: "numeric",
-          month: "2-digit",
-          day: "2-digit",
-        })
-        .replace(/\//g, "-");
-    } catch {
-      return dateStr;
-    }
-  };
-
-  // 获取国家图标
-  const getCountryFlag = (country: string) => {
-    const flags: Record<string, string> = {
-      美国: "🇺🇸",
-      中国: "🇨🇳",
-      英国: "🇬🇧",
-      德国: "🇩🇪",
-    };
-    return flags[country] || "🌍";
-  };
-
   // 获取节点图标
   const getIcon = () => {
     switch (node.type) {
@@ -88,7 +62,7 @@ export const TreeNode: React.FC<TreeNodeProps> = ({
   // 获取节点样式
   const getNodeStyle = () => {
     const baseStyle =
-      "flex items-center gap-2 px-3 py-2 rounded-lg transition-all duration-200";
+      "relative flex min-h-11 items-center gap-2 pr-2 py-1 rounded-lg transition-colors duration-200";
 
     switch (node.type) {
       case "company":
@@ -104,38 +78,23 @@ export const TreeNode: React.FC<TreeNodeProps> = ({
     }
   };
 
-  // 处理节点点击
-  const handleNodeClick = () => {
-    if ((node.type === "model" || node.type === "submodel") && node.model) {
-      // 有实际模型数据的节点：打开详情弹框
-      setIsModalOpen(true);
-    } else if (hasChildren) {
-      // 其他有子节点的节点（包括虚拟父节点）：展开/收起
-      setIsExpanded(!isExpanded);
-    }
-  };
-
-  // 处理展开/收起按钮点击
-  const handleToggleClick = (e: React.MouseEvent) => {
-    e.stopPropagation();
-    setIsExpanded(!isExpanded);
-  };
-
-  console.log(111, node);
-
   return (
     <div>
       {/* 节点内容 */}
       <div
         className={getNodeStyle()}
-        style={{ paddingLeft: `${level * 24 + 12}px` }}
-        onClick={handleNodeClick}
+        style={{ paddingLeft: `clamp(${level * 10}px, ${level * 2.5}vw, ${level * 24}px)` }}
       >
         {/* 展开/收起按钮或占位符 */}
         {hasChildren ? (
           <button
-            onClick={handleToggleClick}
-            className="flex-shrink-0 hover:bg-gray-200 rounded p-0.5 transition-colors"
+            type="button"
+            aria-label={`${isExpanded ? "收起" : "展开"}${node.name}`}
+            aria-expanded={isExpanded}
+            onClick={() => setIsExpanded(!isExpanded)}
+            className={`shrink-0 grid place-items-center rounded-lg hover:bg-ink/10 w-9 h-9 transition-colors ${
+              node.model ? "relative z-10" : "after:absolute after:inset-0"
+            }`}
           >
             {isExpanded ? (
               <ChevronDown className="w-4 h-4 text-gray-600" />
@@ -145,7 +104,7 @@ export const TreeNode: React.FC<TreeNodeProps> = ({
           </button>
         ) : (
           // 所有节点都显示占位符以保持对齐
-          <div className="w-5 flex-shrink-0" />
+          <div className="hidden sm:block w-9 shrink-0" />
         )}
 
         {/* 公司层级显示国家图标（在图标之前） */}
@@ -153,7 +112,7 @@ export const TreeNode: React.FC<TreeNodeProps> = ({
           node.children &&
           node.children.length > 0 && (
             <span className="text-lg flex-shrink-0 mr-1">
-              {getCountryFlag(node.country || "")}
+              {countryFlag(node.country || "")}
             </span>
           )}
 
@@ -162,17 +121,10 @@ export const TreeNode: React.FC<TreeNodeProps> = ({
           // 模型节点显示公司图标，子模型添加缩进体现层级
           <div className="flex items-center gap-2 flex-shrink-0">
             {node.type === "submodel" && (
-              <div className="w-4 border-l-2 border-b-2 border-gray-300 h-6 -mb-3" />
+              <div className="hidden sm:block w-4 border-l-2 border-b-2 border-gray-300 h-6 -mb-3" />
             )}
             {node.model ? (
-              <img
-                src={`/imgs/${node.model.company}.png`}
-                alt={node.model.company}
-                className="w-6 h-6 rounded-full object-cover border border-gray-200 flex-shrink-0"
-                onError={(e) => {
-                  e.currentTarget.style.display = "none";
-                }}
-              />
+              <CompanyLogo company={node.model.company} className="w-6 h-6 rounded-full border border-ink/15 text-xs" />
             ) : (
               // 虚拟父节点（parent是代称分类）显示文件夹图标
               <GitBranch className="w-5 h-5 text-gray-500 flex-shrink-0" />
@@ -183,14 +135,28 @@ export const TreeNode: React.FC<TreeNodeProps> = ({
         )}
 
         {/* 节点名称和发布时间 */}
-        <div className="flex items-center gap-2 flex-1 min-w-0">
-          <span className="truncate">{node.name}</span>
+        <div className="flex flex-wrap items-center gap-x-2 gap-y-1 flex-1 min-w-0">
+          {node.model ? (
+            <button
+              type="button"
+              aria-haspopup="dialog"
+              className="text-left max-w-full [overflow-wrap:anywhere] after:absolute after:inset-0"
+              onClick={(event) => {
+                event.currentTarget.focus({ preventScroll: true });
+                setIsModalOpen(true);
+              }}
+            >
+              {node.name}
+            </button>
+          ) : (
+            <span className="[overflow-wrap:anywhere]">{node.name}</span>
+          )}
 
           {/* 模型发布时间（仅模型和子模型显示） - 次要标签样式 */}
           {(node.type === "model" || node.type === "submodel") &&
             node.model && (
               <span className="flex items-center gap-1 px-2 py-0.5 bg-gray-100 border border-gray-200 rounded text-xs text-gray-600 flex-shrink-0">
-                {formatDate(node.model.releaseDate)}
+                {node.model.releaseDate}
               </span>
             )}
         </div>
@@ -218,10 +184,9 @@ export const TreeNode: React.FC<TreeNodeProps> = ({
       )}
 
       {/* 详情弹框 */}
-      {node.model && (
+      {isModalOpen && node.model && (
         <ModelDetailModal
           model={node.model}
-          isOpen={isModalOpen}
           onClose={() => setIsModalOpen(false)}
         />
       )}

@@ -12,7 +12,7 @@ const VectorDatabaseCover: React.FC = () => {
       </g>
 
       <g className="transition-transform duration-500 ease-spring group-hover:translate-x-2">
-        {[
+        {([
           [78, 70, "#F4D35E"],
           [112, 70, "#E07A5F"],
           [146, 70, "#1B4B5A"],
@@ -27,7 +27,7 @@ const VectorDatabaseCover: React.FC = () => {
           [132, 138, "#F4D35E"],
           [168, 138, "#1B4B5A"],
           [204, 138, "#E07A5F"],
-        ].map(([cx, cy, fill], index) => (
+        ] as const).map(([cx, cy, fill], index) => (
           <circle
             key={index}
             cx={cx}

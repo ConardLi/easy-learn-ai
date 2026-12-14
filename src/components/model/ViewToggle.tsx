@@ -39,6 +39,7 @@ const ToggleBtn: React.FC<{
   label: string;
 }> = ({ active, onClick, icon, label }) => (
   <button
+    aria-pressed={active}
     onClick={onClick}
     className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full font-sans font-semibold text-[13px] transition-colors duration-200 ${
       active

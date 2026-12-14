@@ -1,7 +1,7 @@
 /**
  * useInView
  * - 监听元素是否进入视口
- * - 主要用于"滚到这里才触发"的入场动画（CTAScene / ManifestoScene 等）
+ * - 用于插画入场和离屏暂停动画
  *
  * Usage:
  *   const [ref, inView] = useInView<HTMLDivElement>({ threshold: 0.25 });

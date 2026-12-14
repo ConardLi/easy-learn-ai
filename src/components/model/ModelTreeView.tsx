@@ -61,9 +61,9 @@ export const ModelTreeView: React.FC<ModelTreeViewProps> = ({ models }) => {
   }
 
   return (
-    <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6">
+    <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-2 sm:p-6">
       {/* 左右分栏展示 */}
-      <div className="grid grid-cols-2 gap-6">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         {/* 左侧：中国公司 */}
         <div className="space-y-2">
           <div className="flex items-center gap-2 mb-4 pb-3 border-b-2 border-red-200">
@@ -89,7 +89,7 @@ export const ModelTreeView: React.FC<ModelTreeViewProps> = ({ models }) => {
         {/* 右侧：海外公司 */}
         <div className="space-y-2">
           <div className="flex items-center gap-2 mb-4 pb-3 border-b-2 border-blue-200">
-            <span className="text-2xl">�</span>
+            <span className="text-2xl" aria-hidden>🌍</span>
             <h3 className="text-lg font-bold text-gray-800">海外公司</h3>
             <span className="text-sm text-gray-500">
               ({overseasCompanies.length})

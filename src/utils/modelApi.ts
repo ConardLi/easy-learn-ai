@@ -24,16 +24,5 @@ function loadAllModels(): AIModel[] {
   return models;
 }
 
-export const modelApiUtils = {
-  /**
-   * 获取模型列表
-   */
-  async fetchModelList(): Promise<AIModel[]> {
-    try {
-      return loadAllModels();
-    } catch (error) {
-      console.error("Error fetching model list:", error);
-      throw new Error("获取模型列表失败，请稍后重试");
-    }
-  },
-};
+// 模型页分包首次执行时合并一次，返回列表时复用。
+export const modelList = loadAllModels();

@@ -1,21 +1,6 @@
-/**
- * AI 文章 · 编辑专栏 · Mailchimp-Freddie 风
- *
- * 信息架构（与「知视」刻意区分）：
- *   1. HERO（cream · 暖白纸质感）—— 全宽居中：eyebrow + 大标题 + 副标 + 类型 chips
- *   2. TIMELINE（cream → 白）—— 博客式时间线：年份分组，每条 = 元信息行 + 大标题 + Lead + 标签
- *      ＊ 无封面图、无卡片阴影 —— "文字本身值得点开"
- *   3. CTA（ink）—— 「想读什么？开个 Issue 告诉我」
- *
- * 设计差异化说明：
- *   - 知视是「图书馆查询台」—— 一个个概念卡片，看封面识别概念
- *   - 文章是「编辑桌」—— 一篇篇长读，按时间倒序浏览，元信息驱动而非视觉驱动
- *   - 两者共享 stamp / butter / coral / ink 调色板，但栏目人设和列表形态完全不同
- *
- * 详情页（iframe）走独立 AIArticleDetail.tsx，与知视 detail 同款 chrome 但独立维护。
- */
-
-import React, { useMemo, useState } from "react";
+import { useListState } from "../hooks/useListState";
+import ChapterHeading from "../components/ChapterHeading";
+import React, { useMemo } from "react";
 import { useNavigate } from "react-router-dom";
 import { ArrowRight, ArrowUpRight, Clock, ExternalLink } from "lucide-react";
 import {
@@ -27,14 +12,13 @@ import { AIArticleItem } from "../types";
 import {
   Sparkle4,
   Star,
-  DotGrid,
   HandUnderline,
 } from "../components/Decorations";
 import { IllustrationImage } from "../components/IllustrationImage";
 
 const AIArticles: React.FC = () => {
   const navigate = useNavigate();
-  const [selectedCategory, setSelectedCategory] = useState<string>("全部");
+  const [selectedCategory, setSelectedCategory] = useListState("category", "全部");
 
   /* 数据：按 publishDate 倒序，按类型过滤 */
   const filteredArticles = useMemo(() => {
@@ -75,100 +59,33 @@ const AIArticles: React.FC = () => {
   };
 
   return (
-    <div className="relative bg-white overflow-hidden">
-      {/* ═══════════════════ HERO · cream 暖纸感 ═══════════════════ */}
-      <section className="relative bg-cream border-b-2 border-ink overflow-hidden">
-        <DotGrid
-          className="absolute bottom-10 left-[10%] w-20 h-12 text-ink opacity-40 hidden md:block"
-          color="#241C15"
-          rows={3}
-          cols={5}
-        />
-        <Sparkle4
-          className="absolute top-16 left-[8%] w-7 h-7 text-ink hidden md:block"
-          color="#241C15"
-        />
-        <Star
-          className="absolute top-20 right-[7%] w-8 h-8 -rotate-12 text-coral hidden md:block"
-          color="#E07A5F"
-          filled
-        />
-
-        <div className="relative max-w-[920px] mx-auto px-6 lg:px-10 pt-20 lg:pt-24 pb-14 lg:pb-16 text-center">
-          {/* eyebrow */}
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-white border-2 border-ink rounded-full shadow-stamp font-sans font-semibold text-[12px] uppercase tracking-wider text-ink mb-8">
-            <Star className="w-3.5 h-3.5" color="#E07A5F" filled />
-            <span>§ 编辑专栏 · Editor&rsquo;s Desk</span>
+    <div className="field-guide field-guide--article relative overflow-hidden">
+      <section className="chapter-mast">
+        <div className="site-width">
+          <ChapterHeading art="article">
+            {aiArticleData.length} 篇精编长文，按时间倒序排列。使用{" "}
+            <a className="underline whitespace-nowrap" href="https://github.com/ConardLi/web-design-skill/tree/main/skills/beautiful-article" target="_blank" rel="noopener noreferrer">beautiful-article</a>{" "}排版。
+          </ChapterHeading>
+          <div className="filter-chips" role="group" aria-label="文章分类">
+            {categoriesWithCount.map(({ id, count }) => (
+              <button key={id} aria-pressed={selectedCategory === id} onClick={() => setSelectedCategory(id)}>
+                {id} <span>{count}</span>
+              </button>
+            ))}
           </div>
-
-          {/* 主标题 */}
-          <h1 className="font-display font-extrabold text-display-xl text-ink">
-            <span className="whitespace-nowrap">把一篇文章，</span>{" "}
-            <span className="whitespace-nowrap">
-              编辑成你
-              <span className="relative inline-block ml-[0.05em]">
-                <span className="relative z-10">愿意读完</span>
-                <HandUnderline
-                  className="absolute -bottom-2 left-0 right-0 w-full h-3"
-                  color="#E07A5F"
-                />
-              </span>
-              的样子。
-            </span>
-          </h1>
-
-          <p className="font-sans font-medium text-[17px] md:text-[19px] leading-[1.65] text-ink/85 max-w-[640px] mx-auto mt-7">
-            {aiArticleData.length} 篇精编长文 — 用{" "}
-            <a
-              href="https://github.com/ConardLi/web-design-skill/tree/main/skills/beautiful-article"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline underline-offset-4 decoration-coral decoration-2 hover:text-coral transition-colors"
-            >
-              beautiful-article
-            </a>{" "}
-            排版，离线可读、可分享。
-          </p>
-
-          {/* chips —— 仅类型过滤（无搜索框，数量少） */}
-          {categoriesWithCount.length > 1 && (
-            <div className="flex flex-wrap items-center justify-center gap-x-2.5 gap-y-2 mt-10">
-              {categoriesWithCount.map(({ id, count }) => {
-                const active = selectedCategory === id;
-                return (
-                  <button
-                    key={id}
-                    onClick={() => setSelectedCategory(id)}
-                    className={`group inline-flex items-baseline gap-1.5 px-3.5 py-1.5 rounded-full font-sans font-semibold text-[13px] border-2 border-ink transition-all duration-250 ease-spring ${
-                      active
-                        ? "bg-ink text-white shadow-[3px_3px_0_0_#241C15]"
-                        : "bg-white/70 text-ink hover:bg-white hover:-translate-x-[2px] hover:-translate-y-[2px] hover:[box-shadow:4px_4px_0_0_#241C15]"
-                    }`}
-                  >
-                    <span>{id}</span>
-                    <span
-                      className={`font-mono text-[10.5px] ${active ? "text-white/60" : "text-ink/45"}`}
-                    >
-                      {count}
-                    </span>
-                  </button>
-                );
-              })}
-            </div>
-          )}
         </div>
       </section>
 
       {/* ═══════════════════ TIMELINE · 博客式时间线 ═══════════════════ */}
       <section className="relative bg-cream border-b-2 border-ink overflow-hidden">
-        <div className="relative max-w-[860px] mx-auto px-6 lg:px-10 py-14 lg:py-18">
+        <div className="article-stream site-width py-7 lg:py-10">
           {filteredArticles.length === 0 ? (
             <EmptyState
               category={selectedCategory}
               onClear={() => setSelectedCategory("全部")}
             />
           ) : (
-            <div className="space-y-14 lg:space-y-18">
+            <div className="space-y-10 lg:space-y-12">
               {groupedByYear.map(([year, items]) => (
                 <YearSection
                   key={year}
@@ -194,7 +111,7 @@ const AIArticles: React.FC = () => {
           filled
         />
 
-        <div className="relative max-w-[1280px] mx-auto px-6 lg:px-10 py-20 lg:py-24">
+        <div className="site-width relative py-10 lg:py-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             <div className="lg:col-span-7">
               <h2 className="font-display font-extrabold text-display-lg text-white">
@@ -213,7 +130,7 @@ const AIArticles: React.FC = () => {
                   href="https://github.com/ConardLi/easy-learn-ai/issues/new"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-2 px-7 py-3.5 bg-butter text-ink border-2 border-butter rounded-full font-sans font-extrabold text-[15px] shadow-[6px_6px_0_0_#E07A5F] transition-all duration-250 ease-spring hover:-translate-x-[3px] hover:-translate-y-[3px] hover:[box-shadow:9px_9px_0_0_#E07A5F]"
+                  className="group field-action"
                 >
                   <span>提个选题给我们</span>
                   <ArrowRight
@@ -226,10 +143,10 @@ const AIArticles: React.FC = () => {
 
             <div className="lg:col-span-5 flex items-center justify-center">
               <IllustrationImage
-                src="/imgs/site/Illustration-AIK-01.png"
-                alt="拿着放大镜的角色在书桌前找一篇值得读的文章"
+                src="/imgs/guide/write.svg"
+                alt="小机器人拿着铅笔和信封"
                 animation="up"
-                className="max-w-[400px]"
+                className="max-w-[280px]"
               />
             </div>
           </div>
@@ -244,7 +161,6 @@ const AIArticles: React.FC = () => {
 /**
  * YearSection — 单一年份的时间线段
  *
- * heading 是大字年份 + 横线分隔（"── 2026 ──" 这种 ASCII 感）。
  * items 已经按日期倒序传入，本组件不再排序。
  */
 const YearSection: React.FC<{
@@ -253,78 +169,39 @@ const YearSection: React.FC<{
   onSelect: (item: AIArticleItem) => void;
 }> = ({ year, items, onSelect }) => (
   <section>
-    {/* 年份 heading —— 双线分隔 + mono 大数字 */}
-    <div className="flex items-center gap-4 mb-10">
-      <div className="flex-1 h-0 border-t-2 border-ink/20 border-dashed" />
-      <span className="font-mono font-bold text-[28px] md:text-[32px] text-ink leading-none tracking-tight tabular-nums">
-        {year}
-      </span>
-      <div className="flex-1 h-0 border-t-2 border-ink/20 border-dashed" />
-    </div>
-
-    {/* 时间线条目列表 */}
-    <ol className="space-y-10 lg:space-y-12">
-      {items.map((item, idx) => (
+    <h2 className="font-display font-bold text-3xl mb-6">{year}</h2>
+    <ol className="space-y-6">
+      {items.map((item) => (
         <TimelineEntry
           key={item.id}
           item={item}
           onSelect={onSelect}
-          isLast={idx === items.length - 1}
         />
       ))}
     </ol>
   </section>
 );
 
-/**
- * TimelineEntry — 单篇文章的时间线条目
- *
- * 视觉结构：
- *   左侧细竖线（ink/20）+ 圆点 marker（类型色填充）
- *   右侧主区：日期/类型/时长/主题 元信息行 → 大标题 → Lead → 标签 → 行动按钮
- *
- * hover 行为：
- *   - 整块向左微移 2px（与 stamp 风「按下去」一致）
- *   - 标题底部出现 HandUnderline 手绘下划线
- *   - marker 圆点放大 + 描边变粗
- */
 const TimelineEntry: React.FC<{
   item: AIArticleItem;
   onSelect: (item: AIArticleItem) => void;
-  isLast: boolean;
-}> = ({ item, onSelect, isLast }) => {
+}> = ({ item, onSelect }) => {
   const dotColor = articleCategoryColor[item.category] ?? "#F4D35E";
   /* publishDate "YYYY-MM-DD" → "MM.DD" 显示 */
   const md = `${item.publishDate.slice(5, 7)}.${item.publishDate.slice(8, 10)}`;
 
   return (
-    <li className="group relative pl-8 lg:pl-10">
-      {/* 左竖线 —— 最后一条不画到底，让时间线自然结束 */}
-      {!isLast && (
-        <span
-          aria-hidden
-          className="absolute left-[7px] lg:left-[9px] top-7 bottom-[-2.5rem] lg:bottom-[-3rem] w-0 border-l-2 border-dashed border-ink/15"
-        />
-      )}
-
-      {/* marker 圆点 —— 类型色填充 + ink 描边 + stamp 微阴影 */}
-      <span
-        aria-hidden
-        className="absolute left-0 top-[7px] w-[18px] h-[18px] lg:w-[22px] lg:h-[22px] rounded-full border-2 border-ink shadow-[2px_2px_0_0_#241C15] transition-all duration-250 ease-spring group-hover:scale-110 group-hover:shadow-[3px_3px_0_0_#241C15]"
-        style={{ backgroundColor: dotColor }}
-      />
-
-      {/* 主区 —— 整块可点 */}
+    <li className="group relative">
       <button
         onClick={() => onSelect(item)}
-        className="block w-full text-left transition-transform duration-250 ease-spring group-hover:-translate-x-[2px]"
+        className="block w-full text-left"
       >
         {/* 元信息行：MM.DD · 类型 · 时长 · 主题 */}
-        <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 mb-3 font-mono text-[12px] text-ink/55">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 mb-2 md:pr-10 font-mono text-[12px] text-ink/55">
           <span className="font-bold text-ink/80 tabular-nums">{md}</span>
           <span className="text-ink/25">·</span>
           <span
-            className="inline-flex items-center px-2 py-0.5 border border-ink rounded-full font-sans font-bold text-[10.5px] text-ink"
+            className="inline-flex items-center px-2 py-0.5 rounded-md font-sans font-bold text-xs text-ink"
             style={{ backgroundColor: dotColor + "55" }}
           >
             {item.category}
@@ -355,7 +232,7 @@ const TimelineEntry: React.FC<{
           </span>
           <HandUnderline
             className="absolute -bottom-1.5 left-0 right-0 w-full h-2 opacity-0 group-hover:opacity-100 transition-opacity duration-250"
-            color="#E07A5F"
+            color="#ffcd47"
           />
         </h3>
 

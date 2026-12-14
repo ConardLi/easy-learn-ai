@@ -1,5 +1,416 @@
 [
     {
+        "modelName": "Claude Fable 5.2",
+        "company": "Anthropic",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-09",
+        "verifiedAt": "2026-12-14",
+        "apiId": "claude-fable-5-2",
+        "description": "适合复杂推理、长时间运行的智能体任务和研究分析。相比 Fable 5.1，进一步改善代码修改、专业资料整合和结果表达。自适应思考始终开启，API 默认推理强度为 high。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "Claude Fable 5.2 发布公告",
+                "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+            },
+            {
+                "title": "Claude API 型号与规格",
+                "url": "https://platform.claude.com/docs/en/models/fable-5-2/overview"
+            },
+            {
+                "title": "Anthropic 模型对照表",
+                "url": "https://platform.claude.com/docs/en/models/overview"
+            }
+        ],
+        "parent": "Claude 5.2"
+    },
+    {
+        "modelName": "Claude Mythos 5.2",
+        "company": "Anthropic",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-09",
+        "verifiedAt": "2026-12-14",
+        "apiId": "claude-mythos-5-2",
+        "description": "与 Fable 5.2 同期发布的受限访问版本，适合需要长上下文和多步骤分析的专业任务。仅向经过 Anthropic 项目认证的组织提供。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "Claude Mythos 5.2 发布公告",
+                "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+            },
+            {
+                "title": "Claude API 型号与规格",
+                "url": "https://platform.claude.com/docs/en/models/mythos-5-2/overview"
+            },
+            {
+                "title": "Anthropic 模型对照表",
+                "url": "https://platform.claude.com/docs/en/models/overview"
+            }
+        ],
+        "parent": "Claude 5.2",
+        "apiStatus": "仅限通过认证的组织"
+    },
+    {
+        "modelName": "Claude Haiku 5.5",
+        "company": "Anthropic",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-10-07",
+        "verifiedAt": "2026-12-14",
+        "apiId": "claude-haiku-5-5",
+        "description": "侧重低延迟和高吞吐，适合批量分类、信息抽取、摘要、任务分发与子智能体。支持图像输入、工具调用和自适应思考。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "Claude Haiku 5.5 发布公告",
+                "url": "https://www.anthropic.com/claude-haiku-5-5"
+            },
+            {
+                "title": "Claude API 型号与规格",
+                "url": "https://platform.claude.com/docs/en/models/haiku-5-5/overview"
+            },
+            {
+                "title": "Anthropic 模型对照表",
+                "url": "https://platform.claude.com/docs/en/models/overview"
+            }
+        ],
+        "parent": "Claude 5.5"
+    },
+    {
+        "modelName": "Claude Sonnet 5.5",
+        "company": "Anthropic",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-28",
+        "verifiedAt": "2026-12-14",
+        "apiId": "claude-sonnet-5-5",
+        "description": "针对交互速度和推理质量做平衡，适合编程、多轮工具调用和专业文档处理。支持自适应思考，API 默认使用 high 强度。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "Claude Sonnet 5.5 发布公告",
+                "url": "https://www.anthropic.com/claude-sonnet-5-5"
+            },
+            {
+                "title": "Claude API 型号与规格",
+                "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview"
+            },
+            {
+                "title": "Anthropic 模型对照表",
+                "url": "https://platform.claude.com/docs/en/models/overview"
+            }
+        ],
+        "parent": "Claude 5.5"
+    },
+    {
+        "modelName": "Claude Opus 5.5",
+        "company": "Anthropic",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-22",
+        "verifiedAt": "2026-12-14",
+        "apiId": "claude-opus-5-5",
+        "description": "面向持续编程和知识工作，可在长上下文中处理图文资料、组织多步任务并调用工具。自适应思考始终开启，API 默认使用 medium 强度。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "Claude Opus 5.5 发布公告",
+                "url": "https://www.anthropic.com/claude-opus-5-5"
+            },
+            {
+                "title": "Claude API 型号与规格",
+                "url": "https://platform.claude.com/docs/en/models/opus-5-5/overview"
+            },
+            {
+                "title": "Anthropic 模型对照表",
+                "url": "https://platform.claude.com/docs/en/models/overview"
+            }
+        ],
+        "parent": "Claude 5.5"
+    },
+    {
+        "modelName": "Claude Fable 5.1",
+        "company": "Anthropic",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-15",
+        "verifiedAt": "2026-12-14",
+        "apiId": "claude-fable-5-1",
+        "description": "侧重需要连续推理的编程、知识工作和研究任务。支持图文输入、文本输出，可在较长的任务过程中结合外部工具工作。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "Claude Fable 5.1 发布公告",
+                "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1"
+            },
+            {
+                "title": "Claude API 型号与规格",
+                "url": "https://platform.claude.com/docs/en/models/fable-5-1/overview"
+            },
+            {
+                "title": "Anthropic 模型对照表",
+                "url": "https://platform.claude.com/docs/en/models/overview"
+            }
+        ],
+        "parent": "Claude 5.1"
+    },
+    {
+        "modelName": "Claude Mythos 5.1",
+        "company": "Anthropic",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-15",
+        "verifiedAt": "2026-12-14",
+        "apiId": "claude-mythos-5-1",
+        "description": "与 Fable 5.1 同期发布的受限访问版本，具备长上下文推理与多步骤任务处理能力，需通过 Anthropic 的组织认证。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "Claude Mythos 5.1 发布公告",
+                "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1"
+            },
+            {
+                "title": "Claude API 型号与规格",
+                "url": "https://platform.claude.com/docs/en/models/mythos-5-1/overview"
+            },
+            {
+                "title": "Anthropic 模型对照表",
+                "url": "https://platform.claude.com/docs/en/models/overview"
+            }
+        ],
+        "parent": "Claude 5.1",
+        "apiStatus": "仅限通过认证的组织"
+    },
+    {
+        "modelName": "Claude Opus 5",
+        "company": "Anthropic",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-07-24",
+        "verifiedAt": "2026-12-14",
+        "apiId": "claude-opus-5",
+        "description": "侧重让智能体连续工作，支持在大型代码库中处理跨文件任务，也可以结合文档和工具完成多步骤专业工作。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "Claude Opus 5 发布公告",
+                "url": "https://www.anthropic.com/news/claude-opus-5"
+            },
+            {
+                "title": "Claude API 型号与规格",
+                "url": "https://platform.claude.com/docs/en/models/opus-5/overview"
+            },
+            {
+                "title": "Anthropic 模型对照表",
+                "url": "https://platform.claude.com/docs/en/models/overview"
+            }
+        ],
+        "parent": "Claude 5"
+    },
+    {
+        "modelName": "Claude Sonnet 5",
+        "company": "Anthropic",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-06-30",
+        "verifiedAt": "2026-12-14",
+        "apiId": "claude-sonnet-5",
+        "description": "面向需要规模化处理的编程、智能体和办公任务。支持图像输入、工具调用与长文档处理。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "Claude Sonnet 5 发布公告",
+                "url": "https://www.anthropic.com/news/claude-sonnet-5"
+            },
+            {
+                "title": "Claude API 型号与规格",
+                "url": "https://platform.claude.com/docs/en/models/sonnet-5/overview"
+            },
+            {
+                "title": "Anthropic 模型对照表",
+                "url": "https://platform.claude.com/docs/en/models/overview"
+            }
+        ],
+        "parent": "Claude 5"
+    },
+    {
+        "modelName": "Claude Mythos 5",
+        "company": "Anthropic",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-06-09",
+        "verifiedAt": "2026-12-14",
+        "apiId": "claude-mythos-5",
+        "description": "与 Fable 5 同期发布的受限访问版本。支持长上下文、多轮工具调用与复杂推理，面向通过认证的组织。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "Claude Mythos 5 发布公告",
+                "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5"
+            },
+            {
+                "title": "Claude API 型号与规格",
+                "url": "https://platform.claude.com/docs/en/models/mythos-5/overview"
+            },
+            {
+                "title": "Anthropic 模型对照表",
+                "url": "https://platform.claude.com/docs/en/models/overview"
+            }
+        ],
+        "parent": "Claude 5",
+        "apiStatus": "仅限通过认证的组织"
+    },
+    {
+        "modelName": "Claude Opus 4.7",
+        "company": "Anthropic",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-04-16",
+        "verifiedAt": "2026-12-14",
+        "apiId": "claude-opus-4-7",
+        "description": "Opus 4 系列的迭代版本，重点改进复杂软件工程、图像细节理解和多步骤执行中的结果核查。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "Claude Opus 4.7 发布公告",
+                "url": "https://www.anthropic.com/news/claude-opus-4-7"
+            },
+            {
+                "title": "Claude API 型号与规格",
+                "url": "https://platform.claude.com/docs/en/models/opus-4-7/overview"
+            },
+            {
+                "title": "Anthropic 模型对照表",
+                "url": "https://platform.claude.com/docs/en/models/overview"
+            }
+        ],
+        "parent": "Claude 4.7"
+    },
+    {
+        "modelName": "Claude Fable 5",
+        "company": "Anthropic",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-06-09",
+        "description": "Fable 系列的首个公开版本，面向长时间编程、复杂文档和研究任务。支持高分辨率图像输入和工具调用，自适应思考始终开启。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "Claude Fable 5 官方发布公告",
+                "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5"
+            },
+            {
+                "title": "Claude Fable 5 API 与集成说明",
+                "url": "https://platform.claude.com/docs/en/about-claude/models/introducing-claude-fable-5-and-claude-mythos-5"
+            },
+            {
+                "title": "Claude Fable 5 官方规格",
+                "url": "https://platform.claude.com/docs/en/models/fable-5/overview"
+            }
+        ],
+        "apiId": "claude-fable-5",
+        "verifiedAt": "2026-12-14",
+        "parent": "Claude 5"
+    },
+    {
         "modelName": "Claude Opus 4.8",
         "company": "Anthropic",
         "country": "美国",
@@ -101,7 +512,7 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-10-15",
-        "description": "Claude Haiku 4.5 是 Anthropic 最新的高性价比与低延迟模型，支持 200K 上下文与 64K 输出；在 SWE-bench Verified 达到 73.3%，在众多代理编程评测中接近 Sonnet 4.5 的水平，同时在电脑使用与子代理编排上表现突出；适合实时对话、客服与并行编码子任务。",
+        "description": "Claude Haiku 4.5 是 Anthropic 高性价比与低延迟模型，支持 200K 上下文与 64K 输出；在 SWE-bench Verified 达到 73.3%，在众多代理编程评测中接近 Sonnet 4.5 的水平，同时在电脑使用与子代理编排上表现突出；适合实时对话、客服与并行编码子任务。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -133,7 +544,7 @@
         "country": "美国",
         "openSourceStatus": "闭源",
         "releaseDate": "2025-09-29",
-        "description": "Claude Sonnet 4.5 是 Anthropic 当前最强的通用编码与智能体模型，支持 200K 上下文与最高 64K 输出；在 SWE-bench Verified 达到 77.2%，在 OSWorld 计算机使用基准达到 61.4%，显著提升长时任务的稳定性、并行工具调用与检索/浏览器操作能力；适用于端到端软件开发、长运行智能体与企业知识处理。",
+        "description": "Claude Sonnet 4.5 是 Anthropic 的通用编码与智能体模型，支持 200K 上下文与最高 64K 输出；在 SWE-bench Verified 达到 77.2%，在 OSWorld 计算机使用基准达到 61.4%，显著提升长时任务的稳定性、并行工具调用与检索/浏览器操作能力；适用于端到端软件开发、长运行智能体与企业知识处理。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -144,6 +555,10 @@
         "contextWindow": 200,
         "maxGenerationTokenLength": 64,
         "relatedLinks": [
+            {
+                "title": "Claude API 生命周期",
+                "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+            },
             {
                 "title": "Claude Sonnet 4.5 模型页面",
                 "url": "https://www.anthropic.com/claude/sonnet"
@@ -157,7 +572,8 @@
                 "url": "https://docs.anthropic.com/claude/docs/models-overview"
             }
         ],
-        "parent": "Claude 4.5"
+        "parent": "Claude 4.5",
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "Claude Opus 4.1",
@@ -177,15 +593,20 @@
         "maxGenerationTokenLength": 32,
         "relatedLinks": [
             {
+                "title": "Claude API 生命周期",
+                "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+            },
+            {
                 "title": "Claude Opus 4.1 官方发布公告",
-                "url": " https://www.anthropic.com/news/claude-opus-4-1 "
+                "url": "https://www.anthropic.com/news/claude-opus-4-1"
             },
             {
                 "title": "Claude Opus 4.1 模型页面",
-                "url": " https://www.anthropic.com/claude/opus "
+                "url": "https://www.anthropic.com/claude/opus"
             }
         ],
-        "parent": "Claude 4.1"
+        "parent": "Claude 4.1",
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "Claude Sonnet 4",
@@ -205,6 +626,10 @@
         "maxGenerationTokenLength": 64,
         "relatedLinks": [
             {
+                "title": "Claude API 生命周期",
+                "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+            },
+            {
                 "title": "Claude Sonnet 4 模型页面",
                 "url": "https://www.anthropic.com/claude/sonnet"
             },
@@ -217,7 +642,8 @@
                 "url": "https://docs.anthropic.com/claude/docs/models-overview"
             }
         ],
-        "parent": "Claude 4"
+        "parent": "Claude 4",
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "Claude Opus 4.5",
@@ -237,6 +663,10 @@
         "maxGenerationTokenLength": 64,
         "relatedLinks": [
             {
+                "title": "Claude API 生命周期",
+                "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+            },
+            {
                 "title": "Claude Opus 4.5 官方发布公告",
                 "url": "https://www.anthropic.com/news/claude-opus-4-5"
             },
@@ -245,7 +675,8 @@
                 "url": "https://docs.anthropic.com/en/docs/about-claude/models/overview"
             }
         ],
-        "parent": "Claude 4.5"
+        "parent": "Claude 4.5",
+        "apiStatus": "API 已弃用，计划于 2027-01-22 下线"
     },
     {
         "modelName": "Claude Opus 4",
@@ -265,6 +696,10 @@
         "maxGenerationTokenLength": 32,
         "relatedLinks": [
             {
+                "title": "Claude API 生命周期",
+                "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+            },
+            {
                 "title": "Claude Opus 模型页面",
                 "url": "https://www.anthropic.com/claude/opus"
             },
@@ -277,7 +712,8 @@
                 "url": "https://docs.anthropic.com/claude/docs/models-overview"
             }
         ],
-        "parent": "Claude 4"
+        "parent": "Claude 4",
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "Claude Sonnet 3.7",
@@ -297,6 +733,10 @@
         "maxGenerationTokenLength": 64,
         "relatedLinks": [
             {
+                "title": "Claude API 生命周期",
+                "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+            },
+            {
                 "title": "Claude Sonnet 模型页面（含 3.7）",
                 "url": "https://www.anthropic.com/claude/sonnet"
             },
@@ -309,7 +749,8 @@
                 "url": "https://docs.anthropic.com/claude/docs/models-overview"
             }
         ],
-        "parent": "Claude 3.7"
+        "parent": "Claude 3.7",
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "Claude Haiku 3.5",
@@ -329,6 +770,10 @@
         "maxGenerationTokenLength": 8,
         "relatedLinks": [
             {
+                "title": "Claude API 生命周期",
+                "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+            },
+            {
                 "title": "Claude 3.5 Haiku 发布",
                 "url": "https://www.anthropic.com/news/3-5-models-and-computer-use"
             },
@@ -337,7 +782,8 @@
                 "url": "https://docs.anthropic.com/claude/docs/models-overview"
             }
         ],
-        "parent": "Claude 3.5"
+        "parent": "Claude 3.5",
+        "apiStatus": "官方 API 已下线"
     },
     {
         "modelName": "Claude Sonnet 3.5",
@@ -356,6 +802,10 @@
         "maxGenerationTokenLength": 64,
         "relatedLinks": [
             {
+                "title": "Claude API 生命周期",
+                "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+            },
+            {
                 "title": "Claude 3.5 Sonnet 官方发布公告",
                 "url": "https://www.anthropic.com/news/claude-3-5-sonnet"
             },
@@ -368,6 +818,7 @@
                 "url": "https://docs.anthropic.com/claude/docs/models-overview"
             }
         ],
-        "parent": "Claude 3.5"
+        "parent": "Claude 3.5",
+        "apiStatus": "官方 API 已下线"
     }
 ]

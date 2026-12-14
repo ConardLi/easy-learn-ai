@@ -3,26 +3,30 @@
         "modelName": "FLUX.2 [pro]",
         "company": "Black Forest Labs",
         "country": "德国",
-        "openSourceStatus": "开源",
+        "openSourceStatus": "闭源",
         "releaseDate": "2025-11-25",
-        "description": "FLUX.2 [pro] 是 Black Forest Labs 面向生产的图像生成与编辑模型，采用 Rectified Flow Transformer 结合 Mistral‑3 24B VLM，支持文本与多参考（最多 10 图）、JSON 结构化控制与强化排版，最高 4MP 输出，适用于品牌素材、产品可视化与电商设计。",
+        "description": "FLUX.2 [pro] 面向批量图像生成与编辑。支持多图参考、JSON 结构化提示和十六进制颜色代码，可用来统一一组商品图的配色、风格和构图。",
         "modelTags": [
             "图片生成",
             "视觉理解"
         ],
-        "maxOutputResolution": "2048x2048",
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "maxOutputResolution": "4MP",
+        "apiId": "flux-2-pro",
+        "verifiedAt": "2026-12-14",
         "relatedLinks": [
             {
-                "title": "FLUX.2 官方模型页",
-                "url": "https://bfl.ai/models/flux-2"
+                "title": "BFL 官方发布记录",
+                "url": "https://docs.bfl.ai/release-notes"
             },
             {
                 "title": "FLUX.2 官方博客发布",
                 "url": "https://bfl.ai/blog/flux-2"
             },
             {
-                "title": "FLUX.2 Github",
-                "url": "https://github.com/black-forest-labs/flux2"
+                "title": "BFL 官方 FLUX.2 型号与 API",
+                "url": "https://help.bfl.ai/articles/6122710168-which-flux-2-model-should-i-choose"
             }
         ]
     },
@@ -30,26 +34,349 @@
         "modelName": "FLUX.2 [flex]",
         "company": "Black Forest Labs",
         "country": "德国",
-        "openSourceStatus": "开源",
+        "openSourceStatus": "闭源",
         "releaseDate": "2025-11-25",
-        "description": "FLUX.2 [flex] 提供可调步数与指导尺度，基于 Rectified Flow 架构并强化文字可读性与细节控制；支持多参考一致性与 JSON 结构化提示，最高 4MP 输出，适合界面排版、海报设计、电商素材与多主体合成的精细工作流。",
+        "description": "FLUX.2 [flex] 支持调整推理步数和提示词引导强度，侧重文字渲染和细节控制。可以使用多张参考图和 JSON 结构化提示设计海报、包装或界面。",
         "modelTags": [
             "图片生成",
             "视觉理解"
         ],
-        "maxOutputResolution": "2048x2048",
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "maxOutputResolution": "4MP",
+        "apiId": "flux-2-flex",
+        "verifiedAt": "2026-12-14",
         "relatedLinks": [
             {
-                "title": "FLUX.2 官方模型页",
-                "url": "https://bfl.ai/models/flux-2"
+                "title": "BFL 官方发布记录",
+                "url": "https://docs.bfl.ai/release-notes"
             },
             {
                 "title": "FLUX.2 官方博客发布",
                 "url": "https://bfl.ai/blog/flux-2"
             },
             {
-                "title": "FLUX.2 Github",
-                "url": "https://github.com/black-forest-labs/flux2"
+                "title": "BFL 官方 FLUX.2 型号与 API",
+                "url": "https://help.bfl.ai/articles/6122710168-which-flux-2-model-should-i-choose"
+            }
+        ]
+    },
+    {
+        "modelName": "FLUX.2 [dev]",
+        "company": "Black Forest Labs",
+        "country": "德国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2025-11-25",
+        "description": "FLUX.2 [dev] 是拥有 320 亿参数的图像模型，可按文字指令生成、编辑或合成多张图片。模型权重适合本地部署，使用时须遵循 FLUX 非商业许可。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "BFL 发布 FLUX.2 系列",
+                "url": "https://bfl.ai/blog/flux-2"
+            },
+            {
+                "title": "FLUX.2 [dev] 官方模型卡与许可",
+                "url": "https://huggingface.co/black-forest-labs/FLUX.2-dev"
+            }
+        ]
+    },
+    {
+        "modelName": "FLUX.2 [max]",
+        "company": "Black Forest Labs",
+        "country": "德国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2025-12-16",
+        "description": "FLUX.2 [max] 可以结合网络检索结果绘制具体地点、事件或天气场景，支持最多 10 张参考图，方便在编辑过程中保留人物特征和画面风格。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "apiId": "flux-2-max",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "BFL 官方发布记录",
+                "url": "https://docs.bfl.ai/release-notes"
+            },
+            {
+                "title": "BFL 官方 FLUX.2 型号与 API",
+                "url": "https://help.bfl.ai/articles/6122710168-which-flux-2-model-should-i-choose"
+            }
+        ]
+    },
+    {
+        "modelName": "FLUX.2 [klein] Base 4B",
+        "company": "Black Forest Labs",
+        "country": "德国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-01-15",
+        "description": "FLUX.2 [klein] Base 4B 是未经步数蒸馏的 40 亿参数基础模型。适合在本地微调、训练 LoRA 或研究图像生成流程，权重按 Apache 2.0 许可发布。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "BFL 发布 FLUX.2 [klein] 系列",
+                "url": "https://bfl.ai/blog/flux2-klein-towards-interactive-visual-intelligence"
+            },
+            {
+                "title": "FLUX.2 官方文档与权重许可",
+                "url": "https://docs.bfl.ai/flux_2/flux2_overview"
+            }
+        ]
+    },
+    {
+        "modelName": "FLUX.2 [klein] 4B",
+        "company": "Black Forest Labs",
+        "country": "德国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-01-15",
+        "description": "FLUX.2 [klein] 4B 是面向低延迟推理的 40 亿参数蒸馏模型，支持文生图、图片编辑和多图参考。可在消费级显卡上运行，权重采用 Apache 2.0 许可。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "apiId": "flux-2-klein-4b",
+        "parent": "FLUX.2 [klein] Base 4B",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "BFL 发布 FLUX.2 [klein] 系列",
+                "url": "https://bfl.ai/blog/flux2-klein-towards-interactive-visual-intelligence"
+            },
+            {
+                "title": "FLUX.2 官方文档与权重许可",
+                "url": "https://docs.bfl.ai/flux_2/flux2_overview"
+            },
+            {
+                "title": "BFL 官方 FLUX.2 型号与 API",
+                "url": "https://help.bfl.ai/articles/6122710168-which-flux-2-model-should-i-choose"
+            }
+        ]
+    },
+    {
+        "modelName": "FLUX.2 [klein] Base 9B",
+        "company": "Black Forest Labs",
+        "country": "德国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-01-15",
+        "description": "FLUX.2 [klein] Base 9B 保留了 90 亿参数基础模型未经步数蒸馏的权重，适合训练特定风格的 LoRA，或研究不同构图与编辑方式。公开权重采用 FLUX 非商业许可。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "BFL 发布 FLUX.2 [klein] 系列",
+                "url": "https://bfl.ai/blog/flux2-klein-towards-interactive-visual-intelligence"
+            },
+            {
+                "title": "FLUX.2 官方文档与权重许可",
+                "url": "https://docs.bfl.ai/flux_2/flux2_overview"
+            }
+        ]
+    },
+    {
+        "modelName": "FLUX.2 [klein] 9B",
+        "company": "Black Forest Labs",
+        "country": "德国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-01-15",
+        "description": "FLUX.2 [klein] 9B 使用 90 亿参数的图像模型和 Qwen3 文本编码器，经蒸馏后可用四步推理完成生成。支持单图编辑和多图合成，公开权重采用 FLUX 非商业许可。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "apiId": "flux-2-klein-9b",
+        "parent": "FLUX.2 [klein] Base 9B",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "BFL 发布 FLUX.2 [klein] 系列",
+                "url": "https://bfl.ai/blog/flux2-klein-towards-interactive-visual-intelligence"
+            },
+            {
+                "title": "FLUX.2 官方文档与权重许可",
+                "url": "https://docs.bfl.ai/flux_2/flux2_overview"
+            },
+            {
+                "title": "BFL 官方 FLUX.2 型号与 API",
+                "url": "https://help.bfl.ai/articles/6122710168-which-flux-2-model-should-i-choose"
+            }
+        ]
+    },
+    {
+        "modelName": "FLUX 3 Video",
+        "company": "Black Forest Labs",
+        "country": "德国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-08-04",
+        "description": "FLUX 3 Video 可以根据文字生成带对白、音效和环境声的视频，也能根据关键帧生成动画或续写已有片段。单次生成最长 20 秒，高清画面可通过内置放大功能输出到 4K。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "apiId": "flux-3-video",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "BFL 发布 FLUX 3 Video",
+                "url": "https://bfl.ai/blog/flux-3-video"
+            },
+            {
+                "title": "FLUX 3 视频模式和输出规格",
+                "url": "https://docs.bfl.ai/flux_3/flux3_video"
+            }
+        ]
+    },
+    {
+        "modelName": "FLUX 3 Image",
+        "company": "Black Forest Labs",
+        "country": "德国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-10-01",
+        "description": "FLUX 3 Image 可在提示词中指定边界框，为标题、人物或分格画面安排位置。支持合成最多 10 张参考图，也能局部移动、替换或删除物体，输出最高 4K。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "apiId": "flux-3-image",
+        "maxOutputResolution": "4K",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "BFL 官方发布记录",
+                "url": "https://docs.bfl.ai/release-notes"
+            },
+            {
+                "title": "FLUX 3 Image 生成与编辑指南",
+                "url": "https://docs.bfl.ai/flux_3/flux3_image_generate"
+            }
+        ]
+    },
+    {
+        "modelName": "FLUX 3 Image Klein Base",
+        "company": "Black Forest Labs",
+        "country": "德国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-10-15",
+        "description": "FLUX 3 Image Klein Base 是 56 亿参数的未蒸馏版本，官方推荐使用 50 步推理，适合微调和 LoRA 训练。模型权重按 FLUX Kommunity 许可发布，商用授权取决于使用者的营收规模。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "parent": "FLUX 3 Image",
+        "maxOutputResolution": "4K",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "FLUX 3 Image Klein 版本、权重与授权",
+                "url": "https://docs.bfl.ai/flux_3/flux3_image_klein"
+            },
+            {
+                "title": "BFL 官方发布记录",
+                "url": "https://docs.bfl.ai/release-notes"
+            }
+        ]
+    },
+    {
+        "modelName": "FLUX 3 Image Klein",
+        "company": "Black Forest Labs",
+        "country": "德国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-10-15",
+        "description": "FLUX 3 Image Klein 是 56 亿参数的蒸馏模型，使用 16 步推理，能在本地生成 4K 图像、合成最多 10 张参考图或按边界框编辑。权重采用 FLUX Kommunity 许可，商用有营收门槛。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "apiId": "flux-3-image-klein",
+        "maxOutputResolution": "4K",
+        "parent": "FLUX 3 Image Klein Base",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "FLUX 3 Image Klein 版本、权重与授权",
+                "url": "https://docs.bfl.ai/flux_3/flux3_image_klein"
+            },
+            {
+                "title": "BFL 官方发布记录",
+                "url": "https://docs.bfl.ai/release-notes"
+            }
+        ]
+    },
+    {
+        "modelName": "FLUX 3.1 Image",
+        "company": "Black Forest Labs",
+        "country": "德国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-12-03",
+        "description": "FLUX 3.1 Image 提供快速和高质量两种模式。可组合最多 10 张参考图，使用涂抹蒙版指定修改区域，或用边界框控制元素位置。高质量模式支持 4K 输出。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "apiId": "flux-3.1-image",
+        "maxOutputResolution": "4K",
+        "parent": "FLUX 3 Image",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "BFL 发布 FLUX 3.1 Image",
+                "url": "https://bfl.ai/blog/flux-3-1/"
+            },
+            {
+                "title": "FLUX 3.1 Image 模式与输出规格",
+                "url": "https://docs.bfl.ai/flux_3_1/flux31_image_overview"
+            }
+        ]
+    },
+    {
+        "modelName": "FLUX 3.1 Video",
+        "company": "Black Forest Labs",
+        "country": "德国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-12-09",
+        "description": "FLUX 3.1 Video 可在同一次请求中组合最多 8 份图片、视频和音频素材，生成 5 至 20 秒的有声视频。可用首帧制作动画，也可在已有视频中更换主体、重设光照或调整运镜。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "apiId": "flux-3.1-video",
+        "maxOutputResolution": "UHD",
+        "parent": "FLUX 3 Video",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "BFL 发布 FLUX 3.1 Video",
+                "url": "https://bfl.ai/blog/flux-3-1-video"
+            },
+            {
+                "title": "FLUX 3.1 Video 模式与输出规格",
+                "url": "https://docs.bfl.ai/flux_3_1/flux31_video_overview"
+            },
+            {
+                "title": "BFL 官方发布记录",
+                "url": "https://docs.bfl.ai/release-notes"
             }
         ]
     }

@@ -13,11 +13,20 @@ export interface AIModel {
   country: string;
   openSourceStatus: "开源" | "闭源";
   releaseDate: string;
+  /** 资料核对日，与模型首发日分开记录。 */
+  verifiedAt?: string;
+  apiId?: string;
+  apiStatus?: string;
   description: string;
   modelTags: string[];
-  contextWindow: number;
-  maxGenerationTokenLength: number;
+  /** 长度以 K Token 计。0 或缺失代表暂无数据或不适用。 */
+  contextWindow?: number;
+  maxInputTokenLength?: number;
+  maxGenerationTokenLength?: number;
+  maxOutputNote?: string;
   maxOutputResolution?: string;
+  outputImageMaxResolution?: string;
+  maxGenerationVideoDuration?: number;
   relatedLinks: RelatedLink[];
   parent?: string;
 }
@@ -37,6 +46,7 @@ export interface ModelFilters {
   selectedCompanies: string[];
   selectedTags: string[];
   selectedOpenSourceStatus: string[];
+  verifiedAt?: string;
   minContextWindow?: number;
   maxContextWindow?: number;
 }

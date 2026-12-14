@@ -1,5 +1,198 @@
 [
     {
+        "modelName": "MiniMax M4",
+        "company": "MiniMax",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-12-03",
+        "description": "原生多模态模型，总参数约 2.74 万亿，每个词元激活约 660 亿。支持百万词元上下文，适合持续编程和多步工具调用。API 已上线，官方说明权重将在安全评估完成后发布。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "MiniMax M4 发布说明",
+                "url": "https://www.minimax.io/blog/m4"
+            },
+            {
+                "title": "MiniMax M4 权重发布说明",
+                "url": "https://code.minimax.io/tools/minimax-m4"
+            },
+            {
+                "title": "MiniMax 模型发布记录",
+                "url": "https://platform.minimax.io/docs/release-notes/models"
+            },
+            {
+                "title": "MiniMax API 文档",
+                "url": "https://platform.minimax.io/docs/api-reference/api-overview"
+            }
+        ],
+        "apiId": "MiniMax-M4",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "MiniMax H3 Image",
+        "company": "MiniMax",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-11-10",
+        "description": "支持从文字生成图片，也可以提交 1 至 16 张参考图来编辑画面。输出可按宽高或画幅比例设定，权重遵循 H3 Image 社区许可。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "MiniMax H3 Image 官方模型卡",
+                "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
+            },
+            {
+                "title": "MiniMax 模型发布记录",
+                "url": "https://platform.minimax.io/docs/release-notes/models"
+            },
+            {
+                "title": "MiniMax API 文档",
+                "url": "https://platform.minimax.io/docs/api-reference/api-overview"
+            }
+        ],
+        "apiId": "MiniMax-H3-Image",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "MiniMax M3.1 Flash",
+        "company": "MiniMax",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-10-19",
+        "description": "在 M3 基础上采用全层稀疏注意力和量化感知训练，支持文字、图片和视频输入。可按任务难度调节思考深度，适合编程、界面操作和长文档分析。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "MiniMax M3.1 Flash 官方模型卡",
+                "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
+            },
+            {
+                "title": "MiniMax 模型发布记录",
+                "url": "https://platform.minimax.io/docs/release-notes/models"
+            },
+            {
+                "title": "MiniMax API 文档",
+                "url": "https://platform.minimax.io/docs/api-reference/api-overview"
+            }
+        ],
+        "parent": "MiniMax M3",
+        "apiId": "MiniMax-M3.1-Flash",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "MiniMax H3",
+        "company": "MiniMax",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-07-31",
+        "description": "视频生成模型，可参考文字、图片、音频或视频来安排画面与动作，也可用首尾帧控制镜头。标准版支持生成 4 至 15 秒的视频，最高可输出 2K 画面。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "MiniMax H3 官方模型卡",
+                "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3"
+            },
+            {
+                "title": "MiniMax 模型发布记录",
+                "url": "https://platform.minimax.io/docs/release-notes/models"
+            },
+            {
+                "title": "MiniMax API 文档",
+                "url": "https://platform.minimax.io/docs/api-reference/api-overview"
+            }
+        ],
+        "apiId": "MiniMax-H3",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "MiniMax Music 3.0",
+        "company": "MiniMax",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-07-16",
+        "description": "音乐生成模型，可根据曲风描述和歌词生成歌曲。官方开放平台已将 music-3.0 列入停服名单，仍可获取 MiniMax-Music3 权重。",
+        "modelTags": [
+            "音频处理"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "MiniMax Music 3.0 官方模型卡",
+                "url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3"
+            },
+            {
+                "title": "MiniMax 模型发布记录",
+                "url": "https://platform.minimax.io/docs/release-notes/models"
+            },
+            {
+                "title": "MiniMax 接口服务状态",
+                "url": "https://platform.minimax.io/docs/faq/models"
+            }
+        ],
+        "apiId": "music-3.0",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "已列入 API 停服名单"
+    },
+    {
+        "modelName": "MiniMax M2.1",
+        "company": "MiniMax",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2025-12-23",
+        "description": "针对多种编程语言和跨平台开发任务改进，支持编写应用、调试程序和调用外部工具。原 API 已下线，此处上下文取自公开权重的配置。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 192,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "MiniMax M2.1 发布说明",
+                "url": "https://www.minimax.io/blog/minimax-m21"
+            },
+            {
+                "title": "MiniMax M2.1 权重配置",
+                "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.1/raw/main/config.json"
+            },
+            {
+                "title": "MiniMax 接口服务状态",
+                "url": "https://platform.minimax.io/docs/faq/models"
+            }
+        ],
+        "parent": "MiniMax M2",
+        "apiId": "MiniMax-M2.1",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "官方 API 已下线，可下载权重"
+    },
+    {
         "modelName": "abab 6.5s",
         "company": "MiniMax",
         "country": "中国",
@@ -16,11 +209,11 @@
         "relatedLinks": [
             {
                 "title": "MiniMax 官方新闻：通用大模型 abab 6.5 系列发布",
-                "url": " https://www.minimaxi.com/news/通用大模型abab65系列 "
+                "url": "https://www.minimaxi.com/news/通用大模型abab65系列"
             },
             {
                 "title": "MiniMax 文本生成指南（开放平台文档）",
-                "url": " https://platform.minimaxi.com/docs/guides/text-generation "
+                "url": "https://platform.minimaxi.com/docs/guides/text-generation"
             }
         ]
     },
@@ -30,7 +223,7 @@
         "country": "中国",
         "openSourceStatus": "开源",
         "releaseDate": "2026-06-01",
-        "description": "MiniMax M3 是 MiniMax 发布的 M 系列新一代开放权重前沿模型，主打 Coding、Agentic Frontier、1M 上下文和原生多模态。模型采用 MiniMax Sparse Attention（MSA）架构，API 支持最高 1M tokens 上下文并承诺至少 512K 可用上下文；支持图像和视频输入、桌面操作、工具调用与长周期多步推理。官方称 M3 在 SWE-Bench Pro、BrowseComp、OmniDocBench、SVG-Bench、Claw-Eval 等编码、浏览检索、多模态与智能体评测中达到前沿水平，适用于 AI 编程助手、长文档/全仓库理解、多模态分析和自动化工作流。",
+        "description": "采用 MiniMax 稀疏注意力机制，总参数约 4280 亿，每个词元激活约 230 亿。支持文本、图像与视频输入，可结合工具分析整套代码库或操作桌面应用。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -39,22 +232,23 @@
             "工具调用"
         ],
         "contextWindow": 1000,
-        "maxGenerationTokenLength": 32,
+        "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
-                "title": "MiniMax M3 模型页面",
-                "url": "https://www.minimax.io/models/text/m3"
+                "title": "MiniMax M3 官方模型卡",
+                "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3"
             },
             {
-                "title": "MiniMax M3 官方技术博客",
-                "url": "https://www.minimax.io/blog/minimax-m3"
+                "title": "MiniMax M3 本地部署说明",
+                "url": "https://platform.minimax.io/docs/guides/local-deploy-m3.md"
             },
             {
-                "title": "MiniMax API 概览",
+                "title": "MiniMax API 文档",
                 "url": "https://platform.minimax.io/docs/api-reference/api-overview"
             }
         ],
-        "parent": "MiniMax M3"
+        "apiId": "MiniMax-M3",
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "MiniMax M2.5",
@@ -62,25 +256,33 @@
         "country": "中国",
         "openSourceStatus": "开源",
         "releaseDate": "2026-02-12",
-        "description": "MiniMax M2.5 是全球首个为 Agent 场景原生设计的生产级模型，采用 MoE 架构（总参 230B、激活 10B）；在 SWE-bench Verified 达到 80.2%，Multi-SWE-Bench 全球第一，编程能力比肩 Claude Opus 4.6；支持 200K 上下文与 100 TPS 超高吞吐，成本仅为国际顶尖模型的 1/10 至 1/20，适用于全栈开发、智能体工作流与企业级编码自动化。",
+        "description": "侧重从需求分析到测试的编程流程，也支持资料检索与办公文档处理。官方 API 于 2026 年 11 月 18 日下线，上下文取自公开权重的配置。",
         "modelTags": [
             "文本生成",
             "深度思考",
             "代码增强",
             "工具调用"
         ],
-        "contextWindow": 200,
-        "maxGenerationTokenLength": 128,
+        "contextWindow": 192,
+        "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
-                "title": "MiniMax M2.5 官方发布公告",
-                "url": "https://www.minimax.io/news/minimax-m2-5"
+                "title": "MiniMax M2.5 发布说明",
+                "url": "https://www.minimax.io/blog/minimax-m25"
             },
             {
-                "title": "Hugging Face 仓库：MiniMax-M2.5",
-                "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5"
+                "title": "MiniMax M2.5 权重配置",
+                "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5/raw/main/config.json"
+            },
+            {
+                "title": "MiniMax 接口服务状态",
+                "url": "https://platform.minimax.io/docs/faq/models"
             }
-        ]
+        ],
+        "parent": "MiniMax M2",
+        "apiId": "MiniMax-M2.5",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "官方 API 已下线，可下载权重"
     },
     {
         "modelName": "MiniMax M2.7",
@@ -88,31 +290,33 @@
         "country": "中国",
         "openSourceStatus": "开源",
         "releaseDate": "2026-03-18",
-        "description": "MiniMax M2.7 是 MiniMax 面向 Agent、编码与多模态工作流的 M2 系列升级模型，官方文档显示其上下文窗口达到 200K，并在工具调用、长任务规划和软件工程能力上继续增强；适合代码代理、复杂检索问答、浏览器/文件工具协同和企业级自动化场景。",
+        "description": "面向软件工程和多步文本任务，可结合检索与文件工具规划、执行和检查工作。官方 API 于 2026 年 11 月 18 日下线，上下文取自公开权重的配置。",
         "modelTags": [
             "文本生成",
             "深度思考",
             "代码增强",
-            "视觉理解",
             "工具调用"
         ],
         "contextWindow": 200,
-        "maxGenerationTokenLength": 128,
+        "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
-                "title": "MiniMax M2.7 官方新闻",
-                "url": "https://www.minimax.io/news/minimax-m2-7"
+                "title": "MiniMax 模型发布记录",
+                "url": "https://platform.minimax.io/docs/release-notes/models"
             },
             {
-                "title": "MiniMax 开放平台模型概览",
-                "url": "https://platform.minimax.io/docs/introduction/models"
+                "title": "MiniMax M2.7 权重配置",
+                "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7/raw/main/config.json"
             },
             {
-                "title": "Hugging Face 仓库：MiniMax-M2.7",
-                "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7"
+                "title": "MiniMax 接口服务状态",
+                "url": "https://platform.minimax.io/docs/faq/models"
             }
         ],
-        "parent": "MiniMax M2"
+        "parent": "MiniMax M2",
+        "apiId": "MiniMax-M2.7",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "官方 API 已下线，可下载权重"
     },
     {
         "modelName": "MiniMax M2",
@@ -120,29 +324,32 @@
         "country": "中国",
         "openSourceStatus": "开源",
         "releaseDate": "2025-10-27",
-        "description": "MiniMax M2 面向 Agent 与代码工作流的轻量高效 MoE 模型（总参 230B、激活 10B），提供 204K 上下文与最高 128K 输出，强化工具链调用、深度检索与代码生成，兼容 OpenAI/Anthropic SDK，适用于自动化开发与企业级 Agent 场景。",
+        "description": "面向编程和多步工具调用的混合专家模型，总参数约 2300 亿，每个词元激活约 100 亿。原 API 已下线，此处上下文取自公开权重的配置。",
         "modelTags": [
             "文本生成",
             "深度思考",
             "代码增强",
             "工具调用"
         ],
-        "contextWindow": 204,
-        "maxGenerationTokenLength": 128,
+        "contextWindow": 192,
+        "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
-                "title": "MiniMax 官方新闻：M2 发布与开源",
-                "url": " https://www.minimax.io/news/minimax-m2 "
+                "title": "MiniMax M2 发布说明",
+                "url": "https://www.minimax.io/news/minimax-m2"
             },
             {
-                "title": "MiniMax 开放平台：OpenAI API 兼容说明",
-                "url": " https://platform.minimaxi.com/docs/api-reference/text-openai-api "
+                "title": "MiniMax M2 权重配置",
+                "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2/raw/main/config.json"
             },
             {
-                "title": "Hugging Face 仓库：MiniMax-M2",
-                "url": " https://huggingface.co/MiniMaxAI/MiniMax-M2 "
+                "title": "MiniMax 接口服务状态",
+                "url": "https://platform.minimax.io/docs/faq/models"
             }
-        ]
+        ],
+        "apiId": "MiniMax-M2",
+        "verifiedAt": "2026-12-14",
+        "apiStatus": "官方 API 已下线，可下载权重"
     },
     {
         "modelName": "MiniMax Image-01",
@@ -183,11 +390,11 @@
         "relatedLinks": [
             {
                 "title": "MiniMax 官方新闻：视频模型 abab-video-1 发布",
-                "url": " https://www.minimaxi.com/news/minimax大模型每日与世界的30亿次交互-3 "
+                "url": "https://www.minimaxi.com/news/minimax大模型每日与世界的30亿次交互-3"
             },
             {
                 "title": "海螺 AI 视频体验页",
-                "url": " https://www.hailuoai.com/video "
+                "url": "https://www.hailuoai.com/video"
             }
         ]
     },
@@ -202,7 +409,7 @@
             "视频生成"
         ],
         "outputImageMaxResolution": "1080P",
-        "maxGenerationVideoDuration": "10",
+        "maxGenerationVideoDuration": 10,
         "relatedLinks": [
             {
                 "title": "MiniMax 新闻：Hailuo 2.3 发布与 Media Agent",

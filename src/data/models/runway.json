@@ -10,7 +10,7 @@
             "视频生成"
         ],
         "outputImageMaxResolution": "1280x768",
-        "maxGenerationVideoDuration": "10",
+        "maxGenerationVideoDuration": 10,
         "relatedLinks": [
             {
                 "title": "Gen-3 Alpha 官方发布页（Runway Research）",
@@ -33,7 +33,7 @@
             "视频生成"
         ],
         "outputImageMaxResolution": "1584x672",
-        "maxGenerationVideoDuration": "10",
+        "maxGenerationVideoDuration": 10,
         "relatedLinks": [
             {
                 "title": "Gen-4 Turbo 面向所有用户（Changelog）",
@@ -46,6 +46,92 @@
             {
                 "title": "Introducing Runway Gen-4（Research）",
                 "url": "https://runwayml.com/research/introducing-runway-gen-4"
+            }
+        ]
+    },
+    {
+        "modelName": "Gen-4.5",
+        "company": "Runway",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2025-12-01",
+        "description": "Gen-4.5 可将文字或起始图片转为 2 至 10 秒的视频，能按提示词安排人物动作和摄影机运动。支持多种画幅，输出分辨率为 720p，可选每秒 24 帧或 25 帧。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "maxOutputResolution": "720P",
+        "apiId": "gen4.5",
+        "parent": "Gen-4",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "Runway 发布 Gen-4.5",
+                "url": "https://runway.com/research/introducing-runway-gen-4.5"
+            },
+            {
+                "title": "Gen-4.5 输入与输出规格",
+                "url": "https://help.runwayml.com/hc/en-us/articles/46974685288467-Creating-with-Gen-4-5"
+            },
+            {
+                "title": "Runway 官方模型与 API 标识",
+                "url": "https://docs.dev.runwayml.com/guides/models/"
+            }
+        ]
+    },
+    {
+        "modelName": "Runway Characters",
+        "company": "Runway",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-03-09",
+        "description": "Runway Characters 基于 GWM-1，从一张参考图生成能实时对话的虚拟角色。可配置声音、性格与知识，视频以每秒 24 帧呈现口型、表情和头部动作。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "apiId": "gwm1_avatars",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "Runway Characters 发布公告",
+                "url": "https://runway.com/news/introducing-runway-characters"
+            },
+            {
+                "title": "Runway 实时角色生成技术说明",
+                "url": "https://runway.com/news/engineering/building-runway-characters"
+            },
+            {
+                "title": "Runway 官方模型与 API 标识",
+                "url": "https://docs.dev.runwayml.com/guides/models/"
+            }
+        ]
+    },
+    {
+        "modelName": "Aleph 2.0",
+        "company": "Runway",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-05-21",
+        "description": "Aleph 2.0 面向局部视频编辑。在 Edit Studio 中可先改好一帧，再让模型将改动应用到整段视频，同时保留原有动作和构图。支持处理最长 30 秒的 1080p 片段。",
+        "modelTags": [
+            "视频生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "apiId": "aleph2",
+        "maxOutputResolution": "1080P",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "Runway 发布 Aleph 2.0 和 Edit Studio",
+                "url": "https://runway.com/news/introducing-aleph-2-and-edit-studio"
+            },
+            {
+                "title": "Runway 官方模型与 API 标识",
+                "url": "https://docs.dev.runwayml.com/guides/models/"
             }
         ]
     }

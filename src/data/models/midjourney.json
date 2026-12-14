@@ -25,5 +25,108 @@
                 "url": "https://docs.midjourney.com/hc/en-us/articles/33329374594957-Image-Size-Resolution"
             }
         ]
+    },
+    {
+        "modelName": "Niji 7",
+        "company": "Midjourney",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-01-09",
+        "description": "Niji 7 面向动漫插画，采用更简洁的平涂风格。它能更细致地呈现眼睛、倒影和背景中的小物件，适合按具体描述设计角色。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "Midjourney 历史版本说明",
+                "url": "https://docs.midjourney.com/hc/en-us/articles/33329788681101-Legacy-Features"
+            }
+        ]
+    },
+    {
+        "modelName": "Midjourney 8.1",
+        "company": "Midjourney",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-04-14",
+        "description": "Midjourney 8.1 加快了标准任务的渲染速度，改进了对提示词的理解和细节保留，适合快速试绘同一场景的多种构图。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "Midjourney 历史版本说明",
+                "url": "https://docs.midjourney.com/hc/en-us/articles/33329788681101-Legacy-Features"
+            }
+        ]
+    },
+    {
+        "modelName": "Midjourney 8.2",
+        "company": "Midjourney",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-07-24",
+        "description": "Midjourney 8.2 调整了画面风格、图像质量和个性化效果。配套的编辑模型把角色参考、全能参考和重新绘制材质等操作集中到同一工具中。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "parent": "Midjourney 8.1",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "Midjourney 官方版本说明",
+                "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+            }
+        ]
+    },
+    {
+        "modelName": "Niji 8",
+        "company": "Midjourney",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-24",
+        "description": "Niji 8 改进了对空间关系的理解，能绘制简单的多格漫画。短提示词可以探索多种角色造型，配套编辑模型可用一到两张参考图保持角色一致。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "parent": "Niji 7",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "Midjourney 官方版本说明",
+                "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+            }
+        ]
+    },
+    {
+        "modelName": "Midjourney 9",
+        "company": "Midjourney",
+        "country": "美国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-12-09",
+        "description": "Midjourney 9 支持的提示词长度可达 8.2 版的四倍，改进了长段文字、微小物件和纹理的绘制。可开启 Thinking 模式处理复杂要求，配套放大工具能将图片放大至 4K。",
+        "modelTags": [
+            "图片生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "parent": "Midjourney 8.2",
+        "verifiedAt": "2026-12-14",
+        "relatedLinks": [
+            {
+                "title": "Midjourney 官方版本说明",
+                "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+            }
+        ]
     }
 ]

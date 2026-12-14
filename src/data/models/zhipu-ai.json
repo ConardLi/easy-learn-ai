@@ -1,5 +1,353 @@
 [
     {
+        "modelName": "GLM-5.4",
+        "company": "智谱AI",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-11-23",
+        "description": "采用 Loop Transformer 架构，让 GLM-5 基座中的 28 层网络循环计算两次。可结合图像、视频和文件编写代码、调用工具并校验结果。11 月 23 日发布，12 月 2 日开放标准 API。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GLM-5.4 官方开发文档",
+                "url": "https://docs.z.ai/guides/llm/glm-5.4"
+            },
+            {
+                "title": "智谱开放平台更新日志",
+                "url": "https://docs.bigmodel.cn/cn/update/new-releases"
+            }
+        ],
+        "parent": "GLM-5",
+        "apiId": "glm-5.4",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "GLM-5.3-FlashX",
+        "company": "智谱AI",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-09-21",
+        "description": "GLM-5.3 Flash 的高速 API 版本，可读取图像、视频和文件，适合需要快速反馈的视觉问答与多步操作。日期按阿里云百炼上架记录。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GLM-5.3-FlashX 官方开发文档",
+                "url": "https://docs.z.ai/guides/vlm/glm-5.3-flash"
+            },
+            {
+                "title": "阿里云百炼上架记录",
+                "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+        ],
+        "parent": "GLM-5.3-Flash",
+        "apiId": "glm-5.3-flashx",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "GLM-5.3-Flash",
+        "company": "智谱AI",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-08-26",
+        "description": "原生多模态模型，混合使用线性注意力和稀疏注意力，总参数约 3200 亿，每个词元激活约 180 亿。既能从截图还原界面，也能读取文档并生成分析报告。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GLM-5.3-Flash 官方开发文档",
+                "url": "https://docs.z.ai/guides/vlm/glm-5.3-flash"
+            },
+            {
+                "title": "GLM-5.3-Flash 官方模型卡",
+                "url": "https://huggingface.co/zai-org/GLM-5.3-Flash"
+            },
+            {
+                "title": "智谱开放平台更新日志",
+                "url": "https://docs.bigmodel.cn/cn/update/new-releases"
+            }
+        ],
+        "parent": "GLM-5",
+        "apiId": "glm-5.3-flash",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "GLM-5.3",
+        "company": "智谱AI",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-08-19",
+        "description": "面向软件开发和长时间运行的智能体任务。支持百万词元的文本上下文，能在同一会话中检查大型代码库、调用工具验证修改并继续迭代。权重遵循 GLM-5.3 模型许可。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 1000,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GLM-5.3 官方开发文档",
+                "url": "https://docs.z.ai/guides/llm/glm-5.3"
+            },
+            {
+                "title": "GLM-5.3 官方模型卡",
+                "url": "https://huggingface.co/zai-org/GLM-5.3"
+            },
+            {
+                "title": "智谱开放平台更新日志",
+                "url": "https://docs.bigmodel.cn/cn/update/new-releases"
+            }
+        ],
+        "parent": "GLM-5",
+        "apiId": "glm-5.3",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "GLM-5V-Turbo",
+        "company": "智谱AI",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-04-02",
+        "description": "将视觉理解与编程结合，可根据截图定位页面元素、规划操作步骤，再借助截图和网页读取工具检查执行结果。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 200,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GLM-5V-Turbo 官方开发文档",
+                "url": "https://docs.z.ai/guides/vlm/glm-5v-turbo"
+            },
+            {
+                "title": "智谱开放平台更新日志",
+                "url": "https://docs.bigmodel.cn/cn/update/new-releases"
+            }
+        ],
+        "parent": "GLM-5",
+        "apiId": "glm-5v-turbo",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "GLM-5-Turbo",
+        "company": "智谱AI",
+        "country": "中国",
+        "openSourceStatus": "闭源",
+        "releaseDate": "2026-03-15",
+        "description": "针对 OpenClaw 等智能体工作流优化的文本模型，能将复杂目标拆分为步骤，按需调用外部工具并协调多智能体执行。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 200,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GLM-5-Turbo 官方开发文档",
+                "url": "https://docs.z.ai/guides/llm/glm-5-turbo"
+            },
+            {
+                "title": "智谱开放平台更新日志",
+                "url": "https://docs.bigmodel.cn/cn/update/new-releases"
+            }
+        ],
+        "parent": "GLM-5",
+        "apiId": "glm-5-turbo",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "GLM-OCR",
+        "company": "智谱AI",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-02-03",
+        "description": "约 9 亿参数的文档识别模型，结合 CogViT 视觉编码器处理扫描件、表格、公式和复杂版面，提取可编辑的文字与结构化内容。",
+        "modelTags": [
+            "视觉理解",
+            "文本生成"
+        ],
+        "contextWindow": 0,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "GLM-OCR 官方开发文档",
+                "url": "https://docs.z.ai/guides/vlm/glm-ocr"
+            },
+            {
+                "title": "GLM-OCR 官方模型卡",
+                "url": "https://huggingface.co/zai-org/GLM-OCR"
+            },
+            {
+                "title": "智谱开放平台更新日志",
+                "url": "https://docs.bigmodel.cn/cn/update/new-releases"
+            }
+        ],
+        "apiId": "glm-ocr",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "GLM-4.7-Flash",
+        "company": "智谱AI",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2026-01-19",
+        "description": "采用混合专家架构，总参数约 300 亿，每个词元激活约 30 亿。面向本地轻量部署和高频请求，可执行编程、推理和工具调用任务。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 200,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GLM-4.7-Flash 官方开发文档",
+                "url": "https://docs.z.ai/guides/llm/glm-4.7"
+            },
+            {
+                "title": "GLM-4.7-Flash 官方模型卡",
+                "url": "https://huggingface.co/zai-org/GLM-4.7-Flash"
+            },
+            {
+                "title": "智谱开放平台更新日志",
+                "url": "https://docs.bigmodel.cn/cn/update/new-releases"
+            }
+        ],
+        "parent": "GLM-4.7",
+        "apiId": "glm-4.7-flash",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "GLM-4.7",
+        "company": "智谱AI",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2025-12-22",
+        "description": "面向多步推理和软件开发的文本模型。可在多轮对话中保留先前的思考内容，便于持续调试程序、执行工具调用和修订方案。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 200,
+        "maxGenerationTokenLength": 128,
+        "relatedLinks": [
+            {
+                "title": "GLM-4.7 官方开发文档",
+                "url": "https://docs.z.ai/guides/llm/glm-4.7"
+            },
+            {
+                "title": "GLM-4.7 官方模型卡",
+                "url": "https://huggingface.co/zai-org/GLM-4.7"
+            },
+            {
+                "title": "智谱开放平台更新日志",
+                "url": "https://docs.bigmodel.cn/cn/update/new-releases"
+            }
+        ],
+        "apiId": "glm-4.7",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "GLM-4.6V",
+        "company": "智谱AI",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2025-12-08",
+        "description": "约 1060 亿参数的视觉语言模型，原生支持多模态工具调用，可将截图、文件或视频中的内容用于网页编程和文档分析。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 128,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "GLM-4.6V 官方模型卡",
+                "url": "https://huggingface.co/zai-org/GLM-4.6V"
+            },
+            {
+                "title": "GLM-4.6V 开发文档",
+                "url": "https://docs.z.ai/guides/vlm/glm-4.6v"
+            },
+            {
+                "title": "GLM-4.6V 系列发布公告",
+                "url": "https://z.ai/blog/glm-4.6v"
+            }
+        ],
+        "apiId": "glm-4.6v",
+        "verifiedAt": "2026-12-14"
+    },
+    {
+        "modelName": "GLM-4.6V-Flash",
+        "company": "智谱AI",
+        "country": "中国",
+        "openSourceStatus": "开源",
+        "releaseDate": "2025-12-08",
+        "description": "4.6V 系列的轻量版本，约 90 亿参数。支持图像、视频、文件和文字输入，适合在本地部署视觉问答及工具调用应用。",
+        "modelTags": [
+            "文本生成",
+            "深度思考",
+            "视觉理解",
+            "代码增强",
+            "工具调用"
+        ],
+        "contextWindow": 128,
+        "maxGenerationTokenLength": 0,
+        "relatedLinks": [
+            {
+                "title": "GLM-4.6V-Flash 官方模型卡",
+                "url": "https://huggingface.co/zai-org/GLM-4.6V-Flash"
+            },
+            {
+                "title": "GLM-4.6V-Flash 开发文档",
+                "url": "https://docs.z.ai/guides/vlm/glm-4.6v"
+            },
+            {
+                "title": "GLM-4.6V 系列发布公告",
+                "url": "https://z.ai/blog/glm-4.6v"
+            }
+        ],
+        "parent": "GLM-4.6V",
+        "apiId": "glm-4.6v-flash",
+        "verifiedAt": "2026-12-14"
+    },
+    {
         "modelName": "GLM-4-9B-Chat",
         "company": "智谱AI",
         "country": "中国",
@@ -225,7 +573,7 @@
         "country": "中国",
         "openSourceStatus": "开源",
         "releaseDate": "2026-02-11",
-        "description": "GLM-5 是智谱 AI 的新一代开源旗舰模型，采用 MoE 架构（总参 744B、激活 40B）；在 SWE-bench Verified 达到 77.8%，Terminal-Bench 2.0 达到 56.2%，编程能力接近 Claude Opus 4.5；支持 200K 上下文，API 成本仅为 Claude 的四十分之一，已完成华为昇腾、寒武纪等国产芯片适配，适用于智能体工程与企业级编码场景。",
+        "description": "采用混合专家架构，拥有约 7440 亿参数，每个词元激活约 400 亿。引入稀疏注意力机制处理长文本，适合系统设计、算法实现和跨文件调试。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -236,22 +584,28 @@
         "maxGenerationTokenLength": 128,
         "relatedLinks": [
             {
-                "title": "GLM-5 官方发布公告",
-                "url": "https://www.zhipuai.cn/news/glm-5"
+                "title": "GLM-5 官方开发文档",
+                "url": "https://docs.z.ai/guides/llm/glm-5"
             },
             {
-                "title": "GLM-5 GitHub 仓库",
-                "url": "https://github.com/THUDM/GLM-5"
+                "title": "GLM-5 官方模型卡",
+                "url": "https://huggingface.co/zai-org/GLM-5"
+            },
+            {
+                "title": "智谱开放平台更新日志",
+                "url": "https://docs.bigmodel.cn/cn/update/new-releases"
             }
-        ]
+        ],
+        "apiId": "glm-5",
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "GLM-5.1",
         "company": "智谱AI",
         "country": "中国",
         "openSourceStatus": "开源",
-        "releaseDate": "2026-04",
-        "description": "GLM-5.1 是智谱 AI 在 GLM-5 之后的升级模型，官方文档与模型列表将其列为 GLM-5 系列最新版本，继续面向复杂推理、代码、智能体工具调用和长上下文任务；适合企业级编程代理、知识工作自动化与国产化部署场景。",
+        "releaseDate": "2026-04-07",
+        "description": "侧重持续运行的编程任务，能分步分析需求、编写代码并结合测试结果修正实现，适合需要多轮试验的软件工程工作。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -262,23 +616,29 @@
         "maxGenerationTokenLength": 128,
         "relatedLinks": [
             {
-                "title": "Z.ai 模型文档：GLM-5.1",
+                "title": "GLM-5.1 官方开发文档",
                 "url": "https://docs.z.ai/guides/llm/glm-5.1"
             },
             {
-                "title": "GLM-5 GitHub 仓库",
-                "url": "https://github.com/THUDM/GLM-5"
+                "title": "GLM-5.1 官方模型卡",
+                "url": "https://huggingface.co/zai-org/GLM-5.1"
+            },
+            {
+                "title": "智谱开放平台更新日志",
+                "url": "https://docs.bigmodel.cn/cn/update/new-releases"
             }
         ],
-        "parent": "GLM-5"
+        "parent": "GLM-5",
+        "apiId": "glm-5.1",
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "GLM-5.2",
         "company": "智谱AI",
         "country": "中国",
         "openSourceStatus": "开源",
-        "releaseDate": "2026-06-17",
-        "description": "GLM-5.2 是智谱 AI / Z.ai 面向长周期任务发布的 GLM-5 系列旗舰开源模型，采用 744B-A40B MoE 规模并提供 MIT 开源权重；支持 1M 上下文与 128K 输出，强化长上下文稳定性、工程规范遵循、代码库级理解和多步工具调用；在 Terminal-Bench 2.1 达到 81.0、SWE-bench Pro 达到 62.1，较 GLM-5.1 明显提升，适用于大型代码库接管、长链路重构、移动端调试、研究复现和复杂智能体工程。",
+        "releaseDate": "2026-06-16",
+        "description": "支持百万词元的文本上下文，能在接手大型代码库后持续跟踪项目规范，分步重构、调试并检查修改。模型权重以 MIT 许可发布。",
         "modelTags": [
             "文本生成",
             "深度思考",
@@ -289,85 +649,118 @@
         "maxGenerationTokenLength": 128,
         "relatedLinks": [
             {
-                "title": "Z.ai 模型文档：GLM-5.2",
+                "title": "GLM-5.2 官方开发文档",
                 "url": "https://docs.z.ai/guides/llm/glm-5.2"
             },
             {
-                "title": "GLM-5 GitHub 仓库",
-                "url": "https://github.com/zai-org/GLM-5"
+                "title": "GLM-5.2 官方模型卡",
+                "url": "https://huggingface.co/zai-org/GLM-5.2"
             },
             {
-                "title": "GLM-5.2 Hugging Face 模型页",
-                "url": "https://huggingface.co/zai-org/GLM-5.2"
+                "title": "智谱开放平台更新日志",
+                "url": "https://docs.bigmodel.cn/cn/update/new-releases"
             }
         ],
-        "parent": "GLM-5"
+        "parent": "GLM-5",
+        "apiId": "glm-5.2",
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "GLM-4.6",
         "company": "智谱AI",
         "country": "中国",
-        "openSourceStatus": "闭源",
+        "openSourceStatus": "开源",
         "releaseDate": "2025-09-30",
-        "description": "GLM‑4.6 为最新旗舰闭源模型，总参数 355B、激活 32B；在代码能力对齐 Claude Sonnet 4，思维与工具调用更强，长上下文由 128K 提升至 200K；适用于复杂编程、长链路智能体、检索与写作等企业级场景。",
+        "description": "开放权重的文本模型，将上下文窗口扩展至 200K，支持在推理过程中使用工具，适合跨文件编程、长文档分析和多步检索。",
         "modelTags": [
             "文本生成",
-            "工具调用",
+            "深度思考",
             "代码增强",
-            "深度思考"
+            "工具调用"
         ],
         "contextWindow": 200,
         "maxGenerationTokenLength": 128,
         "relatedLinks": [
             {
-                "title": "GLM-4.6 官方文档",
-                "url": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4.6"
+                "title": "GLM-4.6 官方模型卡",
+                "url": "https://huggingface.co/zai-org/GLM-4.6"
+            },
+            {
+                "title": "GLM-4.6 开发文档",
+                "url": "https://docs.z.ai/guides/llm/glm-4.6"
+            },
+            {
+                "title": "智谱开放平台更新日志",
+                "url": "https://docs.bigmodel.cn/cn/update/new-releases"
             }
-        ]
+        ],
+        "apiId": "glm-4.6",
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "GLM-4.5",
         "company": "智谱AI",
         "country": "中国",
-        "openSourceStatus": "闭源",
+        "openSourceStatus": "开源",
         "releaseDate": "2025-07-28",
-        "description": "GLM‑4.5 为闭源 MoE 文本模型系列，总参数 355B、激活 32B；在推理、代码与智能体能力上融合并优化，上下文扩展至 128K，支持思考模式与工具调用，兼顾高性能与高并发部署。",
+        "description": "采用混合专家架构，总参数约 3550 亿，每个词元激活约 320 亿。支持切换思考模式，能在编程和检索任务中多次调用工具。",
         "modelTags": [
             "文本生成",
-            "工具调用",
+            "深度思考",
             "代码增强",
-            "深度思考"
+            "工具调用"
         ],
         "contextWindow": 128,
         "maxGenerationTokenLength": 96,
         "relatedLinks": [
             {
-                "title": "GLM-4.5 官方文档",
-                "url": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4.5"
+                "title": "GLM-4.5 官方模型卡",
+                "url": "https://huggingface.co/zai-org/GLM-4.5"
+            },
+            {
+                "title": "GLM-4.5 开发文档",
+                "url": "https://docs.z.ai/guides/llm/glm-4.5"
+            },
+            {
+                "title": "智谱开放平台更新日志",
+                "url": "https://docs.bigmodel.cn/cn/update/new-releases"
             }
-        ]
+        ],
+        "apiId": "glm-4.5",
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "GLM-4.5-Air",
         "company": "智谱AI",
         "country": "中国",
-        "openSourceStatus": "闭源",
+        "openSourceStatus": "开源",
         "releaseDate": "2025-07-28",
-        "description": "GLM‑4.5‑Air 采用精简 MoE 设计，总参数约 106B、激活 12B；保留推理、代码与 Agent 能力，面向高性价比与高速度的生产部署，上下文 128K，适合低成本场景。",
+        "description": "GLM-4.5 系列的轻量混合专家模型，总参数约 1060 亿，每个词元激活约 120 亿。支持长文本推理、编程和工具调用。",
         "modelTags": [
             "文本生成",
-            "工具调用",
-            "代码增强"
+            "深度思考",
+            "代码增强",
+            "工具调用"
         ],
         "contextWindow": 128,
-        "maxGenerationTokenLength": 0,
+        "maxGenerationTokenLength": 96,
         "relatedLinks": [
             {
-                "title": "GLM-4.5 官方文档",
-                "url": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4.5"
+                "title": "GLM-4.5-Air 官方模型卡",
+                "url": "https://huggingface.co/zai-org/GLM-4.5-Air"
+            },
+            {
+                "title": "GLM-4.5-Air 开发文档",
+                "url": "https://docs.z.ai/guides/llm/glm-4.5"
+            },
+            {
+                "title": "智谱开放平台更新日志",
+                "url": "https://docs.bigmodel.cn/cn/update/new-releases"
             }
         ],
-        "parent": "GLM-4.5"
+        "parent": "GLM-4.5",
+        "apiId": "glm-4.5-air",
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "GLM-4-Plus",
@@ -478,45 +871,69 @@
         "modelName": "GLM-4.5V",
         "company": "智谱AI",
         "country": "中国",
-        "openSourceStatus": "闭源",
-        "releaseDate": "2025",
-        "description": "GLM-4.5V 是智谱新一代基于 MOE 架构的视觉推理模型，以 106B 的总参数量和 12B 激活参数量，在各类基准测试中达到全球同级别开源多模态模型 SOTA，涵盖图像、视频、文档理解及 GUI 任务等常见任务。",
+        "openSourceStatus": "开源",
+        "releaseDate": "2025-08-11",
+        "description": "基于 GLM-4.5-Air 的多模态推理模型，拥有约 1060 亿参数。能读取文档、视频和屏幕截图，用于目标定位和网页代码生成。",
         "modelTags": [
             "文本生成",
+            "深度思考",
             "视觉理解",
-            "深度思考"
+            "代码增强"
         ],
         "contextWindow": 64,
-        "maxGenerationTokenLength": 0,
+        "maxGenerationTokenLength": 16,
         "relatedLinks": [
             {
-                "title": "GLM-4.5V 官方文档",
+                "title": "GLM-4.5V 官方模型卡",
+                "url": "https://huggingface.co/zai-org/GLM-4.5V"
+            },
+            {
+                "title": "GLM-4.5V 开发文档",
                 "url": "https://docs.bigmodel.cn/cn/guide/models/vlm/glm-4.5v"
+            },
+            {
+                "title": "GLM-4.5V API 说明",
+                "url": "https://docs.z.ai/guides/vlm/glm-4.5v"
+            },
+            {
+                "title": "智谱开放平台更新日志",
+                "url": "https://docs.bigmodel.cn/cn/update/new-releases"
             }
         ],
-        "parent": "GLM-4.5"
+        "parent": "GLM-4.5-Air",
+        "apiId": "glm-4.5v",
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "GLM-4.1V-Thinking",
         "company": "智谱AI",
         "country": "中国",
-        "openSourceStatus": "闭源",
+        "openSourceStatus": "开源",
         "releaseDate": "2025-07-02",
-        "description": "GLM-4.1V-Thinking 系列是 10B 尺寸性能卓越的视觉推理模型。它在图表/视频理解、前端 Coding、GUI 任务等核心能力达到全面新 SOTA，并引入思维链推理机制，显著提升模型在复杂场景中的回答精准度与可解释性。",
+        "description": "面向图表、视频和图形界面理解的视觉推理系列，支持根据画面分析问题并生成前端代码。公开权重名为 GLM-4.1V-9B-Thinking。",
         "modelTags": [
             "文本生成",
+            "深度思考",
             "视觉理解",
-            "深度思考"
+            "代码增强"
         ],
         "contextWindow": 64,
         "maxGenerationTokenLength": 0,
         "relatedLinks": [
             {
-                "title": "GLM-4.1V-Thinking 官方文档",
+                "title": "GLM-4.1V-9B-Thinking 官方模型卡",
+                "url": "https://huggingface.co/zai-org/GLM-4.1V-9B-Thinking"
+            },
+            {
+                "title": "GLM-4.1V-Thinking 开发文档",
                 "url": "https://docs.bigmodel.cn/cn/guide/models/vlm/glm-4.1v-thinking"
+            },
+            {
+                "title": "智谱开放平台更新日志",
+                "url": "https://docs.bigmodel.cn/cn/update/new-releases"
             }
         ],
-        "parent": "GLM-4.1"
+        "verifiedAt": "2026-12-14"
     },
     {
         "modelName": "CogView-4",
@@ -532,15 +949,15 @@
         "relatedLinks": [
             {
                 "title": "CogView-4 官方文档",
-                "url": " https://docs.bigmodel.cn/cn/guide/models/image-generation/cogview-4 "
+                "url": "https://docs.bigmodel.cn/cn/guide/models/image-generation/cogview-4"
             },
             {
                 "title": "图像生成 API 文档",
-                "url": " https://docs.bigmodel.cn/api-reference/模型-api/图像生成 "
+                "url": "https://docs.bigmodel.cn/api-reference/模型-api/图像生成"
             },
             {
                 "title": "CogView-4 GitHub 开源仓库",
-                "url": " https://github.com/THUDM/CogView4 "
+                "url": "https://github.com/THUDM/CogView4"
             }
         ]
     },
@@ -555,15 +972,15 @@
             "视频生成"
         ],
         "outputImageMaxResolution": "4K",
-        "maxGenerationVideoDuration": "10",
+        "maxGenerationVideoDuration": 10,
         "relatedLinks": [
             {
                 "title": "CogVideoX-3 官方文档",
-                "url": " https://docs.bigmodel.cn/cn/guide/models/video-generation/cogvideox-3 "
+                "url": "https://docs.bigmodel.cn/cn/guide/models/video-generation/cogvideox-3"
             },
             {
                 "title": "生成视频 API（异步）",
-                "url": " https://docs.bigmodel.cn/api-reference/ 模型-api/生成视频异步 "
+                "url": "https://docs.bigmodel.cn/api-reference/ 模型-api/生成视频异步"
             }
         ]
     }

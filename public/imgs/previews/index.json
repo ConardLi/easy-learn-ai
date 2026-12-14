@@ -1,0 +1,14 @@
+{
+  "/imgs/easy-dataset.png": "/imgs/previews/easy-dataset-640.webp 640w, /imgs/previews/easy-dataset-1200.webp 1200w",
+  "/imgs/easy-agent.jpeg": "/imgs/previews/easy-agent-640.webp 640w, /imgs/previews/easy-agent-1200.webp 1200w",
+  "/imgs/web-video-presentation.png": "/imgs/previews/web-video-presentation-640.webp 640w, /imgs/previews/web-video-presentation-1200.webp 1200w",
+  "/imgs/web-design-skill.png": "/imgs/previews/web-design-skill-640.webp 640w, /imgs/previews/web-design-skill-1200.webp 1200w",
+  "/imgs/beautiful-article-skill.webp": "/imgs/previews/beautiful-article-skill-640.webp 640w, /imgs/previews/beautiful-article-skill-1200.webp 1200w",
+  "/imgs/gpt-image-2.webp": "/imgs/previews/gpt-image-2-640.webp 640w, /imgs/previews/gpt-image-2-1200.webp 1200w",
+  "/imgs/easy-llm-cli.png": "/imgs/previews/easy-llm-cli-640.webp 640w, /imgs/previews/easy-llm-cli-1200.webp 1200w",
+  "/imgs/translate.png": "/imgs/previews/translate-640.webp 640w, /imgs/previews/translate-1200.webp 1200w",
+  "/imgs/harness.png": "/imgs/previews/harness-480.webp 480w, /imgs/previews/harness-960.webp 960w",
+  "/imgs/evaluation.png": "/imgs/previews/evaluation-480.webp 480w, /imgs/previews/evaluation-960.webp 960w",
+  "/imgs/skill.png": "/imgs/previews/skill-480.webp 480w, /imgs/previews/skill-960.webp 960w",
+  "/imgs/prompt-cache.png": "/imgs/previews/prompt-cache-480.webp 480w, /imgs/previews/prompt-cache-960.webp 960w"
+}
